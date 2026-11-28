@@ -4,80 +4,112 @@
             "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
         }
     },
-    "totalArticles": 514876,
+    "totalArticles": 515608,
     "articles": [
         {
-            "id": "87c4b6dadb7ceab45a036a4d94eb0f39",
-            "title": "AI Has Outgrown CAPTCHAs. How Do We Prove We’re Human Now?",
-            "description": "CAPTCHAs no longer stop AI bots. Explore how bots are flooding the internet, fuelling scams, and why new human verification methods like World ID matter.",
-            "content": "CAPTCHAs were designed to ensure that only humans, not bots, could use a platform. But the puzzles have become much easier for the machines to solve, and people do not know whether they are talking to a person online, or a robot.\nThere is a small, an... [5526 chars]",
-            "url": "https://coingape.com/blog/ai-has-outgrown-captchas-how-do-we-prove-were-human-now/",
-            "image": "https://coingape.com/wp-content/uploads/2026/11/AI-Has-Outgrown-CAPTCHAs.webp",
-            "publishedAt": "2026-11-27T05:41:21Z",
+            "id": "b925eb4bca5e4ca9f6e61768968b887b",
+            "title": "Former CJI BR Gavai Highlights Judicial Review in AI and Tech Laws",
+            "description": "Former CJI BR Gavai says courts must review AI and tech laws to protect rights, citing privacy rulings, IT Act provisions, and limits on internet shutdowns.",
+            "content": "Former CJI BR Gavai\nNagpur: Former Chief Justice of India BR Gavai on Friday said courts have struck down outcomes where artificial intelligence (AI) was misused, citing a ruling that relied on a judgment which never existed. Speaking on separation o... [1994 chars]",
+            "url": "https://timesofindia.indiatimes.com/city/nagpur/former-cji-br-gavai-highlights-judicial-review-in-ai-and-tech-laws/articleshow/136232713.cms",
+            "image": "https://static.toiimg.com/thumb/msid-136232711,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+            "publishedAt": "2026-11-28T04:21:00Z",
             "lang": "en",
             "source": {
-                "id": "4ed63e86c0ccd22ea875486a3ec6aad4",
-                "name": "CoinGape",
-                "url": "https://coingape.com",
+                "id": "9a9a0fb79c70bbf499d39baca94921ae",
+                "name": "Times of India",
+                "url": "https://timesofindia.indiatimes.com",
                 "country": "in"
             }
         },
         {
-            "id": "1ff4713935437779bb95f9c5b48d5804",
-            "title": "FOREX-Dollar lingers near 22-month peak as AI worries simmer; kiwi rises",
-            "description": "Read more about FOREX-Dollar lingers near 22-month peak as AI worries simmer; kiwi rises on Devdiscourse",
-            "content": "The US dollar hovered below a 22-month peak in ‌holiday-thinned ​trading on Friday, with traders looking to equity markets for clues on direction as doubts about the AI trade trigger heightened volatility.\nThe New Zealand dollar rose after long-await... [3293 chars]",
-            "url": "https://www.devdiscourse.com/article/international/4013000-forex-dollar-lingers-near-22-month-peak-as-ai-worries-simmer-kiwi-rises",
-            "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/imagegallery/11_03_2020_13_37_11_6036339.jpg&width=920&format=jpeg",
-            "publishedAt": "2026-11-27T05:37:15Z",
+            "id": "80c23110162ad9b47436df65d87906ff",
+            "title": "Researchers explore the use of AI and smart sensors to improve food safety quickly, affordably",
+            "description": "The smartJAN project, developed by the eVIDA research group at the University of Deusto in collaboration with Kernet and Fundación Miranda, has completed the development of a functional prototype capable of detecting the presence of LTPs (lipid transfer proteins), a family of plant proteins that includes allergens capable of triggering severe allergic reactions. These allergens are particularly relevant in the Mediterranean region.",
+            "content": "The smartJAN project, developed by the eVIDA research group at the University of Deusto in collaboration with Kernet and Fundación Miranda, has completed the development of a functional prototype capable of detecting the presence of LTPs (lipid trans... [2473 chars]",
+            "url": "https://phys.org/news/2026-11-explore-ai-smart-sensors-food.html",
+            "image": "https://scx2.b-cdn.net/gfx/news/hires/2022/peaches.jpg",
+            "publishedAt": "2026-11-28T04:20:02Z",
             "lang": "en",
             "source": {
-                "id": "c6a01ba91c1a2bc3f53f4707110bfee5",
-                "name": "Devdiscourse",
-                "url": "https://www.devdiscourse.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "b23b1352819e8f2a3ffe442471cb276b",
-            "title": "Lord Agnew: AI has made the need for better numeracy more urgent",
-            "description": "Bringing more everyday maths into the classroom is a good start - now the government should go further, writes Lord Agnew.",
-            "content": "Bringing more everyday maths into the classroom is a good start – now the government should go further, writes Lord Agnew\nWhen I was a Treasury minister, I was struck by how crucial just three concepts are to the maths that every adult in the UK must... [3072 chars]",
-            "url": "https://www.cityam.com/lord-agnew-ai-has-made-the-need-for-better-numeracy-more-urgent/",
-            "image": "https://www.cityam.com/wp-content/uploads/2026/11/algebra-on-blackboard-e1795713526288.jpg",
-            "publishedAt": "2026-11-27T05:37:00Z",
-            "lang": "en",
-            "source": {
-                "id": "996b4ad0804caad8f61702c5d7917ec0",
-                "name": "City A.M.",
-                "url": "https://www.cityam.com",
+                "id": "263578fdccd92a76494cd34055806fcc",
+                "name": "Phys.org",
+                "url": "https://phys.org",
                 "country": "gb"
             }
         },
         {
-            "id": "2fcfe4927b44f79c0f5e22257558bac8",
-            "title": "Foreign funds on pace for record Taiwan stock exodus in AI rout",
-            "description": "Foreign investors' net selling totaled NT$1.09 trillion ($33.1 billion) in November, topping October’s then-record NT$994 billion outflow.",
-            "content": "Foreign investors dumped a record amount of Taiwanese stocks so far in November, underscoring how heavily the global AI bellwether has been battered by the pullback in tech shares.\nTheir net selling totaled NT$1.09 trillion ($33.1 billion) in Novembe... [946 chars]",
-            "url": "https://www.moneycontrol.com/world/foreign-funds-on-pace-for-record-taiwan-stock-exodus-in-ai-rout-article-14090136.html",
-            "image": "https://images.moneycontrol.com/static-mcnews/2026/11/20261127053512_hh.jpg",
-            "publishedAt": "2026-11-27T05:36:38Z",
+            "id": "aec2b4359a233f89b7b1dc3522005795",
+            "title": "AI job fears drive students back to core engineering courses in Gujarat",
+            "description": "Mechanical, Electrical, Civil and Electronics witness a three-fold spike; Computer Engineering admission falls from 26,331 to 23,640",
+            "content": "Several students like Patel have preferred core engineering courses over computing-related disciplines, enrolment data for the new academic term across the 140 engineering colleges in Gujarat shows.\nTill last year, an average of 1,500 students would ... [4221 chars]",
+            "url": "https://indianexpress.com/article/cities/ahmedabad/gujarat-core-engineering-admissions-spike-computer-science-drop-ai-job-fears-10981976/",
+            "image": "https://images.indianexpress.com/2026/11/engineering-ai.jpg",
+            "publishedAt": "2026-11-28T04:01:10Z",
             "lang": "en",
             "source": {
-                "id": "fd3677545b80d5db7541de8e111d27ba",
-                "name": "Moneycontrol",
-                "url": "https://www.moneycontrol.com",
+                "id": "6a3aad3dbb44ac873f72b594aaea22c4",
+                "name": "The Indian Express",
+                "url": "https://indianexpress.com",
                 "country": "in"
             }
         },
         {
-            "id": "e14e172e8349edb0c7584a9f59fb372c",
-            "title": "China, Hong Kong stocks rise as AI and chip shares lead gains",
-            "description": "Chinese and Hong Kong equities advanced as stronger industrial profit growth and a technology stock rebound boosted investor sentiment. AI and semiconductor shares led gains, with Hong Kongs Hang Seng Tech Index rising over 3%. However, subdued economic momentum and renewed US tariff concerns continued to weigh on broader market sentiment.",
-            "content": "(What's moving Sensex and Nifty Track latest market news, stock tips, Budget 2025, Share Market on Budget 2025 and expert advice, on ETMarkets. Also, ETMarkets.com is now on Telegram. For fastest news alerts on financial markets, investment strategie... [807 chars]",
-            "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/china-hong-kong-stocks-rise-as-ai-and-chip-shares-lead-gains/articleshow/136210600.cms",
-            "image": "https://img.etimg.com/thumb/msid-136210669,width-1200,height-900,imgsize-212902,overlay-etmarkets/articleshow.jpg",
-            "publishedAt": "2026-11-27T05:35:00Z",
+            "id": "3d972134d56ba590bb523bf942203795",
+            "title": "South Africa needs an AI readiness strategy, not a Silicon Valley study tour",
+            "description": "President Cyril Ramaphosa's Silicon Valley tour highlights South Africa's ambition in artificial intelligence, but exposure cannot replace domestic…",
+            "content": "President Cyril Ramaphosa's recent visit to Silicon Valley raises an important question about South Africa's ambitions in artificial intelligence (AI); do we understand what it takes to build national AI capabilities, or are we confusing exposure to ... [7023 chars]",
+            "url": "https://mg.co.za/thought-leader/2026-11-28-south-africa-needs-an-ai-readiness-strategy-not-a-silicon-valley-study-tour/",
+            "image": "https://images.newsteam.io/image/400/GbSdY1y2zcmzs6tb72c8pimsxYQtpQ5WeEaxr5Y9AxjZJGA8P2Zp3rYB87SDvhGYrfgn4g86L4f9cqBV2E49LCEonbmUCethsMSk17vu4fqsHGhgK1vTEC9BLZP4w1yTvcgqzCKzHR99VRx6byG2d",
+            "publishedAt": "2026-11-28T04:00:25Z",
+            "lang": "en",
+            "source": {
+                "id": "5bf0bdeb15a50383d0bd0c332086a129",
+                "name": "Mail & Guardian",
+                "url": "https://mg.co.za",
+                "country": "za"
+            }
+        },
+        {
+            "id": "858b89bb626f7df48981eb6683949879",
+            "title": "NU hosts two-day Asian Congress of Semiotics",
+            "description": "Navrachana University hosts the third Asian Congress of Semiotics in Vadodara, uniting scholars from 10+ countries on design, AI and meaning-making.",
+            "content": "Participants at the conference\nVadodara: Navrachana University (NU) is hosting the third Asian Congress of Semiotics (ACS), marking the international conference’s first edition in India. The two-day conference, which commenced on Friday at the univer... [1547 chars]",
+            "url": "https://timesofindia.indiatimes.com/city/vadodara/nu-hosts-two-day-asian-congress-of-semiotics/articleshow/136232294.cms",
+            "image": "https://static.toiimg.com/thumb/msid-136232293,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+            "publishedAt": "2026-11-28T04:00:00Z",
+            "lang": "en",
+            "source": {
+                "id": "9a9a0fb79c70bbf499d39baca94921ae",
+                "name": "Times of India",
+                "url": "https://timesofindia.indiatimes.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "01b6a2bff521b480d4f6349cc305931e",
+            "title": "AI micro dramas turn China's entertainment industry on its head",
+            "description": "AI has transformed China's entertainment industry, and even those who have lost their jobs to it still find themselves captured by its allure.",
+            "content": "Until a few months ago, Oksana had her pick of acting jobs in China.\nThe 26-year-old was booked back-to-back to work on short-drama projects, usually bite-sized serialised videos made specifically for mobile viewing.\nBut this year, that work has all ... [3893 chars]",
+            "url": "https://www.abc.net.au/news/2026-11-28/ai-microdramas-disrupt-china-entertainment-industry/107421952",
+            "image": "https://live-production.wcms.abc-cdn.net.au/3fb2e55ea6824b6c4845f7d0c49deb55?impolicy=wcms_watermark_news&cropH=2385&cropW=4240&xPos=0&yPos=223&width=862&height=485&imformat=generic",
+            "publishedAt": "2026-11-28T03:50:39Z",
+            "lang": "en",
+            "source": {
+                "id": "7b4f42ae3a5b2e91e272ab26ccca6128",
+                "name": "ABC (Australian Broadcasting Corporation)",
+                "url": "https://www.abc.net.au",
+                "country": "au"
+            }
+        },
+        {
+            "id": "9675f7d7adf96862228df2f93164a76f",
+            "title": "Wall St Week Ahead: Volatile stock market confronts jobs data, rate view as next tests",
+            "description": "Investor anxiety rises in response to ongoing fluctuations in AI stocks as the U.S. employment report draws near. The labor market data expected next week could significantly influence the Federal Reserve's interest rate strategies. Although Nvidia CEO Jensen Huang's reinstatement offered a momentary boost, doubts linger regarding the AI industry's stability.",
+            "content": "Severe volatility for AI-related stocks has investors on edge as they head into next week focused on the monthly US employment report and its implications for more market-rattling interest rate hikes from the Federal Reserve.\nUS stocks have swung wil... [6299 chars]",
+            "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-st-week-ahead-volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests/articleshow/136237710.cms",
+            "image": "https://img.etimg.com/thumb/msid-136237760,width-1200,height-900,imgsize-76948,overlay-etmarkets/articleshow.jpg",
+            "publishedAt": "2026-11-28T03:47:00Z",
             "lang": "en",
             "source": {
                 "id": "5464668c1f0466950a0b2fab5249ec6c",
@@ -87,82 +119,50 @@
             }
         },
         {
-            "id": "61aae682c1601a37f2ecac015b706f3c",
-            "title": "2026 Xinwei Education Forum Brings Together Experts from over 30 Countries to Explore AI",
-            "description": "SANYA, China, Nov. 27, 2026 /PRNewswire/ -- The 2026 Xinwei Education Forum, themed 'Artificial Intelligence Development and Higher Education Transformation,' concluded in Sanya, Hainan Province, China, on November 20. Hosted by Geely Talent Development Group and co-organized by Xinwei Technology,...",
-            "content": "SANYA, China, Nov. 27, 2026 /PRNewswire/ -- The 2026 Xinwei Education Forum, themed \"Artificial Intelligence Development and Higher Education Transformation,\" concluded in Sanya, Hainan Province, China, on November 20. Hosted by Geely Talent Developm... [4160 chars]",
-            "url": "https://www.tribuneindia.com/news/business/2026-xinwei-education-forum-brings-together-experts-from-over-30-countries-to-explore-ai-driven-higher-education-reform/",
-            "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTU1MzQ3NzIwLWVhMjQtMTFmMS05MzQzLTdiNzlkNDBmMWQ3OC5qcGc=",
-            "publishedAt": "2026-11-27T05:31:15Z",
+            "id": "4ce4ad3fb3010736c1caa05e12d4a8ce",
+            "title": "OpenAI countersues Apple, accuses iPhone maker of stealing trade secrets, blocking rivals",
+            "description": "OpenAI has countersued Apple, accusing the tech giant of stealing trade secrets and blocking suppliers to hinder OpenAI's AI-powered hardware development. The legal feud highlights rising tensions in AI innovation and talent competition.",
+            "content": "The lawsuit, filed in a federal court in northern California on Friday, November 27, comes months after Apple sued OpenAI over allegations that the AI company hired away its employees to gain access to its technology.\nIn its counterclaims, OpenAI acc... [3414 chars]",
+            "url": "https://www.financialexpress.com/world-news/openai-countersues-apple-accuses-iphone-maker-of-stealing-trade-secrets-blocking-rivals/4395838/",
+            "image": "https://images.financialexpressdigital.com/2026/07/openai-vs-apple-lawsuit.jpg",
+            "publishedAt": "2026-11-28T03:43:34Z",
             "lang": "en",
             "source": {
-                "id": "c5725557f39c24c8b029ee39900a8406",
-                "name": "The Tribune",
-                "url": "https://www.tribuneindia.com",
+                "id": "63361c66f51ee0c82a5325ba1c7b8d06",
+                "name": "The Financial Express",
+                "url": "https://www.financialexpress.com",
                 "country": "in"
             }
         },
         {
-            "id": "c506ee833558690a1abce7d8e9e934da",
-            "title": "Black Friday’s new playbook: Early deals, essentials in carts and AI nudging clicks",
-            "description": "The U.S. retail industry’s Black Friday has arrived. NEW YORK (AP) — The U.S. retail industry’s version of the Super Bowl is here with",
-            "content": "The U.S. retail industry’s Black Friday has arrived.\nNEW YORK (AP) — The U.S. retail industry’s version of the Super Bowl is here with the arrival of Black Friday, an occasion that sellers online and in stores seize to drive year-end sales. This year... [5243 chars]",
-            "url": "https://www.breitbart.com/news/black-fridays-new-playbook-early-deals-essentials-in-carts-and-ai-nudging-clicks/",
-            "image": "https://media.breitbart.com/media/2026/11/wi/ap/black-friday-shopping-33514-black-friday-shopping-shoppers-walk-manhattan-avenue-york-saturday-640x335.jpg",
-            "publishedAt": "2026-11-27T05:31:01Z",
+            "id": "e4c92df05172761fd025e68a986a6c6b",
+            "title": "Kazakhstan’s Nvidia Plans Put U.S. Export Rules in Focus as Astana Welcomes Sberbank and Yandex",
+            "description": "Kazakhstan is welcoming Russian tech firms Sberbank and Yandex as Freedom Holding plans a $2 billion AI hub powered by Nvidia chips. Traders and consumers could gain affordable digital tools and better Kazakh-language services, while policymakers face decisions on power supply, data protection and compliance with U.S. export controls.",
+            "content": "Kazakhstan is courting Russian technology companies while laying the groundwork for an AI industry powered by American chips. On November 26, President Kassym-Jomart Tokayev told Russian President Vladimir Putin in Moscow that Kazakhstan supported th... [4785 chars]",
+            "url": "https://www.devdiscourse.com/article/technology/4012950-kazakhstans-nvidia-plans-put-us-export-rules-in-focus-as-astana-welcomes-sberbank-and-yandex",
+            "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/27_11_2026_09_53_40_914647.png&width=920&format=jpeg",
+            "publishedAt": "2026-11-28T03:37:09Z",
             "lang": "en",
             "source": {
-                "id": "85b540771682043e2a9f294068f5345b",
-                "name": "Breitbart News Network",
-                "url": "https://www.breitbart.com",
-                "country": "us"
-            }
-        },
-        {
-            "id": "7e251b6f36e3e409edcdada0d17eae8f",
-            "title": "Pakistan Teen's Chats With Claud AI Prompt FBI Alert; Arrested Over Alleged School Bomb Plot",
-            "description": "A 17-year-old in Lahore was arrested after chats with AI chatbot Claude allegedly revealed plans to build a bomb and attack a college., Asia, Times Now",
-            "content": "Pakistan Teen's Chats With Claud AI Prompt FBI Alert; Arrested Over Alleged School Bomb Plot (Representational image)\nPhoto : iStock\nLahore: Pakistan's cybercrime agency has arrested a 17-year-old student in Lahore after his interactions with AI chat... [2168 chars]",
-            "url": "https://www.timesnownews.com/world/asia/pakistan-teens-chats-with-claud-ai-prompt-fbi-alert-arrested-over-alleged-school-bomb-plot-article-156573418",
-            "image": "https://images.timesnownews.com/thumb/msid-156573423,thumbsize-43390,width-1280,height-720,resizemode-75/156573423.jpg",
-            "publishedAt": "2026-11-27T05:30:03Z",
-            "lang": "en",
-            "source": {
-                "id": "d708b971b2f5b1049778dcf0e6f9ef3e",
-                "name": "Times Now",
-                "url": "https://www.timesnownews.com",
+                "id": "c6a01ba91c1a2bc3f53f4707110bfee5",
+                "name": "Devdiscourse",
+                "url": "https://www.devdiscourse.com",
                 "country": "in"
             }
         },
         {
-            "id": "fbf5fa25c5fb1ef115f125f33b870537",
-            "title": "\"AI Kid Of India\" Raul Jon Aju Posts Selfie With Russian President Vladimir Putin, Goes Viral",
-            "description": "Popularly known as the \"AI Kid of India\", Raul has gained attention for developing AI tools, training people in the technology and turning his passion for artificial intelligence into a startup.",
-            "content": "Raul Jon Aju, 17-year-old entrepreneur from Kerala, is going viral for clicking a selfie with Russian President Vladimir Putin at an international AI conference in Moscow. The teenager has posted the moment on his Instagram page as well. \"Still tryin... [1703 chars]",
-            "url": "https://www.ndtv.com/india-news/ai-kid-of-india-raul-jon-aju-posts-selfie-with-russian-president-vladimir-putin-goes-viral-12383324",
-            "image": "https://c.ndtvimg.com/2026-11/jbb7iufs_raul-jon-paul-putin_625x300_27_November_26.jpeg",
-            "publishedAt": "2026-11-27T05:28:25Z",
+            "id": "7b4af86e55791674b7bcef72e3a48d54",
+            "title": "OpenAI sues Apple, claims iPhone maker rehired ex-worker to steal its secret AI device plans",
+            "description": "OpenAI has fired back at Apple with a countersuit accusing the tech giant of stealing trade secrets and pressuring hardware suppliers not to work on",
+            "content": "OpenAI countersues Apple\nOpenAI has fired back at Apple with a countersuit accusing the tech giant of stealing trade secrets and pressuring hardware suppliers not to work on OpenAI’s upcoming devices. The legal escalation comes after Apple previously... [3440 chars]",
+            "url": "https://timesofindia.indiatimes.com/technology/tech-news/openai-sues-apple-claims-iphone-maker-rehired-ex-worker-to-steal-its-secret-ai-device-plans/articleshow/136237507.cms",
+            "image": "https://static.toiimg.com/thumb/msid-136237522,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+            "publishedAt": "2026-11-28T03:36:00Z",
             "lang": "en",
             "source": {
-                "id": "7daf04fa6272ed0a29583b211dcfe1d4",
-                "name": "NDTV.com",
-                "url": "https://www.ndtv.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "6502010c390901e1cb55ec61069bf03e",
-            "title": "Yuval Harari has a 3-part formula to beat AI, and engineers should listen",
-            "description": "Israeli historian Yuval Noah Harari believes the future is unpredictable because of AI. But to stay ahead, he says, we must focus on things where AI is still far less capable.",
-            "content": "What do you do when AI is advancing at machine speed? How do you keep yourself relevant in the job market, and the society at large? According to Israeli historian Yuval Noah Harari, this will not happen if you stick to coding. Rather, he says, it's ... [2373 chars]",
-            "url": "https://www.indiatoday.in/technology/news/story/yuval-harari-has-a-3-part-formula-to-beat-ai-and-engineers-should-listen-3048029-2026-11-27",
-            "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/yuval-noah-harari-warns-ai-may-soon-control-finance-and-law--beyond-human-grasp-201649500-16x9.jpg?VersionId=124pwN09Yl1xmtZ_OAUQek4wJGA1x0bH",
-            "publishedAt": "2026-11-27T05:27:10Z",
-            "lang": "en",
-            "source": {
-                "id": "c73686fdf0e30639d57eddaf7a77236e",
-                "name": "India Today",
-                "url": "https://www.indiatoday.in",
+                "id": "9a9a0fb79c70bbf499d39baca94921ae",
+                "name": "Times of India",
+                "url": "https://timesofindia.indiatimes.com",
                 "country": "in"
             }
         }
