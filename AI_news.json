@@ -4,16 +4,48 @@
             "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
         }
     },
-    "totalArticles": 515608,
+    "totalArticles": 516038,
     "articles": [
         {
-            "id": "b925eb4bca5e4ca9f6e61768968b887b",
-            "title": "Former CJI BR Gavai Highlights Judicial Review in AI and Tech Laws",
-            "description": "Former CJI BR Gavai says courts must review AI and tech laws to protect rights, citing privacy rulings, IT Act provisions, and limits on internet shutdowns.",
-            "content": "Former CJI BR Gavai\nNagpur: Former Chief Justice of India BR Gavai on Friday said courts have struck down outcomes where artificial intelligence (AI) was misused, citing a ruling that relied on a judgment which never existed. Speaking on separation o... [1994 chars]",
-            "url": "https://timesofindia.indiatimes.com/city/nagpur/former-cji-br-gavai-highlights-judicial-review-in-ai-and-tech-laws/articleshow/136232713.cms",
-            "image": "https://static.toiimg.com/thumb/msid-136232711,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-            "publishedAt": "2026-11-28T04:21:00Z",
+            "id": "2e46e74bc557932efabcc66a77b919db",
+            "title": "Listen: We're At The 'Uncontrollability Point', AI's Already Showing 'Sci-Fi Behaviors That Always End Bad'",
+            "description": "ZeroHedge - On a long enough timeline, the survival rate for everyone drops to zero",
+            "content": "AI lab insiders believe machines could start building smarter machines on their own within three to 12 months, according to Tristan Harris, co-founder of the Center for Humane Technology and the star of Netflix's The Social Dilemma.\nTowards the end o... [5297 chars]",
+            "url": "https://www.zerohedge.com/ai/watch-ai-already-demonstrating-sci-fi-behaviors-always-end-bad-warns-tristan-harris",
+            "image": "https://cms.zerohedge.com/sites/default/files/styles/16_9_max_700/public/2026-11/Recursive%20AI%2C%20empty%20operator%20chair.png?itok=1Ro1p2eq",
+            "publishedAt": "2026-11-29T04:30:00Z",
+            "lang": "en",
+            "source": {
+                "id": "26f1ac0f127e346707d5f2a114f4ceaf",
+                "name": "ZeroHedge",
+                "url": "https://www.zerohedge.com",
+                "country": "us"
+            }
+        },
+        {
+            "id": "e21662465cbbb9b68a683753b19b0428",
+            "title": "Plans move forward to fight bushfires with AI-powered satellites lasers fired from space",
+            "description": "The technology could help address out-of-date maps held by government agencies, with some more than a decade old.",
+            "content": "Lasers fired from space and artificially intelligent satellites could help authorities protect Australian homes from bushfires in future, pinpointing hazards from above.\nSydney company Spiral Blue has announced plans to use both technologies to creat... [2693 chars]",
+            "url": "https://7news.com.au/weather/natural-disasters/plans-move-forward-to-fight-bushfires-with-ai-powered-satellites-lasers-fired-from-space-c-23227324",
+            "image": "https://images.7news.com.au/publication/C-23227324/5ed58be013ba1b1db7514974f1c7e118980021f1-16x9-x0y0w1280h720.png?imwidth=1200",
+            "publishedAt": "2026-11-29T04:22:32Z",
+            "lang": "en",
+            "source": {
+                "id": "e0c33fc9d04ac3cbaad8f31915a02767",
+                "name": "7NEWS Australia",
+                "url": "https://7news.com.au",
+                "country": "au"
+            }
+        },
+        {
+            "id": "ab91da4527c1454364b0ab72b3e32063",
+            "title": "P versus NP problem: AI close to solving maths' biggest mystery that could put the world's secrets at risk - report",
+            "description": "Artificial intelligence is seen as having the potential to make a breakthrough in one of computer science's biggest unanswered questions.",
+            "content": "Can AI solve P versus NP? Encryption's future hangs on it\nArtificial intelligence is seen as having the potential to make a breakthrough in one of computer science's biggest unanswered questions. If it solves the equation, it could reshape everything... [5005 chars]",
+            "url": "https://timesofindia.indiatimes.com/world/rest-of-world/p-versus-np-problem-ai-close-to-solving-maths-biggest-mystery-that-could-put-the-worlds-secrets-at-risk-report/articleshow/136259075.cms",
+            "image": "https://static.toiimg.com/thumb/msid-136259477,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+            "publishedAt": "2026-11-29T04:10:00Z",
             "lang": "en",
             "source": {
                 "id": "9a9a0fb79c70bbf499d39baca94921ae",
@@ -23,29 +55,61 @@
             }
         },
         {
-            "id": "80c23110162ad9b47436df65d87906ff",
-            "title": "Researchers explore the use of AI and smart sensors to improve food safety quickly, affordably",
-            "description": "The smartJAN project, developed by the eVIDA research group at the University of Deusto in collaboration with Kernet and Fundación Miranda, has completed the development of a functional prototype capable of detecting the presence of LTPs (lipid transfer proteins), a family of plant proteins that includes allergens capable of triggering severe allergic reactions. These allergens are particularly relevant in the Mediterranean region.",
-            "content": "The smartJAN project, developed by the eVIDA research group at the University of Deusto in collaboration with Kernet and Fundación Miranda, has completed the development of a functional prototype capable of detecting the presence of LTPs (lipid trans... [2473 chars]",
-            "url": "https://phys.org/news/2026-11-explore-ai-smart-sensors-food.html",
-            "image": "https://scx2.b-cdn.net/gfx/news/hires/2022/peaches.jpg",
-            "publishedAt": "2026-11-28T04:20:02Z",
+            "id": "040d6551c7b3ebc6e1161af2439c6c59",
+            "title": "Abhishek Banerjee releases video clips purportedly showing cops filing affidavits in support of the Ritabrata faction of Trinamool Congress",
+            "description": "Abhishek Banerjee alleges police forged affidavits backing Ritabrata faction’s EC claim; Kalna police file FIR accusing him of airing an AI fake video.",
+            "content": "Abhishek Banerjee addresses a press conference in New Delhi on Saturday\nKolkata: Trinamool national general secretary Abhishek Banerjee on Saturday released video clips purportedly showing cops at Kalna police station filing affidavits in support of ... [4119 chars]",
+            "url": "https://timesofindia.indiatimes.com/city/kolkata/abhishek-banerjee-releases-video-clips-purportedly-showing-cops-filing-affidavits-in-support-of-the-ritabrata-faction-of-trinamool-congress/articleshow/136254985.cms",
+            "image": "https://static.toiimg.com/thumb/msid-136254984,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+            "publishedAt": "2026-11-29T04:08:00Z",
             "lang": "en",
             "source": {
-                "id": "263578fdccd92a76494cd34055806fcc",
-                "name": "Phys.org",
-                "url": "https://phys.org",
-                "country": "gb"
+                "id": "9a9a0fb79c70bbf499d39baca94921ae",
+                "name": "Times of India",
+                "url": "https://timesofindia.indiatimes.com",
+                "country": "in"
             }
         },
         {
-            "id": "aec2b4359a233f89b7b1dc3522005795",
-            "title": "AI job fears drive students back to core engineering courses in Gujarat",
-            "description": "Mechanical, Electrical, Civil and Electronics witness a three-fold spike; Computer Engineering admission falls from 26,331 to 23,640",
-            "content": "Several students like Patel have preferred core engineering courses over computing-related disciplines, enrolment data for the new academic term across the 140 engineering colleges in Gujarat shows.\nTill last year, an average of 1,500 students would ... [4221 chars]",
-            "url": "https://indianexpress.com/article/cities/ahmedabad/gujarat-core-engineering-admissions-spike-computer-science-drop-ai-job-fears-10981976/",
-            "image": "https://images.indianexpress.com/2026/11/engineering-ai.jpg",
-            "publishedAt": "2026-11-28T04:01:10Z",
+            "id": "dabd6702f169b187af9c18c5757f0a3d",
+            "title": "Can AI diagnose breast cancer faster? A major trial aims to find out",
+            "description": "Britain's National Health Service has launched a major trial to see if artificial intelligence can help diagnose breast cancer earlier.",
+            "content": "LONDON: Britain's National Health Service has launched a major trial to see if artificial intelligence can help diagnose breast cancer earlier.\nThe EDITH study, or Early Detection using Information Technology in Health, invites 660,000 women in Engla... [2337 chars]",
+            "url": "https://www.thestar.com.my/tech/tech-news/2026/11/29/can-aidiagnose-breast-cancer-fastera-major-trial-aims-to-find-out",
+            "image": "https://apicms.thestar.com.my/uploads/images/2026/11/27/4234501.jpg",
+            "publishedAt": "2026-11-29T04:00:00Z",
+            "lang": "en",
+            "source": {
+                "id": "1e30d944d63d9090db5a2c2e28a8772f",
+                "name": "The Star",
+                "url": "https://www.thestar.com.my",
+                "country": "my"
+            }
+        },
+        {
+            "id": "755bf90aeb07290317daadffbec19c88",
+            "title": "Fed warns US banks face nearly $1 trillion in AI exposure",
+            "description": "The Federal Reserve's latest financial stability report flags rapid debt growth tied to AI infrastructure as a rising concern for the banking system",
+            "content": "The Federal Reserve has put a number on Wall Street’s AI appetite, and it is a big one. The largest US bank holding companies have built up nearly $1 trillion in exposure to firms involved in AI infrastructure.\nThe figure comes from the Fed’s Novembe... [2565 chars]",
+            "url": "https://www.europesays.com/3408243/",
+            "image": "https://www.europesays.com/wp-content/uploads/2026/11/1795924752.jpeg",
+            "publishedAt": "2026-11-29T03:59:10Z",
+            "lang": "en",
+            "source": {
+                "id": "ed23d65928efaec6669dd2212a773d9f",
+                "name": "EUROPE SAYS",
+                "url": "https://www.europesays.com",
+                "country": "us"
+            }
+        },
+        {
+            "id": "ad60fdbf332cfb3ee9faeb235d6c145f",
+            "title": "Russian AI model fills void in unfinished Gogol novel. Not everyone is happy",
+            "description": "Born in what is now Ukraine, then part of the Russian empire, Gogol wrote his major works in Russian.",
+            "content": "Linguists, engineers and historians were all involved in the project by GigaChat, an AI model developed by banking and tech conglomerate Sber. The person in charge, ​Vladislav ​Otroshenko, said it had taken about four months for the ⁠machine to devel... [1925 chars]",
+            "url": "https://indianexpress.com/article/technology/artificial-intelligence/russian-ai-model-fills-void-in-unfinished-gogol-novel-not-everyone-is-happy-10983010/",
+            "image": "https://images.indianexpress.com/2026/10/artificial-intelligence_20260915091944_20261011210638.jpg",
+            "publishedAt": "2026-11-29T03:39:35Z",
             "lang": "en",
             "source": {
                 "id": "6a3aad3dbb44ac873f72b594aaea22c4",
@@ -55,61 +119,13 @@
             }
         },
         {
-            "id": "3d972134d56ba590bb523bf942203795",
-            "title": "South Africa needs an AI readiness strategy, not a Silicon Valley study tour",
-            "description": "President Cyril Ramaphosa's Silicon Valley tour highlights South Africa's ambition in artificial intelligence, but exposure cannot replace domestic…",
-            "content": "President Cyril Ramaphosa's recent visit to Silicon Valley raises an important question about South Africa's ambitions in artificial intelligence (AI); do we understand what it takes to build national AI capabilities, or are we confusing exposure to ... [7023 chars]",
-            "url": "https://mg.co.za/thought-leader/2026-11-28-south-africa-needs-an-ai-readiness-strategy-not-a-silicon-valley-study-tour/",
-            "image": "https://images.newsteam.io/image/400/GbSdY1y2zcmzs6tb72c8pimsxYQtpQ5WeEaxr5Y9AxjZJGA8P2Zp3rYB87SDvhGYrfgn4g86L4f9cqBV2E49LCEonbmUCethsMSk17vu4fqsHGhgK1vTEC9BLZP4w1yTvcgqzCKzHR99VRx6byG2d",
-            "publishedAt": "2026-11-28T04:00:25Z",
-            "lang": "en",
-            "source": {
-                "id": "5bf0bdeb15a50383d0bd0c332086a129",
-                "name": "Mail & Guardian",
-                "url": "https://mg.co.za",
-                "country": "za"
-            }
-        },
-        {
-            "id": "858b89bb626f7df48981eb6683949879",
-            "title": "NU hosts two-day Asian Congress of Semiotics",
-            "description": "Navrachana University hosts the third Asian Congress of Semiotics in Vadodara, uniting scholars from 10+ countries on design, AI and meaning-making.",
-            "content": "Participants at the conference\nVadodara: Navrachana University (NU) is hosting the third Asian Congress of Semiotics (ACS), marking the international conference’s first edition in India. The two-day conference, which commenced on Friday at the univer... [1547 chars]",
-            "url": "https://timesofindia.indiatimes.com/city/vadodara/nu-hosts-two-day-asian-congress-of-semiotics/articleshow/136232294.cms",
-            "image": "https://static.toiimg.com/thumb/msid-136232293,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-            "publishedAt": "2026-11-28T04:00:00Z",
-            "lang": "en",
-            "source": {
-                "id": "9a9a0fb79c70bbf499d39baca94921ae",
-                "name": "Times of India",
-                "url": "https://timesofindia.indiatimes.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "01b6a2bff521b480d4f6349cc305931e",
-            "title": "AI micro dramas turn China's entertainment industry on its head",
-            "description": "AI has transformed China's entertainment industry, and even those who have lost their jobs to it still find themselves captured by its allure.",
-            "content": "Until a few months ago, Oksana had her pick of acting jobs in China.\nThe 26-year-old was booked back-to-back to work on short-drama projects, usually bite-sized serialised videos made specifically for mobile viewing.\nBut this year, that work has all ... [3893 chars]",
-            "url": "https://www.abc.net.au/news/2026-11-28/ai-microdramas-disrupt-china-entertainment-industry/107421952",
-            "image": "https://live-production.wcms.abc-cdn.net.au/3fb2e55ea6824b6c4845f7d0c49deb55?impolicy=wcms_watermark_news&cropH=2385&cropW=4240&xPos=0&yPos=223&width=862&height=485&imformat=generic",
-            "publishedAt": "2026-11-28T03:50:39Z",
-            "lang": "en",
-            "source": {
-                "id": "7b4f42ae3a5b2e91e272ab26ccca6128",
-                "name": "ABC (Australian Broadcasting Corporation)",
-                "url": "https://www.abc.net.au",
-                "country": "au"
-            }
-        },
-        {
-            "id": "9675f7d7adf96862228df2f93164a76f",
-            "title": "Wall St Week Ahead: Volatile stock market confronts jobs data, rate view as next tests",
-            "description": "Investor anxiety rises in response to ongoing fluctuations in AI stocks as the U.S. employment report draws near. The labor market data expected next week could significantly influence the Federal Reserve's interest rate strategies. Although Nvidia CEO Jensen Huang's reinstatement offered a momentary boost, doubts linger regarding the AI industry's stability.",
-            "content": "Severe volatility for AI-related stocks has investors on edge as they head into next week focused on the monthly US employment report and its implications for more market-rattling interest rate hikes from the Federal Reserve.\nUS stocks have swung wil... [6299 chars]",
-            "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-st-week-ahead-volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests/articleshow/136237710.cms",
-            "image": "https://img.etimg.com/thumb/msid-136237760,width-1200,height-900,imgsize-76948,overlay-etmarkets/articleshow.jpg",
-            "publishedAt": "2026-11-28T03:47:00Z",
+            "id": "70d19a469225d34309c356be972797a1",
+            "title": "Charting global economy: India manufacturing leads as private sector growth holds steady",
+            "description": "US consumer spending has leveled off after a spike earlier in the year, indicating that families might be gearing up for the holiday season. In Europe, inflation has dipped in both France and Spain, bringing relief to policymakers. Meanwhile, Germany's economy is showing strength, thanks to robust exports and advancements in AI, while France faces sluggish growth.",
+            "content": "Synopsis\nUS consumer spending has leveled off after a spike earlier in the year, indicating that families might be gearing up for the holiday season. In Europe, inflation has dipped in both France and Spain, bringing relief to policymakers. Meanwhile... [4899 chars]",
+            "url": "https://economictimes.indiatimes.com/small-biz/trade/exports/insights/charting-global-economy-india-manufacturing-leads-as-private-sector-growth-holds-steady/articleshow/136258914.cms",
+            "image": "https://img.etimg.com/thumb/msid-136258929,width-1200,height-900,imgsize-117788,overlay-etrise/articleshow.jpg",
+            "publishedAt": "2026-11-29T03:37:00Z",
             "lang": "en",
             "source": {
                 "id": "5464668c1f0466950a0b2fab5249ec6c",
@@ -119,50 +135,34 @@
             }
         },
         {
-            "id": "4ce4ad3fb3010736c1caa05e12d4a8ce",
-            "title": "OpenAI countersues Apple, accuses iPhone maker of stealing trade secrets, blocking rivals",
-            "description": "OpenAI has countersued Apple, accusing the tech giant of stealing trade secrets and blocking suppliers to hinder OpenAI's AI-powered hardware development. The legal feud highlights rising tensions in AI innovation and talent competition.",
-            "content": "The lawsuit, filed in a federal court in northern California on Friday, November 27, comes months after Apple sued OpenAI over allegations that the AI company hired away its employees to gain access to its technology.\nIn its counterclaims, OpenAI acc... [3414 chars]",
-            "url": "https://www.financialexpress.com/world-news/openai-countersues-apple-accuses-iphone-maker-of-stealing-trade-secrets-blocking-rivals/4395838/",
-            "image": "https://images.financialexpressdigital.com/2026/07/openai-vs-apple-lawsuit.jpg",
-            "publishedAt": "2026-11-28T03:43:34Z",
+            "id": "18a49314c459036ebae3ec3742b903b0",
+            "title": "\"The best use of AI in a court is the boring one\": Former CJI DY Chandrachud says decision must belong to judges",
+            "description": "Former CJI DY Chandrachud said AI can assist courts with routine tasks such as transcription, translation and case management, but stressed that judges must retain responsibility for decisions, while calling for safeguards to ensure transparency, accountability and data security.",
+            "content": "At a time when rapidly evolving artificial intelligence (AI) technology is reshaping the way things are done, former Chief Justice of India (CJI) DY Chandrachud on Saturday said that while AI can help courts with dull and routine tasks, decisions and... [3765 chars]",
+            "url": "https://www.livemint.com/ai/artificial-intelligence/the-best-use-of-ai-in-a-court-is-the-boring-one-former-cji-dy-chandrachud-says-decision-must-belong-to-judges-11795922647223.html",
+            "image": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/PTI07-29-2024-000274A-0_1722947848784_1795922832568_kdSD_246e7c08-39ac-4cfa-a57c-63493480c009_93lH.jpg",
+            "publishedAt": "2026-11-29T03:32:27Z",
             "lang": "en",
             "source": {
-                "id": "63361c66f51ee0c82a5325ba1c7b8d06",
-                "name": "The Financial Express",
-                "url": "https://www.financialexpress.com",
+                "id": "3bd4bd306c42647825fa42989624c036",
+                "name": "Livemint",
+                "url": "https://www.livemint.com",
                 "country": "in"
             }
         },
         {
-            "id": "e4c92df05172761fd025e68a986a6c6b",
-            "title": "Kazakhstan’s Nvidia Plans Put U.S. Export Rules in Focus as Astana Welcomes Sberbank and Yandex",
-            "description": "Kazakhstan is welcoming Russian tech firms Sberbank and Yandex as Freedom Holding plans a $2 billion AI hub powered by Nvidia chips. Traders and consumers could gain affordable digital tools and better Kazakh-language services, while policymakers face decisions on power supply, data protection and compliance with U.S. export controls.",
-            "content": "Kazakhstan is courting Russian technology companies while laying the groundwork for an AI industry powered by American chips. On November 26, President Kassym-Jomart Tokayev told Russian President Vladimir Putin in Moscow that Kazakhstan supported th... [4785 chars]",
-            "url": "https://www.devdiscourse.com/article/technology/4012950-kazakhstans-nvidia-plans-put-us-export-rules-in-focus-as-astana-welcomes-sberbank-and-yandex",
-            "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/27_11_2026_09_53_40_914647.png&width=920&format=jpeg",
-            "publishedAt": "2026-11-28T03:37:09Z",
+            "id": "5c5901cbc50ab0ac12e0777e4bcaceb2",
+            "title": "Amazon Alexa+ review: Finally, a good reason to speak with your smart speaker again",
+            "description": "Amazon's new and updated Alexa+ fixes many of the issues of the old voice assistant, and takes a big step towards designing an AI assistant for the smart home",
+            "content": "The experience improves further on Echo Show devices. A screen is not necessary for Alexa+, but it helps. Smart-home controls are now more visual and contextual. Ask Alexa to turn on a connected light and related controls for colour or brightness app... [3955 chars]",
+            "url": "https://www.livemint.com/mint-lounge/business-of-life/amazon-alexa-plus-smart-speaker-review-ai-11795858667941.html",
+            "image": "https://www.livemint.com/lm-img/img/2026/11/28/1600x900/logo/alexa_plus_amazon_1795858843540_9pYO_1795858855523_4HtL_9a1e77b2-81c9-48ad-86d3-390a128901a5_1fYa.jpg",
+            "publishedAt": "2026-11-29T03:30:54Z",
             "lang": "en",
             "source": {
-                "id": "c6a01ba91c1a2bc3f53f4707110bfee5",
-                "name": "Devdiscourse",
-                "url": "https://www.devdiscourse.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "7b4af86e55791674b7bcef72e3a48d54",
-            "title": "OpenAI sues Apple, claims iPhone maker rehired ex-worker to steal its secret AI device plans",
-            "description": "OpenAI has fired back at Apple with a countersuit accusing the tech giant of stealing trade secrets and pressuring hardware suppliers not to work on",
-            "content": "OpenAI countersues Apple\nOpenAI has fired back at Apple with a countersuit accusing the tech giant of stealing trade secrets and pressuring hardware suppliers not to work on OpenAI’s upcoming devices. The legal escalation comes after Apple previously... [3440 chars]",
-            "url": "https://timesofindia.indiatimes.com/technology/tech-news/openai-sues-apple-claims-iphone-maker-rehired-ex-worker-to-steal-its-secret-ai-device-plans/articleshow/136237507.cms",
-            "image": "https://static.toiimg.com/thumb/msid-136237522,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-            "publishedAt": "2026-11-28T03:36:00Z",
-            "lang": "en",
-            "source": {
-                "id": "9a9a0fb79c70bbf499d39baca94921ae",
-                "name": "Times of India",
-                "url": "https://timesofindia.indiatimes.com",
+                "id": "3bd4bd306c42647825fa42989624c036",
+                "name": "Livemint",
+                "url": "https://www.livemint.com",
                 "country": "in"
             }
         }
