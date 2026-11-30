@@ -4,128 +4,16 @@
             "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
         }
     },
-    "totalArticles": 516038,
+    "totalArticles": 516634,
     "articles": [
         {
-            "id": "2e46e74bc557932efabcc66a77b919db",
-            "title": "Listen: We're At The 'Uncontrollability Point', AI's Already Showing 'Sci-Fi Behaviors That Always End Bad'",
-            "description": "ZeroHedge - On a long enough timeline, the survival rate for everyone drops to zero",
-            "content": "AI lab insiders believe machines could start building smarter machines on their own within three to 12 months, according to Tristan Harris, co-founder of the Center for Humane Technology and the star of Netflix's The Social Dilemma.\nTowards the end o... [5297 chars]",
-            "url": "https://www.zerohedge.com/ai/watch-ai-already-demonstrating-sci-fi-behaviors-always-end-bad-warns-tristan-harris",
-            "image": "https://cms.zerohedge.com/sites/default/files/styles/16_9_max_700/public/2026-11/Recursive%20AI%2C%20empty%20operator%20chair.png?itok=1Ro1p2eq",
-            "publishedAt": "2026-11-29T04:30:00Z",
-            "lang": "en",
-            "source": {
-                "id": "26f1ac0f127e346707d5f2a114f4ceaf",
-                "name": "ZeroHedge",
-                "url": "https://www.zerohedge.com",
-                "country": "us"
-            }
-        },
-        {
-            "id": "e21662465cbbb9b68a683753b19b0428",
-            "title": "Plans move forward to fight bushfires with AI-powered satellites lasers fired from space",
-            "description": "The technology could help address out-of-date maps held by government agencies, with some more than a decade old.",
-            "content": "Lasers fired from space and artificially intelligent satellites could help authorities protect Australian homes from bushfires in future, pinpointing hazards from above.\nSydney company Spiral Blue has announced plans to use both technologies to creat... [2693 chars]",
-            "url": "https://7news.com.au/weather/natural-disasters/plans-move-forward-to-fight-bushfires-with-ai-powered-satellites-lasers-fired-from-space-c-23227324",
-            "image": "https://images.7news.com.au/publication/C-23227324/5ed58be013ba1b1db7514974f1c7e118980021f1-16x9-x0y0w1280h720.png?imwidth=1200",
-            "publishedAt": "2026-11-29T04:22:32Z",
-            "lang": "en",
-            "source": {
-                "id": "e0c33fc9d04ac3cbaad8f31915a02767",
-                "name": "7NEWS Australia",
-                "url": "https://7news.com.au",
-                "country": "au"
-            }
-        },
-        {
-            "id": "ab91da4527c1454364b0ab72b3e32063",
-            "title": "P versus NP problem: AI close to solving maths' biggest mystery that could put the world's secrets at risk - report",
-            "description": "Artificial intelligence is seen as having the potential to make a breakthrough in one of computer science's biggest unanswered questions.",
-            "content": "Can AI solve P versus NP? Encryption's future hangs on it\nArtificial intelligence is seen as having the potential to make a breakthrough in one of computer science's biggest unanswered questions. If it solves the equation, it could reshape everything... [5005 chars]",
-            "url": "https://timesofindia.indiatimes.com/world/rest-of-world/p-versus-np-problem-ai-close-to-solving-maths-biggest-mystery-that-could-put-the-worlds-secrets-at-risk-report/articleshow/136259075.cms",
-            "image": "https://static.toiimg.com/thumb/msid-136259477,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-            "publishedAt": "2026-11-29T04:10:00Z",
-            "lang": "en",
-            "source": {
-                "id": "9a9a0fb79c70bbf499d39baca94921ae",
-                "name": "Times of India",
-                "url": "https://timesofindia.indiatimes.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "040d6551c7b3ebc6e1161af2439c6c59",
-            "title": "Abhishek Banerjee releases video clips purportedly showing cops filing affidavits in support of the Ritabrata faction of Trinamool Congress",
-            "description": "Abhishek Banerjee alleges police forged affidavits backing Ritabrata faction’s EC claim; Kalna police file FIR accusing him of airing an AI fake video.",
-            "content": "Abhishek Banerjee addresses a press conference in New Delhi on Saturday\nKolkata: Trinamool national general secretary Abhishek Banerjee on Saturday released video clips purportedly showing cops at Kalna police station filing affidavits in support of ... [4119 chars]",
-            "url": "https://timesofindia.indiatimes.com/city/kolkata/abhishek-banerjee-releases-video-clips-purportedly-showing-cops-filing-affidavits-in-support-of-the-ritabrata-faction-of-trinamool-congress/articleshow/136254985.cms",
-            "image": "https://static.toiimg.com/thumb/msid-136254984,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-            "publishedAt": "2026-11-29T04:08:00Z",
-            "lang": "en",
-            "source": {
-                "id": "9a9a0fb79c70bbf499d39baca94921ae",
-                "name": "Times of India",
-                "url": "https://timesofindia.indiatimes.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "dabd6702f169b187af9c18c5757f0a3d",
-            "title": "Can AI diagnose breast cancer faster? A major trial aims to find out",
-            "description": "Britain's National Health Service has launched a major trial to see if artificial intelligence can help diagnose breast cancer earlier.",
-            "content": "LONDON: Britain's National Health Service has launched a major trial to see if artificial intelligence can help diagnose breast cancer earlier.\nThe EDITH study, or Early Detection using Information Technology in Health, invites 660,000 women in Engla... [2337 chars]",
-            "url": "https://www.thestar.com.my/tech/tech-news/2026/11/29/can-aidiagnose-breast-cancer-fastera-major-trial-aims-to-find-out",
-            "image": "https://apicms.thestar.com.my/uploads/images/2026/11/27/4234501.jpg",
-            "publishedAt": "2026-11-29T04:00:00Z",
-            "lang": "en",
-            "source": {
-                "id": "1e30d944d63d9090db5a2c2e28a8772f",
-                "name": "The Star",
-                "url": "https://www.thestar.com.my",
-                "country": "my"
-            }
-        },
-        {
-            "id": "755bf90aeb07290317daadffbec19c88",
-            "title": "Fed warns US banks face nearly $1 trillion in AI exposure",
-            "description": "The Federal Reserve's latest financial stability report flags rapid debt growth tied to AI infrastructure as a rising concern for the banking system",
-            "content": "The Federal Reserve has put a number on Wall Street’s AI appetite, and it is a big one. The largest US bank holding companies have built up nearly $1 trillion in exposure to firms involved in AI infrastructure.\nThe figure comes from the Fed’s Novembe... [2565 chars]",
-            "url": "https://www.europesays.com/3408243/",
-            "image": "https://www.europesays.com/wp-content/uploads/2026/11/1795924752.jpeg",
-            "publishedAt": "2026-11-29T03:59:10Z",
-            "lang": "en",
-            "source": {
-                "id": "ed23d65928efaec6669dd2212a773d9f",
-                "name": "EUROPE SAYS",
-                "url": "https://www.europesays.com",
-                "country": "us"
-            }
-        },
-        {
-            "id": "ad60fdbf332cfb3ee9faeb235d6c145f",
-            "title": "Russian AI model fills void in unfinished Gogol novel. Not everyone is happy",
-            "description": "Born in what is now Ukraine, then part of the Russian empire, Gogol wrote his major works in Russian.",
-            "content": "Linguists, engineers and historians were all involved in the project by GigaChat, an AI model developed by banking and tech conglomerate Sber. The person in charge, ​Vladislav ​Otroshenko, said it had taken about four months for the ⁠machine to devel... [1925 chars]",
-            "url": "https://indianexpress.com/article/technology/artificial-intelligence/russian-ai-model-fills-void-in-unfinished-gogol-novel-not-everyone-is-happy-10983010/",
-            "image": "https://images.indianexpress.com/2026/10/artificial-intelligence_20260915091944_20261011210638.jpg",
-            "publishedAt": "2026-11-29T03:39:35Z",
-            "lang": "en",
-            "source": {
-                "id": "6a3aad3dbb44ac873f72b594aaea22c4",
-                "name": "The Indian Express",
-                "url": "https://indianexpress.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "70d19a469225d34309c356be972797a1",
-            "title": "Charting global economy: India manufacturing leads as private sector growth holds steady",
-            "description": "US consumer spending has leveled off after a spike earlier in the year, indicating that families might be gearing up for the holiday season. In Europe, inflation has dipped in both France and Spain, bringing relief to policymakers. Meanwhile, Germany's economy is showing strength, thanks to robust exports and advancements in AI, while France faces sluggish growth.",
-            "content": "Synopsis\nUS consumer spending has leveled off after a spike earlier in the year, indicating that families might be gearing up for the holiday season. In Europe, inflation has dipped in both France and Spain, bringing relief to policymakers. Meanwhile... [4899 chars]",
-            "url": "https://economictimes.indiatimes.com/small-biz/trade/exports/insights/charting-global-economy-india-manufacturing-leads-as-private-sector-growth-holds-steady/articleshow/136258914.cms",
-            "image": "https://img.etimg.com/thumb/msid-136258929,width-1200,height-900,imgsize-117788,overlay-etrise/articleshow.jpg",
-            "publishedAt": "2026-11-29T03:37:00Z",
+            "id": "7f9f840ad7c47188915537312208f216",
+            "title": "Japan's Nikkei closes at 2-week high as AI, domestic-demand plays rally",
+            "description": "Japan's Nikkei index achieved a remarkable two-week peak, driven by a surge in AI stocks and heightened investor interest. Wall Street's positive performance further invigorated this upward trend, resulting in notable gains within technology and consumer sectors. However, a downturn in the pharmaceutical industry tempered overall market performance, highlighting the complexities shaped by domestic and global influences.",
+            "content": "Synopsis\nJapan's Nikkei index achieved a remarkable two-week peak, driven by a surge in AI stocks and heightened investor interest. Wall Street's positive performance further invigorated this upward trend, resulting in notable gains within technology... [429 chars]",
+            "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-closes-at-2-week-high-as-ai-domestic-demand-plays-rally/articleshow/136288227.cms",
+            "image": "https://img.etimg.com/thumb/msid-136288292,width-1200,height-900,imgsize-251920,overlay-etmarkets/articleshow.jpg",
+            "publishedAt": "2026-11-30T08:34:00Z",
             "lang": "en",
             "source": {
                 "id": "5464668c1f0466950a0b2fab5249ec6c",
@@ -135,34 +23,146 @@
             }
         },
         {
-            "id": "18a49314c459036ebae3ec3742b903b0",
-            "title": "\"The best use of AI in a court is the boring one\": Former CJI DY Chandrachud says decision must belong to judges",
-            "description": "Former CJI DY Chandrachud said AI can assist courts with routine tasks such as transcription, translation and case management, but stressed that judges must retain responsibility for decisions, while calling for safeguards to ensure transparency, accountability and data security.",
-            "content": "At a time when rapidly evolving artificial intelligence (AI) technology is reshaping the way things are done, former Chief Justice of India (CJI) DY Chandrachud on Saturday said that while AI can help courts with dull and routine tasks, decisions and... [3765 chars]",
-            "url": "https://www.livemint.com/ai/artificial-intelligence/the-best-use-of-ai-in-a-court-is-the-boring-one-former-cji-dy-chandrachud-says-decision-must-belong-to-judges-11795922647223.html",
-            "image": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/PTI07-29-2024-000274A-0_1722947848784_1795922832568_kdSD_246e7c08-39ac-4cfa-a57c-63493480c009_93lH.jpg",
-            "publishedAt": "2026-11-29T03:32:27Z",
+            "id": "8119fb378794ab83c68c75ad54c9762f",
+            "title": "Gold, silver prices flat in India as dollar, AI rally pull metals in opposite directions",
+            "description": "Gold and Silver rate today in India: The AI stock rally is easing selling pressure on precious metals while supporting the dollar and Indian buyers are watching prices closely, with wedding-season demand offering some support.",
+            "content": "At the start of thweek, on Monday, both in the international market and in the Indian markets, prices are flat, with hardly any change from the previous close.\nOn November 30, gold price in India on the MCX opened at Rs 1,24,980 per 10 grams (Ahmedab... [8642 chars]",
+            "url": "https://www.financialexpress.com/market/gold-pulse/gold-silver-start-week-flat-why-are-stocks-and-dollar-pulling-in-opposite-directions/4397288/",
+            "image": "https://images.financialexpressdigital.com/2026/11/sgb_864fc9.jpg",
+            "publishedAt": "2026-11-30T08:33:01Z",
             "lang": "en",
             "source": {
-                "id": "3bd4bd306c42647825fa42989624c036",
-                "name": "Livemint",
-                "url": "https://www.livemint.com",
+                "id": "63361c66f51ee0c82a5325ba1c7b8d06",
+                "name": "The Financial Express",
+                "url": "https://www.financialexpress.com",
                 "country": "in"
             }
         },
         {
-            "id": "5c5901cbc50ab0ac12e0777e4bcaceb2",
-            "title": "Amazon Alexa+ review: Finally, a good reason to speak with your smart speaker again",
-            "description": "Amazon's new and updated Alexa+ fixes many of the issues of the old voice assistant, and takes a big step towards designing an AI assistant for the smart home",
-            "content": "The experience improves further on Echo Show devices. A screen is not necessary for Alexa+, but it helps. Smart-home controls are now more visual and contextual. Ask Alexa to turn on a connected light and related controls for colour or brightness app... [3955 chars]",
-            "url": "https://www.livemint.com/mint-lounge/business-of-life/amazon-alexa-plus-smart-speaker-review-ai-11795858667941.html",
-            "image": "https://www.livemint.com/lm-img/img/2026/11/28/1600x900/logo/alexa_plus_amazon_1795858843540_9pYO_1795858855523_4HtL_9a1e77b2-81c9-48ad-86d3-390a128901a5_1fYa.jpg",
-            "publishedAt": "2026-11-29T03:30:54Z",
+            "id": "676bdb5f632c29267f91ad8991a6a8ce",
+            "title": "AI Microdramas Still Need Human Hands, Say MNC, CapCut Execs",
+            "description": "At JAFF Market, MNC and CapCut execs said humans must control AI microdrama production as V+Short tops 10 million downloads.",
+            "content": "AI can speed up microdrama production, but people still have to stay in charge of it, executives from Indonesian media group MNC and ByteDance’s video-editing app CapCut said at JAFF Market in Yogyakarta.\nThaleb Wahyudi, head of AI production at MNC ... [1817 chars]",
+            "url": "https://variety.com/2026/film/news/ai-microdramas-need-human-hands-mnc-capcut-execs-1236960711/",
+            "image": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
+            "publishedAt": "2026-11-30T08:32:31Z",
             "lang": "en",
             "source": {
-                "id": "3bd4bd306c42647825fa42989624c036",
-                "name": "Livemint",
-                "url": "https://www.livemint.com",
+                "id": "e6688d6db992f469baa7352aac100378",
+                "name": "Variety",
+                "url": "https://variety.com",
+                "country": "us"
+            }
+        },
+        {
+            "id": "800cf443c3bbff1a60861ec8ccb58389",
+            "title": "AI Microdramas Still Need Human Hands, Say MNC, CapCut Execs",
+            "description": "At JAFF Market, MNC and CapCut execs said humans must control AI microdrama production as V+Short tops 10 million downloads.",
+            "content": "AI can speed up microdrama production, but people still have to stay in charge of it, executives from Indonesian media group MNC and ByteDance’s video-editing app CapCut said at JAFF Market in Yogyakarta.\nThaleb Wahyudi, head of AI production at MNC ... [1817 chars]",
+            "url": "https://variety.com/2026/film/asia/ai-microdramas-need-human-hands-mnc-capcut-execs-1236960711/",
+            "image": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
+            "publishedAt": "2026-11-30T08:32:31Z",
+            "lang": "en",
+            "source": {
+                "id": "e6688d6db992f469baa7352aac100378",
+                "name": "Variety",
+                "url": "https://variety.com",
+                "country": "us"
+            }
+        },
+        {
+            "id": "3bd491fb226eb70c33c8084a0375dab1",
+            "title": "AI Microdramas Still Need Human Hands, Say MNC, CapCut Execs",
+            "description": "At JAFF Market, MNC and CapCut execs said humans must control AI microdrama production as V+Short tops 10 million downloads.",
+            "content": "AI can speed up microdrama production, but people still have to stay in charge of it, executives from Indonesian media group MNC and ByteDance’s video-editing app CapCut said at JAFF Market in Yogyakarta.\nThaleb Wahyudi, head of AI production at MNC ... [1817 chars]",
+            "url": "https://variety.com/2026/film/markets-festivals/ai-microdramas-need-human-hands-mnc-capcut-execs-1236960711/",
+            "image": "https://variety.com/wp-content/uploads/2026/11/JAFF-AI-panel.jpg?w=1000&h=563&crop=1",
+            "publishedAt": "2026-11-30T08:32:31Z",
+            "lang": "en",
+            "source": {
+                "id": "e6688d6db992f469baa7352aac100378",
+                "name": "Variety",
+                "url": "https://variety.com",
+                "country": "us"
+            }
+        },
+        {
+            "id": "9c9339c941f3075ca966480bc2a8a6db",
+            "title": "Amazon's AWS adds tools to Quick productivity software to rival Google, Microsoft",
+            "description": "Amazon is set to enhance its Quick workplace productivity software with innovative AI features designed to improve the collaboration between AI agents and human users. This update will introduce automatic updates and smarter data organization in sheets, docs, and slides, available in the upcoming weeks. It aims to provide businesses a competitive advantage. Additionally, at the AWS re:Invent conference, new specialized AI software tailored for various industries was unveiled.",
+            "content": "Synopsis\nAmazon is set to enhance its Quick workplace productivity software with innovative AI features designed to improve the collaboration between AI agents and human users. This update will introduce automatic updates and smarter data organizatio... [1676 chars]",
+            "url": "https://economictimes.indiatimes.com/tech/technology/amazons-aws-adds-tools-to-quick-productivity-software-to-rival-google-microsoft/articleshow/136288091.cms",
+            "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-96610,resizemode-75,msid-136288091/tech/technology/amazons-aws-adds-tools-to-quick-productivity-software-to-rival-google-microsoft.jpg",
+            "publishedAt": "2026-11-30T08:28:32Z",
+            "lang": "en",
+            "source": {
+                "id": "5464668c1f0466950a0b2fab5249ec6c",
+                "name": "The Economic Times",
+                "url": "https://economictimes.indiatimes.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "bf2b8aa146ee1bd37dfa20e0fb0af956",
+            "title": "Pony.ai Secures Regulatory Approval to Begin Robotaxi On-Road Testing in China's Changsha",
+            "description": "The regulatory milestone marks further progress in Pony.ai's efforts to scale Robotaxi deployments across major Chinese cities.",
+            "content": "The regulatory milestone marks further progress in Pony.ai's efforts to scale Robotaxi deployments across major Chinese cities.\nCHANGSHA, China, Nov. 30, 2026 /PRNewswire/ -- Pony AI Inc. (\"Pony.ai\") (NASDAQ: PONY; HKEX: 2026), a global leader in ach... [2939 chars]",
+            "url": "https://www.manilatimes.net/2026/11/30/tmt-newswire/pr-newswire/ponyai-secures-regulatory-approval-to-begin-robotaxi-on-road-testing-in-chinas-changsha/2479841",
+            "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
+            "publishedAt": "2026-11-30T08:25:39Z",
+            "lang": "en",
+            "source": {
+                "id": "7c666ee953f873d3057b310220f510df",
+                "name": "The Manila Times",
+                "url": "https://www.manilatimes.net",
+                "country": "ph"
+            }
+        },
+        {
+            "id": "a825744b043d0b9edad8afa6ddad82c2",
+            "title": "Microsoft Workers Turn Satya Nadella’s AI Message Into a Challenge Over Jobs, Climate and Ethics",
+            "description": "Microsoft workers are challenging the company's AI strategy as 60,000 staff receive buyout offers, raising concerns about jobs, regulation, climate and worker rights.",
+            "content": "Microsoft workers are challenging the company's AI strategy as 60,000 staff receive buyout offers, raising concerns about jobs, regulation, climate and worker rights.\nMicrosoft employees and former workers are using CEO Satya Nadella’s own words to c... [6110 chars]",
+            "url": "https://www.news18.com/tech/microsoft-workers-turn-satya-nadellas-ai-message-into-a-challenge-over-jobs-climate-and-ethics-10446461.html",
+            "image": "https://images.news18.com/ibnlive/uploads/2026/07/Microsoft-Tech-Layoffs-REUTERS-2026-07-0d19d8c7ee8f1c29de06864b31fb587b-1200x675.jpg",
+            "publishedAt": "2026-11-30T08:23:27Z",
+            "lang": "en",
+            "source": {
+                "id": "ca84296ef941bfa461f4239a2290cb99",
+                "name": "News18",
+                "url": "https://www.news18.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "f0d23b8611587a05c8652a1ec79ba21a",
+            "title": "LocalStack Expands LocalStack for AWS Capabilities for Validating Agentic AI Applications Locally",
+            "description": "ZURICH, Nov. 30, 2026 (GLOBE NEWSWIRE) -- Today at AWS re:Invent, LocalStack, the market leader in local cloud development, announced support for local inference for Amazon Bedrock, local testing for AI agents built with Amazon Bedrock AgentCore, local testing for Amazon EventBridge custom event bus and advanced observability into failures with LocalStack App Inspector to simplify debugging. With these new capabilities, LocalStack makes it easier for developers and AI agents to validate applications locally before shipping to AWS, including those building AI agents and customer-facing AI solutions.",
+            "content": "ZURICH, Nov. 30, 2026 (GLOBE NEWSWIRE) -- Today at AWS re:Invent, LocalStack, the market leader in local cloud development, announced support for local inference for Amazon Bedrock, local testing for AI agents built with Amazon Bedrock AgentCore, loc... [5077 chars]",
+            "url": "https://www.manilatimes.net/2026/11/30/tmt-newswire/globenewswire/localstack-expands-localstack-for-aws-capabilities-for-validating-agentic-ai-applications-locally/2479839",
+            "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/11/30/1329360.png",
+            "publishedAt": "2026-11-30T08:18:16Z",
+            "lang": "en",
+            "source": {
+                "id": "7c666ee953f873d3057b310220f510df",
+                "name": "The Manila Times",
+                "url": "https://www.manilatimes.net",
+                "country": "ph"
+            }
+        },
+        {
+            "id": "729d1ca4a1775185389965e3179880eb",
+            "title": "Sundar Pichai promises easier Google account recovery after developer is wrongly locked out",
+            "description": "Google clarifies that a developer account lockout was caused by an automated security error, not AI tools, and announces expanded SMS verification.",
+            "content": "A temporary Google account lockout of a developer has raised questions about the company’s security systems and its AI tools. Google has now clarified that the suspension was caused by an automated security error and was not connected to the use of i... [2827 chars]",
+            "url": "https://www.cnbctv18.com/technology/sundar-pichai-promises-easier-google-account-recovery-with-sms-verification-after-developer-is-wrongly-locked-out-20044338.htm",
+            "image": "https://images.cnbctv18.com/uploads/2026/11/sundar-pichai-2026-11-f3a0be531b8a2900880f08bff8e323c9.jpg?im=FitAndFill,width=1200,height=675",
+            "publishedAt": "2026-11-30T08:15:53Z",
+            "lang": "en",
+            "source": {
+                "id": "4bf882bd9fc07a7fc3ab723f04e4f261",
+                "name": "CNBC TV18",
+                "url": "https://www.cnbctv18.com",
                 "country": "in"
             }
         }
