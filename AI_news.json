@@ -4,166 +4,166 @@
             "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
         }
     },
-    "totalArticles": 520326,
+    "totalArticles": 522271,
     "articles": [
         {
-            "id": "e81a0e22a6eaf8aab3ed7413b69e462e",
-            "title": "Generative AI can predict how millions of cells are arranged within tissue",
-            "description": "Our bodies contain tens of trillions of cells, and understanding where these cells are located, as well as what they do, is essential to understanding how our bodies function and how diseases develop.",
-            "content": "Our bodies contain tens of trillions of cells, and understanding where these cells are located, as well as what they do, is essential to understanding how our bodies function and how diseases develop.\nToday, single-cell RNA sequencing allows scientis... [4891 chars]",
-            "url": "https://phys.org/news/2026-12-generative-ai-millions-cells-tissue.html",
-            "image": "https://scx2.b-cdn.net/gfx/news/2026/can-ai-unlock-the-secr.jpg",
-            "publishedAt": "2026-12-02T21:30:04Z",
+            "id": "8894765cd1560253018ad373f826fab5",
+            "title": "How Nvidia's AI chips are reaching China despite US export curbs: Jensen Huang explains",
+            "description": "Nvidia say they sell their chips to the PC makers, not directly to every datacentre that uses them. That gap in the supply chain is where tracking becomes difficult and diversion possible.",
+            "content": "An advanced AI chip doesn't necessarily go from chipmaker to end user in a straight line. There can be a number of companies in between a chipmaker and the data centre that's using the chip. That entire journey is now at the heart of the debate over ... [2929 chars]",
+            "url": "https://www.businesstoday.in/technology/news/story/how-nvidias-ai-chips-are-reaching-china-despite-us-export-curbs-jensen-huang-explains-571181-2026-12-04",
+            "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b123f089e103-jensen-huang-035159570-16x9.png",
+            "publishedAt": "2026-12-04T04:27:44Z",
             "lang": "en",
             "source": {
-                "id": "263578fdccd92a76494cd34055806fcc",
-                "name": "Phys.org",
-                "url": "https://phys.org",
-                "country": "gb"
-            }
-        },
-        {
-            "id": "83fe09a812accdab74b84bc3aa4a448e",
-            "title": "Youth Must Harness AI And Emerging Technologies To Shape Society And Nation, Says Sanjeev Chopra At Ujjain Lecture Series",
-            "description": "Former IAS officer and author Sanjeev Chopra urged young people to harness artificial intelligence and emerging technologies to overcome challenges and shape society. Speaking at the 24th All India Sadbhavana Lecture Series in Ujjain, he highlighted opportunities created by AI. Industrialist Ramesh Sabu cautioned youth against excessive dependence on technology and unproductive social media use.",
-            "content": "Ujjain (Madhya Pradesh): Emphasising the role of youth in shaping the future of society and the nation, noted author, retired IAS officer and founder of the Valley of Words International Literature Festival, Dehradun, Sanjeev Chopra said young people... [1771 chars]",
-            "url": "https://www.freepressjournal.in/indore/youth-must-harness-ai-and-emerging-technologies-to-shape-society-and-nation-says-sanjeev-chopra-at-ujjain-lecture-series",
-            "image": "https://media.assettype.com/freepressjournal/2026-12-02/dj38r6n9/News-24.jpg",
-            "publishedAt": "2026-12-02T21:30:00Z",
-            "lang": "en",
-            "source": {
-                "id": "7eeaf9a839918543cc708f2d331c3be4",
-                "name": "Free Press Journal",
-                "url": "https://www.freepressjournal.in",
+                "id": "76a2f820b104591b97fed1b0932cec38",
+                "name": "Business Today",
+                "url": "https://www.businesstoday.in",
                 "country": "in"
             }
         },
         {
-            "id": "2e9a8ec45000b4b4a42d120c130bfbb0",
-            "title": "quantum encryption for National Security Systems",
-            "description": "In the meantime, the NSA and federal partners attempted to reassure the public that AI does not present an \"immediate threat\" to encryption currently in use.",
-            "content": "WASHINGTON — The National Security Agency is urging federal agencies and contractors responsible for protecting officially designated National Security Systems to “immediately accelerate” their transition to post-quantum cryptography (PQC), the agenc... [2999 chars]",
-            "url": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/",
-            "image": "https://breakingdefense.com/wp-content/uploads/sites/13/2024/09/GettyImages-1335905020-e1726063101640-1024x577.jpg",
-            "publishedAt": "2026-12-02T21:30:00Z",
+            "id": "96d89b259596fadff3129f74a919027b",
+            "title": "Pacific growth to remain resilient in 2027, burst in AI boom poses risk: Fitch",
+            "description": "Economic growth in the Asia-Pacific (APAC) region is expected to remain resilient in 2027, supported by strong artificial intelligence (AI)-related exports and a gradual fading of the negative impact of the global energy shock.",
+            "content": "New Delhi [India], December 4 (ANI): Economic growth in the Asia-Pacific (APAC) region is expected to remain resilient in 2027, supported by strong artificial intelligence (AI)-related exports and a gradual fading of the negative impact of the global... [2814 chars]",
+            "url": "https://www.tribuneindia.com/news/business/asia-pacific-growth-to-remain-resilient-in-2027-burst-in-ai-boom-poses-risk-fitch/",
+            "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTA2MWIyZTUwLWVmOWItMTFmMS1iZjQ2LThmMTIyOWM0OWE3YS5qcGc=",
+            "publishedAt": "2026-12-04T04:27:26Z",
             "lang": "en",
             "source": {
-                "id": "391302f06b19835f4e0d9f8b4aa57091",
-                "name": "Breaking Defense",
-                "url": "https://breakingdefense.com",
-                "country": "us"
-            }
-        },
-        {
-            "id": "6bc3d37f5bd58805a4609d5a06373111",
-            "title": "Let me be clear: AI is a national emergency",
-            "description": "In my view, we should take the warnings of scientists and experts extremely seriously, and we should act now to prevent a catastrophe for humanity",
-            "content": "Let me be clear: the extraordinarily rapid growth of artificial intelligence poses an unprecedented threat to our economy and the possible loss of many millions of jobs. It poses a threat to privacy rights in America. It poses a threat to the emotion... [8256 chars]",
-            "url": "https://www.theguardian.com/commentisfree/2026/dec/02/let-me-be-clear-ai-is-a-national-emergency",
-            "image": "https://i.guim.co.uk/img/media/ed7ba5a919258b5718c4ac7def60dd5fe424cc49/458_0_4583_3667/master/4583.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=c4129b5499cee10263bc47931cc3d74e",
-            "publishedAt": "2026-12-02T21:29:49Z",
-            "lang": "en",
-            "source": {
-                "id": "01558c024928d45cf320f6f75eede787",
-                "name": "The Guardian",
-                "url": "https://www.theguardian.com",
-                "country": "gb"
-            }
-        },
-        {
-            "id": "06ea621c215ab1cbf47644175d2d21e1",
-            "title": "Snowflake (SNOW) Q3 earnings report 2027",
-            "description": "Snowflake is expanding in artificial intelligence, and it's bringing its software to the Oracle cloud next.",
-            "content": "Snowflake shares rose 10% in extended trading after the data analytics software maker reported a revenue beat but delivered lower profit than expected.\nHere's how the company did in comparison with LSEG consensus:\nEarnings per share: 57 cents adjuste... [1891 chars]",
-            "url": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
-            "image": "https://image.cnbcfm.com/api/v1/image/108206045-1779916952224-108206045-1759265547118-Snowflake-CB-Photo-20250930-KK-PRESS-029.jpg?v=1779916966&w=1920&h=1080",
-            "publishedAt": "2026-12-02T21:29:32Z",
-            "lang": "en",
-            "source": {
-                "id": "29e94cdd2d4f6a3ca7108bb0293087c6",
-                "name": "CNBC",
-                "url": "https://www.cnbc.com",
-                "country": "us"
-            }
-        },
-        {
-            "id": "56a8189d664eac155e28341caa2afbdc",
-            "title": "AI startup Discovery Loop raises US$1.2 billion",
-            "description": "Discovery Loop, AI startup co-founded by former Google chief scientist Jeff Dean, has raised US$1.2 billion in seed funding.",
-            "content": "AI startup Discovery Loop, co-founded by former Google chief scientist Jeff Dean, said on Wednesday it has closed a US$1.2-billion seed round led by Radical Ventures and Khosla Ventures.\nLightspeed, Kleiner Perkins, Doerr Capital and Alphabet also pa... [749 chars]",
-            "url": "https://www.cp24.com/news/world/2026/12/02/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-us12-billion-in-seed-round/",
-            "image": "https://www.cp24.com/resizer/v2/OH5CBBUD3NFKVE6BV2OUABNFPM.jpg?smart=true&auth=49accd1832348ee087249e5242bcda56b20c5d2975e0e371688bf9fb71e929f0&width=1200&height=630",
-            "publishedAt": "2026-12-02T21:27:55Z",
-            "lang": "en",
-            "source": {
-                "id": "85e5403407038478a5e7d8d100ff8e8f",
-                "name": "CP24 Toronto",
-                "url": "https://www.cp24.com",
-                "country": "ca"
-            }
-        },
-        {
-            "id": "9a396e9ca8d154e08b29cf69342ff580",
-            "title": "AI startup Discovery Loop raises US$1.2 billion",
-            "description": "Discovery Loop, AI startup co-founded by former Google chief scientist Jeff Dean, has raised US$1.2 billion in seed funding.",
-            "content": "AI startup Discovery Loop, co-founded by former Google chief scientist Jeff Dean, said on Wednesday it has closed a US$1.2-billion seed round led by Radical Ventures and Khosla Ventures.\nLightspeed, Kleiner Perkins, Doerr Capital and Alphabet also pa... [749 chars]",
-            "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/02/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-us12-billion-in-seed-round/",
-            "image": "https://www.bnnbloomberg.ca/resizer/v2/OH5CBBUD3NFKVE6BV2OUABNFPM.jpg?smart=true&auth=49accd1832348ee087249e5242bcda56b20c5d2975e0e371688bf9fb71e929f0&width=1200&height=630",
-            "publishedAt": "2026-12-02T21:27:55Z",
-            "lang": "en",
-            "source": {
-                "id": "1b697445987e8a33f6c82842e17d60d9",
-                "name": "Bnn Bloomberg",
-                "url": "https://www.bnnbloomberg.ca",
-                "country": "ca"
-            }
-        },
-        {
-            "id": "f736ab9c9853b04dca45e0d156c9450d",
-            "title": "NSA says recent discoveries by AI firms pose 'significant threat' to encryption",
-            "description": "Read more about NSA says recent discoveries by AI firms pose 'significant threat' to encryption on Devdiscourse",
-            "content": "​The US National Security Agency said on Wednesday that ​unspecified discoveries by leading AI companies pose a \"significant ‌threat\" ​to encryption, but a joint statement it issued with other US officials said the risk was not immediate and widespre... [2448 chars]",
-            "url": "https://www.devdiscourse.com/article/international/4015532-nsa-says-recent-discoveries-by-ai-firms-pose-significant-threat-to-encryption",
-            "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/imagegallery/25_06_2019_19_11_59_5183121.jpg&width=920&format=jpeg",
-            "publishedAt": "2026-12-02T21:26:51Z",
-            "lang": "en",
-            "source": {
-                "id": "c6a01ba91c1a2bc3f53f4707110bfee5",
-                "name": "Devdiscourse",
-                "url": "https://www.devdiscourse.com",
+                "id": "c5725557f39c24c8b029ee39900a8406",
+                "name": "The Tribune",
+                "url": "https://www.tribuneindia.com",
                 "country": "in"
             }
         },
         {
-            "id": "b9d32aedda27b8e94a790c75a5843740",
-            "title": "Meta nears deal to lease AI chips from Google-Blackstone venture",
-            "description": "Meta is discussing a five-year lease of Google’s tensor processing units, or TPUs, silicon chips designed for intensive computing.",
-            "content": "Meta Platforms Inc. is nearing a deal to rent artificial intelligence chips from Crux AI, the computing company backed by Blackstone Inc. and Google parent Alphabet Inc., according to people familiar with the matter.\nThe value of the transaction is e... [3135 chars]",
-            "url": "https://www.moneycontrol.com/news/business/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture-14094459.html",
-            "image": "https://images.moneycontrol.com/static-mcnews/2026/11/20261117054137_atem.jpg",
-            "publishedAt": "2026-12-02T21:26:07Z",
+            "id": "d1efec31fe5085c7840b660f56a2b286",
+            "title": "Asia-Pacific growth to remain resilient in 2027, burst in AI boom poses risk: Fitch",
+            "description": "Economic growth in the Asia-Pacific (APAC) region is expected to remain resilient in 2027, supported by strong artificial intelligence (AI)-related exports and a gradual fading of the negative impact of the global energy shock.",
+            "content": "New Delhi [India], December 4 (ANI): Economic growth in the Asia-Pacific (APAC) region is expected to remain resilient in 2027, supported by strong artificial intelligence (AI)-related exports and a gradual fading of the negative impact of the global... [1213 chars]",
+            "url": "https://www.aninews.in/news/business/asia-pacific-growth-to-remain-resilient-in-2027-burst-in-ai-boom-poses-risk-fitch20261204095647/",
+            "image": "https://d3lzcn6mbbadaf.cloudfront.net/media/details/__sized__/ANI-20261204040657-thumbnail-320x180-70.jpg",
+            "publishedAt": "2026-12-04T04:26:47Z",
             "lang": "en",
             "source": {
-                "id": "fd3677545b80d5db7541de8e111d27ba",
-                "name": "Moneycontrol",
-                "url": "https://www.moneycontrol.com",
+                "id": "f282f77e41f55d72f00fefcaccc92954",
+                "name": "ANI (Asian News International)",
+                "url": "https://www.aninews.in",
                 "country": "in"
             }
         },
         {
-            "id": "63ce564fef2671f87ae2131d53ce396b",
-            "title": "Instagram cuts reach for realistic generated content without labels",
-            "description": "Instagram is introducing distribution penalties for creators who publish realistic AI-generated videos or photos without disclosures.",
-            "content": "Instagram will make it harder for unlabeled AI-generated images to reach new audiences, introducing stricter disclosure requirements for realistic synthetic content. Creators who repeatedly ignore the rules could lose recommendation eligibility acros... [3211 chars]",
-            "url": "https://interestingengineering.com/ai-robotics/instagram-restricts-unlabeled-generated-content",
-            "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Instagram-cracks-down-generated-content.jpg",
-            "publishedAt": "2026-12-02T21:24:03Z",
+            "id": "5de386e9d0a2ee6d74ac1ed415357abc",
+            "title": "Pacific growth to remain resilient in 2027, but AI boom risks loom: Fitch",
+            "description": "Asia-Pacific growth to remain resilient in 2027, but AI boom risks loom: Fitch - Economic growth in the Asia-Pacific region is expected to remain resilient in 2027, supported by strong artificial intelligence-related exports ... Get Latest News on Business only on lokmattimes.com",
+            "content": "Economic growth in the Asia-Pacific region is expected to remain resilient in 2027, supported by strong artificial intelligence-related exports and a gradual fading of the negative impact of the global energy shock. However, a potential burst in the ... [2930 chars]",
+            "url": "https://www.lokmattimes.com/business/asia-pacific-growth-to-remain-resilient-in-2027-but-ai-boom-risks-loom-fitch-a001-w01/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261204040657_202612.jpg",
+            "publishedAt": "2026-12-04T04:26:47Z",
             "lang": "en",
             "source": {
-                "id": "1a6c3258d04827f52d40713ad8166b1b",
-                "name": "Interesting Engineering",
-                "url": "https://interestingengineering.com",
-                "country": "us"
+                "id": "f2ddccedc9e60d844e7a1045928cad48",
+                "name": "Lokmat Times",
+                "url": "https://www.lokmattimes.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "624c61e55a90e4f465843440cebb6649",
+            "title": "Low talent costs and skill gaps slow enterprise AI adoption in India, say startups",
+            "description": "Until a company’s senior technical leadership better understands agentic AI and automation, AI spending will remain slow in India",
+            "content": "“India is a market from which we buy a small percentage of third-party industrial data on manufacturing and warehousing operations, but that is mostly indirect and via data providers and aggregators. We use this data to train our robots, but as a cli... [2731 chars]",
+            "url": "https://www.livemint.com/ai/artificial-intelligence/low-talent-costs-skill-gaps-slow-enterprise-ai-adoption-indiay-startups-11796350982028.html",
+            "image": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/IMG_1269_1796358095690_5FBg_1796358109599_zLiI_e0b54313-bd21-4bcd-8d22-443cd4b73b17_mJfT.jpg",
+            "publishedAt": "2026-12-04T04:26:11Z",
+            "lang": "en",
+            "source": {
+                "id": "3bd4bd306c42647825fa42989624c036",
+                "name": "Livemint",
+                "url": "https://www.livemint.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "b2962d51199b26fc1dc9f3cb4d4176a1",
+            "title": "Google's new AI model can run medical tasks without internet",
+            "description": "Google has introduced MedGemma 2, an advanced multimodal model enhancing healthcare applications, building on the success of its predecessor released in 2025.",
+            "content": "MedGemma 2 allows developers to build according to their specific infrastructure and application needs.\nIt comes in two variants: MedGemma 2 26B, which activates 4 billion parameters for inference, offering superior reasoning and imaging capabilities... [959 chars]",
+            "url": "https://www.newsbytesapp.com/news/science/google-unveils-medgemma-2-an-advanced-healthcare-ai-model/story",
+            "image": "https://i.cdn.newsbytesapp.com/images/l142_13531796357369.jpg",
+            "publishedAt": "2026-12-04T04:26:07Z",
+            "lang": "en",
+            "source": {
+                "id": "eba2f6a49db29efc8343807ba675665f",
+                "name": "NewsBytes",
+                "url": "https://www.newsbytesapp.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "f77b556c09b5836b63c996c65160f944",
+            "title": "Anthropic to join Nasdaq 100: Artificial intelligence company goes elite along with tech giants like Apple, Nvidia",
+            "description": "Anthropic debuted on Nasdaq at $83 per share, raising about $81.3 billion, and will join the Nasdaq 100 on December 21. Index-tracking funds could bring billions in new demand.",
+            "content": "Anthropic will join the Nasdaq 100 on December 21, Reuters reported, citing exchange operator Nasdaq. The move puts the artificial intelligence company alongside some of the biggest names in technology. It comes just over a month after Anthropic made... [2436 chars]",
+            "url": "https://www.livemint.com/companies/news/anthropic-to-join-nasdaq-100-artificial-intelligence-company-goes-elite-along-with-tech-giants-like-apple-nvidia-11796357821545.html",
+            "image": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/US-NEW-YORK-STOCK-EXCHANGE-OPENS-_1796358161178_84kj_1796358161355_WoJ3_88d8f026-76f5-48b7-8b3d-eae00201946c_YkGv.jpg",
+            "publishedAt": "2026-12-04T04:23:37Z",
+            "lang": "en",
+            "source": {
+                "id": "3bd4bd306c42647825fa42989624c036",
+                "name": "Livemint",
+                "url": "https://www.livemint.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "0b44179f5c67ebcb769bf8672f9d0c60",
+            "title": "Anthropic to join Nasdaq 100, paving way for passive fund buying",
+            "description": "Anthropic poised to join Nasdaq 100, sparking billions in passive-buy demand and shaping AI-linked market volatility.",
+            "content": "Anthropic PBC is poised to join the Nasdaq 100 Index as part of its regular December reconstitution, setting the stage for billions of dollars in passive buying.\nThe maker of the Claude chatbot will be added prior to market open on Dec. 21, the index... [3839 chars]",
+            "url": "https://www.thehindubusinessline.com/info-tech/anthropic-to-join-nasdaq-100-paving-way-for-passive-fund-buying/article71775774.ece",
+            "image": "https://bl-i.thgim.com/public/incoming/ss9c5b/article71775815.ece/alternates/LANDSCAPE_1200/2026-12-04T014014Z_383538959_RC29LOAOMABC_RTRMADP_3_ANTHROPIC-IPO-INDEX.JPG",
+            "publishedAt": "2026-12-04T04:23:20Z",
+            "lang": "en",
+            "source": {
+                "id": "680f00482cbf9f314921fefd917871d9",
+                "name": "The Hindu Business Line",
+                "url": "https://www.thehindubusinessline.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "60847d3531e98ef335cba9af7d8d8164",
+            "title": "Bill Gates Fears AI Cyberattacks Could Become A Weekly Affair: \"I Would Be Stunned If...\"",
+            "description": "Bill Gates has expressed deep concerns about the increasing role of AI in cyberattacks, predicting that significant cyber incidents could become a weekly occurrence in the coming years. , Technology & Science, Times Now",
+            "content": "Microsoft co-founder Bill Gates.\nAI is making our lives easier, but what happens when the same tech starts making cyberattacks more dangerous? Microsoft co-founder Bill Gates has now raised concerns over the growing use of AI in hacking and warned th... [2050 chars]",
+            "url": "https://www.timesnownews.com/technology-science/bill-gates-fears-ai-cyberattacks-could-become-a-weekly-affair-i-would-be-stunned-if-article-156609111",
+            "image": "https://images.timesnownews.com/thumb/msid-156609110,thumbsize-64894,width-1280,height-720,resizemode-75/156609110.jpg",
+            "publishedAt": "2026-12-04T04:20:49Z",
+            "lang": "en",
+            "source": {
+                "id": "d708b971b2f5b1049778dcf0e6f9ef3e",
+                "name": "Times Now",
+                "url": "https://www.timesnownews.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "61377b1b3d8e21de12e0f42ac9341431",
+            "title": "AI enables mass surveillance and profiling of the public, study warns",
+            "description": "AI agents are eroding ‘practical obscurity’ that made mass surveillance impractical in the past, researchers say.",
+            "content": "Artificial intelligence is making it radically easier to conduct mass surveillance, granting governments and private actors “unprecedented power” over privacy and free speech, a study has found.\nAI agents have eroded the “practical obscurity” that no... [3998 chars]",
+            "url": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns",
+            "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2307446459-1796345582_2d79cf-1796346301.jpg?resize=1200%2C630&quality=80",
+            "publishedAt": "2026-12-04T04:20:32Z",
+            "lang": "en",
+            "source": {
+                "id": "8ed6c6b6dec4f35a4963354fb78b9754",
+                "name": "Al Jazeera",
+                "url": "https://www.aljazeera.com",
+                "country": "qa"
             }
         }
     ]
