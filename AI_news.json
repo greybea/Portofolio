@@ -4,48 +4,64 @@
             "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
         }
     },
-    "totalArticles": 522271,
+    "totalArticles": 523392,
     "articles": [
         {
-            "id": "8894765cd1560253018ad373f826fab5",
-            "title": "How Nvidia's AI chips are reaching China despite US export curbs: Jensen Huang explains",
-            "description": "Nvidia say they sell their chips to the PC makers, not directly to every datacentre that uses them. That gap in the supply chain is where tracking becomes difficult and diversion possible.",
-            "content": "An advanced AI chip doesn't necessarily go from chipmaker to end user in a straight line. There can be a number of companies in between a chipmaker and the data centre that's using the chip. That entire journey is now at the heart of the debate over ... [2929 chars]",
-            "url": "https://www.businesstoday.in/technology/news/story/how-nvidias-ai-chips-are-reaching-china-despite-us-export-curbs-jensen-huang-explains-571181-2026-12-04",
-            "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b123f089e103-jensen-huang-035159570-16x9.png",
-            "publishedAt": "2026-12-04T04:27:44Z",
+            "id": "29b56990ff4e8ec7bdcec75157e784b8",
+            "title": "How to avoid fake online stores",
+            "description": "AI tools can direct holiday shoppers to fraudulent websites and fake deals. Learn how to spot online shopping scams and protect your money.",
+            "content": "It’s easy. It’s fast. And it could blow up in your face.\nFulfilling a holiday gift list by shopping online and, in some cases, using artificial intelligence to find that perfect item is a great temptation these days.\nBut there is a downside: AI doesn... [3033 chars]",
+            "url": "https://www.abqjournal.com/opinion/scam-watch-ai-is-making-holiday-shoppers-vulnerable/3172254",
+            "image": "https://image.abqjournal.com/2939186.jpg?imageId=2939186&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+            "publishedAt": "2026-12-05T04:38:00Z",
             "lang": "en",
             "source": {
-                "id": "76a2f820b104591b97fed1b0932cec38",
-                "name": "Business Today",
-                "url": "https://www.businesstoday.in",
+                "id": "e3cad7a35669a0f5933fa172f5aa2e41",
+                "name": "Albuquerque Journal",
+                "url": "https://www.abqjournal.com",
+                "country": "us"
+            }
+        },
+        {
+            "id": "98733c0718ec004a5739f4b58fbb5ae8",
+            "title": "Malaysia engaging with US chipmakers amid tariff, export concerns, says PM Anwar",
+            "description": "IPOH: Malaysia is engaging with American semiconductor and artificial intelligence (AI) chip manufacturers on the impact of growing uncertainty over United States' trade and tech policies, especially over tariffs and export restrictions on advanced AI chips.",
+            "content": "IPOH: Malaysia is engaging with American semiconductor and artificial intelligence (AI) chip manufacturers on the impact of growing uncertainty over United States' trade and tech policies, especially over tariffs and export restrictions on advanced A... [2185 chars]",
+            "url": "https://www.thestar.com.my/news/nation/2026/12/05/malaysia-engaging-with-us-chipmakers-amid-tariff-export-concerns-says-pm-anwar",
+            "image": "https://apicms.thestar.com.my/uploads/images/2026/12/05/4247549.jpg",
+            "publishedAt": "2026-12-05T04:37:00Z",
+            "lang": "en",
+            "source": {
+                "id": "1e30d944d63d9090db5a2c2e28a8772f",
+                "name": "The Star",
+                "url": "https://www.thestar.com.my",
+                "country": "my"
+            }
+        },
+        {
+            "id": "393272bd25957b2f94ff2880ea9c7e67",
+            "title": "China-Linked Hackers Target FBI, CIA Networks Using AI-Powered Tool Artex: Report",
+            "description": "China-linked hackers allegedly used AI-powered tool Artex to breach sensitive US government networks, including systems operated by the FBI and CIA.",
+            "content": "Washington: China-linked hackers were likely behind the recent breaches of US government computer systems, including sensitive networks operated by the FBI and CIA, with the cyberattacks also deploying advanced artificial intelligence hacking, The Ne... [3124 chars]",
+            "url": "https://www.republicworld.com/global-news/china-linked-hackers-target-fbi-cia-networks-using-ai-powered-tool-artex-report-2026-12-05-142569",
+            "image": "https://img.republicworld.com/all_images/2026/10/china-aligned-hackers-used-ai-tool-to-target-over-2250-cloud-environments-worldwide-1793021475417-1280x720.webp",
+            "publishedAt": "2026-12-05T04:35:55Z",
+            "lang": "en",
+            "source": {
+                "id": "e479ce8332aab31d8bac6ba9584cedbb",
+                "name": "Republic World",
+                "url": "https://www.republicworld.com",
                 "country": "in"
             }
         },
         {
-            "id": "96d89b259596fadff3129f74a919027b",
-            "title": "Pacific growth to remain resilient in 2027, burst in AI boom poses risk: Fitch",
-            "description": "Economic growth in the Asia-Pacific (APAC) region is expected to remain resilient in 2027, supported by strong artificial intelligence (AI)-related exports and a gradual fading of the negative impact of the global energy shock.",
-            "content": "New Delhi [India], December 4 (ANI): Economic growth in the Asia-Pacific (APAC) region is expected to remain resilient in 2027, supported by strong artificial intelligence (AI)-related exports and a gradual fading of the negative impact of the global... [2814 chars]",
-            "url": "https://www.tribuneindia.com/news/business/asia-pacific-growth-to-remain-resilient-in-2027-burst-in-ai-boom-poses-risk-fitch/",
-            "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTA2MWIyZTUwLWVmOWItMTFmMS1iZjQ2LThmMTIyOWM0OWE3YS5qcGc=",
-            "publishedAt": "2026-12-04T04:27:26Z",
-            "lang": "en",
-            "source": {
-                "id": "c5725557f39c24c8b029ee39900a8406",
-                "name": "The Tribune",
-                "url": "https://www.tribuneindia.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "d1efec31fe5085c7840b660f56a2b286",
-            "title": "Asia-Pacific growth to remain resilient in 2027, burst in AI boom poses risk: Fitch",
-            "description": "Economic growth in the Asia-Pacific (APAC) region is expected to remain resilient in 2027, supported by strong artificial intelligence (AI)-related exports and a gradual fading of the negative impact of the global energy shock.",
-            "content": "New Delhi [India], December 4 (ANI): Economic growth in the Asia-Pacific (APAC) region is expected to remain resilient in 2027, supported by strong artificial intelligence (AI)-related exports and a gradual fading of the negative impact of the global... [1213 chars]",
-            "url": "https://www.aninews.in/news/business/asia-pacific-growth-to-remain-resilient-in-2027-burst-in-ai-boom-poses-risk-fitch20261204095647/",
-            "image": "https://d3lzcn6mbbadaf.cloudfront.net/media/details/__sized__/ANI-20261204040657-thumbnail-320x180-70.jpg",
-            "publishedAt": "2026-12-04T04:26:47Z",
+            "id": "cde951b237a2e840ef4a969d9be3fef5",
+            "title": "\"You are not a China hawk if you're taking a chainsaw to NVIDIA\": Republican Senator Cruz defends Jensen Huang amid bipartisan scrutiny",
+            "description": "Republican Senator Ted Cruz has defended NVIDIA CEO Jensen Huang amid bipartisan criticism of the chipmaker's leadership and concerns over the alleged diversion of advanced artificial intelligence (AI) chips to China, arguing that weakening the company would undermine the United States' efforts to maintain its technological edge over Beijing.",
+            "content": "Washington DC [US], December 5 (ANI): Republican Senator Ted Cruz has defended NVIDIA CEO Jensen Huang amid bipartisan criticism of the chipmaker's leadership and concerns over the alleged diversion of advanced artificial intelligence (AI) chips to C... [2426 chars]",
+            "url": "https://www.aninews.in/news/world/us/you-are-not-a-china-hawk-if-youre-taking-a-chainsaw-to-nvidia-republican-senator-cruz-defends-jensen-huang-amid-bipartisan-scrutiny20261205100529/",
+            "image": "https://d3lzcn6mbbadaf.cloudfront.net/media/details/__sized__/ANI-20261205042006-thumbnail-320x180-70.jpg",
+            "publishedAt": "2026-12-05T04:35:29Z",
             "lang": "en",
             "source": {
                 "id": "f282f77e41f55d72f00fefcaccc92954",
@@ -55,45 +71,29 @@
             }
         },
         {
-            "id": "5de386e9d0a2ee6d74ac1ed415357abc",
-            "title": "Pacific growth to remain resilient in 2027, but AI boom risks loom: Fitch",
-            "description": "Asia-Pacific growth to remain resilient in 2027, but AI boom risks loom: Fitch - Economic growth in the Asia-Pacific region is expected to remain resilient in 2027, supported by strong artificial intelligence-related exports ... Get Latest News on Business only on lokmattimes.com",
-            "content": "Economic growth in the Asia-Pacific region is expected to remain resilient in 2027, supported by strong artificial intelligence-related exports and a gradual fading of the negative impact of the global energy shock. However, a potential burst in the ... [2930 chars]",
-            "url": "https://www.lokmattimes.com/business/asia-pacific-growth-to-remain-resilient-in-2027-but-ai-boom-risks-loom-fitch-a001-w01/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261204040657_202612.jpg",
-            "publishedAt": "2026-12-04T04:26:47Z",
+            "id": "01894386b9ad64491131f0afc58b8f52",
+            "title": "Forbes Coaches Council Member Dr. Chris Cole Launches The 4Hr Trade Week, an Innovative Trading Education Community on Skool",
+            "description": "Los Angeles, CA, Dec. 04, 2026 (GLOBE NEWSWIRE) -- With nearly two decades of trading experience, Dr. Chris Cole, entrepreneur, financial educator, trading algorithm developer, and official member of the Forbes Coaches Council, announces the launch of The 4Hr Trade Week on Skool, an innovative online educational community designed to bridge the gap between financial knowledge, trader psychology, and artificial intelligence.",
+            "content": "Los Angeles, CA, Dec. 04, 2026 (GLOBE NEWSWIRE) -- With nearly two decades of trading experience, Dr. Chris Cole, entrepreneur, financial educator, trading algorithm developer, and official member of the Forbes Coaches Council, announces the launch o... [5583 chars]",
+            "url": "https://www.manilatimes.net/2026/12/05/tmt-newswire/globenewswire/forbes-coaches-council-member-dr-chris-cole-launches-the-4hr-trade-week-an-innovative-trading-education-community-on-skool/2484151",
+            "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/05/1337402.jpg",
+            "publishedAt": "2026-12-05T04:31:33Z",
             "lang": "en",
             "source": {
-                "id": "f2ddccedc9e60d844e7a1045928cad48",
-                "name": "Lokmat Times",
-                "url": "https://www.lokmattimes.com",
-                "country": "in"
+                "id": "7c666ee953f873d3057b310220f510df",
+                "name": "The Manila Times",
+                "url": "https://www.manilatimes.net",
+                "country": "ph"
             }
         },
         {
-            "id": "624c61e55a90e4f465843440cebb6649",
-            "title": "Low talent costs and skill gaps slow enterprise AI adoption in India, say startups",
-            "description": "Until a company’s senior technical leadership better understands agentic AI and automation, AI spending will remain slow in India",
-            "content": "“India is a market from which we buy a small percentage of third-party industrial data on manufacturing and warehousing operations, but that is mostly indirect and via data providers and aggregators. We use this data to train our robots, but as a cli... [2731 chars]",
-            "url": "https://www.livemint.com/ai/artificial-intelligence/low-talent-costs-skill-gaps-slow-enterprise-ai-adoption-indiay-startups-11796350982028.html",
-            "image": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/IMG_1269_1796358095690_5FBg_1796358109599_zLiI_e0b54313-bd21-4bcd-8d22-443cd4b73b17_mJfT.jpg",
-            "publishedAt": "2026-12-04T04:26:11Z",
-            "lang": "en",
-            "source": {
-                "id": "3bd4bd306c42647825fa42989624c036",
-                "name": "Livemint",
-                "url": "https://www.livemint.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "b2962d51199b26fc1dc9f3cb4d4176a1",
-            "title": "Google's new AI model can run medical tasks without internet",
-            "description": "Google has introduced MedGemma 2, an advanced multimodal model enhancing healthcare applications, building on the success of its predecessor released in 2025.",
-            "content": "MedGemma 2 allows developers to build according to their specific infrastructure and application needs.\nIt comes in two variants: MedGemma 2 26B, which activates 4 billion parameters for inference, offering superior reasoning and imaging capabilities... [959 chars]",
-            "url": "https://www.newsbytesapp.com/news/science/google-unveils-medgemma-2-an-advanced-healthcare-ai-model/story",
-            "image": "https://i.cdn.newsbytesapp.com/images/l142_13531796357369.jpg",
-            "publishedAt": "2026-12-04T04:26:07Z",
+            "id": "dd07d13b8dcb92fe0d66dbcae498a8a7",
+            "title": "Bitcoin slides below $45,000 after intelligence agencies urge post-quantum cryptography",
+            "description": "Bitcoin plunged below $45,000 amid fears that AI advancements could threaten its cryptographic security, despite assurances from experts that no immediate threat exists.",
+            "content": "Bitcoin just took a major dip, sliding below $45,000 for the first time in two years and touching about $41,700 before bouncing back a bit.\nA roughly 16.5% drop in 24 hours comes after intelligence agencies and technology companies called for an upgr... [614 chars]",
+            "url": "https://www.newsbytesapp.com/news/science/bitcoin-slides-below-45000-after-intelligence-agencies-urge-post-quantum-cryptography/tldr",
+            "image": "https://i.cdn.newsbytesapp.com/images/l144_6081796445026.jpg",
+            "publishedAt": "2026-12-05T04:31:28Z",
             "lang": "en",
             "source": {
                 "id": "eba2f6a49db29efc8343807ba675665f",
@@ -103,67 +103,67 @@
             }
         },
         {
-            "id": "f77b556c09b5836b63c996c65160f944",
-            "title": "Anthropic to join Nasdaq 100: Artificial intelligence company goes elite along with tech giants like Apple, Nvidia",
-            "description": "Anthropic debuted on Nasdaq at $83 per share, raising about $81.3 billion, and will join the Nasdaq 100 on December 21. Index-tracking funds could bring billions in new demand.",
-            "content": "Anthropic will join the Nasdaq 100 on December 21, Reuters reported, citing exchange operator Nasdaq. The move puts the artificial intelligence company alongside some of the biggest names in technology. It comes just over a month after Anthropic made... [2436 chars]",
-            "url": "https://www.livemint.com/companies/news/anthropic-to-join-nasdaq-100-artificial-intelligence-company-goes-elite-along-with-tech-giants-like-apple-nvidia-11796357821545.html",
-            "image": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/US-NEW-YORK-STOCK-EXCHANGE-OPENS-_1796358161178_84kj_1796358161355_WoJ3_88d8f026-76f5-48b7-8b3d-eae00201946c_YkGv.jpg",
-            "publishedAt": "2026-12-04T04:23:37Z",
+            "id": "e0dd14c159f06e85960e87a2f5d6dcf2",
+            "title": "ever fully AI film Gods Don't Give Gifts hits theatres",
+            "description": "AI filmmaking takes centre stage as first-ever fully AI film Gods Don't Give Gifts hits theatres - The first-ever major fully artificial intelligence feature film, 'Gods Don't Give Gifts', was released in theatres on Friday, marking ... Get Latest News on Entertainment only on lokmattimes.com",
+            "content": "The first-ever major fully artificial intelligence feature film, 'Gods Don't Give Gifts', was released in theatres on Friday, marking a significant new milestone in AI filmmaking, according to reports. 'Gods Don't Give Gifts', a dark, dystopian scien... [2320 chars]",
+            "url": "https://www.lokmattimes.com/entertainment/ai-filmmaking-takes-centre-stage-as-first-ever-fully-ai-film-gods-dont-give-gifts-hits-theatres-a001-w01/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261205043001_202612.jpg",
+            "publishedAt": "2026-12-05T04:30:13Z",
             "lang": "en",
             "source": {
-                "id": "3bd4bd306c42647825fa42989624c036",
-                "name": "Livemint",
-                "url": "https://www.livemint.com",
+                "id": "f2ddccedc9e60d844e7a1045928cad48",
+                "name": "Lokmat Times",
+                "url": "https://www.lokmattimes.com",
                 "country": "in"
             }
         },
         {
-            "id": "0b44179f5c67ebcb769bf8672f9d0c60",
-            "title": "Anthropic to join Nasdaq 100, paving way for passive fund buying",
-            "description": "Anthropic poised to join Nasdaq 100, sparking billions in passive-buy demand and shaping AI-linked market volatility.",
-            "content": "Anthropic PBC is poised to join the Nasdaq 100 Index as part of its regular December reconstitution, setting the stage for billions of dollars in passive buying.\nThe maker of the Claude chatbot will be added prior to market open on Dec. 21, the index... [3839 chars]",
-            "url": "https://www.thehindubusinessline.com/info-tech/anthropic-to-join-nasdaq-100-paving-way-for-passive-fund-buying/article71775774.ece",
-            "image": "https://bl-i.thgim.com/public/incoming/ss9c5b/article71775815.ece/alternates/LANDSCAPE_1200/2026-12-04T014014Z_383538959_RC29LOAOMABC_RTRMADP_3_ANTHROPIC-IPO-INDEX.JPG",
-            "publishedAt": "2026-12-04T04:23:20Z",
+            "id": "7236d27ad223a70c2286efe710059af9",
+            "title": "AI filmmaking takes centre stage as first-ever fully AI film 'Gods Don't Give Gifts' hits theatres",
+            "description": "The first-ever major fully AI feature film, 'Gods Don't Give Gifts', was released in theatres on Friday, marking a new milestone in AI filmmaking, reported CBS News.",
+            "content": "Washington DC [US], December 5 (ANI): The first-ever major fully AI feature film, 'Gods Don't Give Gifts', was released in theatres on Friday, marking a new milestone in AI filmmaking, reported CBS News.\n'Gods Don't Give Gifts,' a dark, dystopian sci... [561 chars]",
+            "url": "https://www.aninews.in/news/entertainment/hollywood/ai-filmmaking-takes-centre-stage-as-first-ever-fully-ai-film-gods-dont-give-gifts-hits-theatres20261205100013/",
+            "image": "https://d3lzcn6mbbadaf.cloudfront.net/media/details/__sized__/ANI-20261205043001-thumbnail-320x180-70.jpg",
+            "publishedAt": "2026-12-05T04:30:13Z",
             "lang": "en",
             "source": {
-                "id": "680f00482cbf9f314921fefd917871d9",
-                "name": "The Hindu Business Line",
-                "url": "https://www.thehindubusinessline.com",
+                "id": "f282f77e41f55d72f00fefcaccc92954",
+                "name": "ANI (Asian News International)",
+                "url": "https://www.aninews.in",
                 "country": "in"
             }
         },
         {
-            "id": "60847d3531e98ef335cba9af7d8d8164",
-            "title": "Bill Gates Fears AI Cyberattacks Could Become A Weekly Affair: \"I Would Be Stunned If...\"",
-            "description": "Bill Gates has expressed deep concerns about the increasing role of AI in cyberattacks, predicting that significant cyber incidents could become a weekly occurrence in the coming years. , Technology & Science, Times Now",
-            "content": "Microsoft co-founder Bill Gates.\nAI is making our lives easier, but what happens when the same tech starts making cyberattacks more dangerous? Microsoft co-founder Bill Gates has now raised concerns over the growing use of AI in hacking and warned th... [2050 chars]",
-            "url": "https://www.timesnownews.com/technology-science/bill-gates-fears-ai-cyberattacks-could-become-a-weekly-affair-i-would-be-stunned-if-article-156609111",
-            "image": "https://images.timesnownews.com/thumb/msid-156609110,thumbsize-64894,width-1280,height-720,resizemode-75/156609110.jpg",
-            "publishedAt": "2026-12-04T04:20:49Z",
+            "id": "f2778c28d2e8234baf9d950892a44b78",
+            "title": "On India’s AI law agenda: Should foreign firms face additional obligations?",
+            "description": "MeitY consultation paper likely to seek views on local representatives, real-time access to AI systems, safety evaluations and data localisation",
+            "content": "Though the consultation paper is understood to be currently going through final internal reviews, a likely outcome of the exercise, following stakeholder consultations, could be India moving towards a dedicated law to regulate AI. Such legislation co... [6165 chars]",
+            "url": "https://indianexpress.com/article/business/artificial-intelligence-law-agenda-india-foreign-firms-additional-obligations-10992553/",
+            "image": "https://images.indianexpress.com/2026/12/artificial-intelligence.jpg",
+            "publishedAt": "2026-12-05T04:27:33Z",
             "lang": "en",
             "source": {
-                "id": "d708b971b2f5b1049778dcf0e6f9ef3e",
-                "name": "Times Now",
-                "url": "https://www.timesnownews.com",
+                "id": "6a3aad3dbb44ac873f72b594aaea22c4",
+                "name": "The Indian Express",
+                "url": "https://indianexpress.com",
                 "country": "in"
             }
         },
         {
-            "id": "61377b1b3d8e21de12e0f42ac9341431",
-            "title": "AI enables mass surveillance and profiling of the public, study warns",
-            "description": "AI agents are eroding ‘practical obscurity’ that made mass surveillance impractical in the past, researchers say.",
-            "content": "Artificial intelligence is making it radically easier to conduct mass surveillance, granting governments and private actors “unprecedented power” over privacy and free speech, a study has found.\nAI agents have eroded the “practical obscurity” that no... [3998 chars]",
-            "url": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns",
-            "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2307446459-1796345582_2d79cf-1796346301.jpg?resize=1200%2C630&quality=80",
-            "publishedAt": "2026-12-04T04:20:32Z",
+            "id": "5ae4f2f9a7e8d10533076aa8a6130fcc",
+            "title": "AI Set To Redraw The Employment Map, 217 Million New Jobs And 128 Million Displacements Expected By 2032",
+            "description": "The WEF projects 217 million new jobs and 128 million job losses by 2032 as AI reshapes employment, with India witnessing rising demand for technology skills and workforce upskilling.",
+            "content": "Mumbai: Artificial intelligence (AI) is set to transform the global employment landscape, creating new career opportunities while reducing demand for several traditional roles, according to the World Economic Forum’s (WEF) Future of Jobs Report 2027.... [2046 chars]",
+            "url": "https://www.freepressjournal.in/business/ai-set-to-redraw-the-employment-map-217-million-new-jobs-and-128-million-displacements-expected-by-2032",
+            "image": "https://media.assettype.com/freepressjournal/2025-06-12/98hvv1xr/AI-AI-AI-AI.jpg",
+            "publishedAt": "2026-12-05T04:26:31Z",
             "lang": "en",
             "source": {
-                "id": "8ed6c6b6dec4f35a4963354fb78b9754",
-                "name": "Al Jazeera",
-                "url": "https://www.aljazeera.com",
-                "country": "qa"
+                "id": "7eeaf9a839918543cc708f2d331c3be4",
+                "name": "Free Press Journal",
+                "url": "https://www.freepressjournal.in",
+                "country": "in"
             }
         }
     ]
