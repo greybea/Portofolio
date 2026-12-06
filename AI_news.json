@@ -4,112 +4,96 @@
             "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
         }
     },
-    "totalArticles": 523392,
+    "totalArticles": 523934,
     "articles": [
         {
-            "id": "29b56990ff4e8ec7bdcec75157e784b8",
-            "title": "How to avoid fake online stores",
-            "description": "AI tools can direct holiday shoppers to fraudulent websites and fake deals. Learn how to spot online shopping scams and protect your money.",
-            "content": "It’s easy. It’s fast. And it could blow up in your face.\nFulfilling a holiday gift list by shopping online and, in some cases, using artificial intelligence to find that perfect item is a great temptation these days.\nBut there is a downside: AI doesn... [3033 chars]",
-            "url": "https://www.abqjournal.com/opinion/scam-watch-ai-is-making-holiday-shoppers-vulnerable/3172254",
-            "image": "https://image.abqjournal.com/2939186.jpg?imageId=2939186&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-            "publishedAt": "2026-12-05T04:38:00Z",
+            "id": "6f247d4647841f66b37b0bd6f2d0e084",
+            "title": "Anthropic and OpenAI AI models find weaknesses in online encryption math",
+            "description": "Unreleased AI models from Anthropic and OpenAI discovered vulnerabilities in online encryption math problems, prompting urgent calls to upgrade digital security",
+            "content": "Unreleased artificial intelligence models from Anthropic and OpenAI have separately found weaknesses in some of the complex mathematical problems used to encrypt information online.\nThe companies discovered the vulnerabilities “in recent months” whil... [2866 chars]",
+            "url": "https://www.cnbctv18.com/technology/ai-models-from-anthropic-openai-found-weaknesses-in-some-ways-data-is-protected-online-20048989.htm",
+            "image": "https://images.cnbctv18.com/uploads/2026/12/image-2026-12-891684889e84f2ebc0b638d9505f22c1.jpg?im=FitAndFill,width=1200,height=675",
+            "publishedAt": "2026-12-06T04:25:52Z",
             "lang": "en",
             "source": {
-                "id": "e3cad7a35669a0f5933fa172f5aa2e41",
-                "name": "Albuquerque Journal",
-                "url": "https://www.abqjournal.com",
-                "country": "us"
-            }
-        },
-        {
-            "id": "98733c0718ec004a5739f4b58fbb5ae8",
-            "title": "Malaysia engaging with US chipmakers amid tariff, export concerns, says PM Anwar",
-            "description": "IPOH: Malaysia is engaging with American semiconductor and artificial intelligence (AI) chip manufacturers on the impact of growing uncertainty over United States' trade and tech policies, especially over tariffs and export restrictions on advanced AI chips.",
-            "content": "IPOH: Malaysia is engaging with American semiconductor and artificial intelligence (AI) chip manufacturers on the impact of growing uncertainty over United States' trade and tech policies, especially over tariffs and export restrictions on advanced A... [2185 chars]",
-            "url": "https://www.thestar.com.my/news/nation/2026/12/05/malaysia-engaging-with-us-chipmakers-amid-tariff-export-concerns-says-pm-anwar",
-            "image": "https://apicms.thestar.com.my/uploads/images/2026/12/05/4247549.jpg",
-            "publishedAt": "2026-12-05T04:37:00Z",
-            "lang": "en",
-            "source": {
-                "id": "1e30d944d63d9090db5a2c2e28a8772f",
-                "name": "The Star",
-                "url": "https://www.thestar.com.my",
-                "country": "my"
-            }
-        },
-        {
-            "id": "393272bd25957b2f94ff2880ea9c7e67",
-            "title": "China-Linked Hackers Target FBI, CIA Networks Using AI-Powered Tool Artex: Report",
-            "description": "China-linked hackers allegedly used AI-powered tool Artex to breach sensitive US government networks, including systems operated by the FBI and CIA.",
-            "content": "Washington: China-linked hackers were likely behind the recent breaches of US government computer systems, including sensitive networks operated by the FBI and CIA, with the cyberattacks also deploying advanced artificial intelligence hacking, The Ne... [3124 chars]",
-            "url": "https://www.republicworld.com/global-news/china-linked-hackers-target-fbi-cia-networks-using-ai-powered-tool-artex-report-2026-12-05-142569",
-            "image": "https://img.republicworld.com/all_images/2026/10/china-aligned-hackers-used-ai-tool-to-target-over-2250-cloud-environments-worldwide-1793021475417-1280x720.webp",
-            "publishedAt": "2026-12-05T04:35:55Z",
-            "lang": "en",
-            "source": {
-                "id": "e479ce8332aab31d8bac6ba9584cedbb",
-                "name": "Republic World",
-                "url": "https://www.republicworld.com",
+                "id": "4bf882bd9fc07a7fc3ab723f04e4f261",
+                "name": "CNBC TV18",
+                "url": "https://www.cnbctv18.com",
                 "country": "in"
             }
         },
         {
-            "id": "cde951b237a2e840ef4a969d9be3fef5",
-            "title": "\"You are not a China hawk if you're taking a chainsaw to NVIDIA\": Republican Senator Cruz defends Jensen Huang amid bipartisan scrutiny",
-            "description": "Republican Senator Ted Cruz has defended NVIDIA CEO Jensen Huang amid bipartisan criticism of the chipmaker's leadership and concerns over the alleged diversion of advanced artificial intelligence (AI) chips to China, arguing that weakening the company would undermine the United States' efforts to maintain its technological edge over Beijing.",
-            "content": "Washington DC [US], December 5 (ANI): Republican Senator Ted Cruz has defended NVIDIA CEO Jensen Huang amid bipartisan criticism of the chipmaker's leadership and concerns over the alleged diversion of advanced artificial intelligence (AI) chips to C... [2426 chars]",
-            "url": "https://www.aninews.in/news/world/us/you-are-not-a-china-hawk-if-youre-taking-a-chainsaw-to-nvidia-republican-senator-cruz-defends-jensen-huang-amid-bipartisan-scrutiny20261205100529/",
-            "image": "https://d3lzcn6mbbadaf.cloudfront.net/media/details/__sized__/ANI-20261205042006-thumbnail-320x180-70.jpg",
-            "publishedAt": "2026-12-05T04:35:29Z",
+            "id": "ad370e53ce81b7c77b1e97fda15f621b",
+            "title": "China's top fund managers diversify bets beyond AI painful reversal",
+            "description": "Top-performing mainland funds are looking beyond AI to sectors such as innovative drugs and fuel cells, while betting on Beijing's technology push and broader earnings growth",
+            "content": "Top-performing mainland funds are looking beyond AI to sectors such as innovative drugs and fuel cells, while betting on Beijing's technology push and broader earnings growth\nIn looking beyond the core beneficiaries of the AI supply chain, healthcare... [6278 chars]",
+            "url": "https://www.business-standard.com/world-news/china-s-top-fund-managers-diversify-bets-beyond-ai-painful-reversal-126120600098_1.html",
+            "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/07/thumb/fitandfill/1200X628/1794029699-2813.jpg",
+            "publishedAt": "2026-12-06T04:24:04Z",
             "lang": "en",
             "source": {
-                "id": "f282f77e41f55d72f00fefcaccc92954",
-                "name": "ANI (Asian News International)",
-                "url": "https://www.aninews.in",
+                "id": "44d394a4e765f82b49b452e4302a72b0",
+                "name": "Business Standard",
+                "url": "https://www.business-standard.com",
                 "country": "in"
             }
         },
         {
-            "id": "01894386b9ad64491131f0afc58b8f52",
-            "title": "Forbes Coaches Council Member Dr. Chris Cole Launches The 4Hr Trade Week, an Innovative Trading Education Community on Skool",
-            "description": "Los Angeles, CA, Dec. 04, 2026 (GLOBE NEWSWIRE) -- With nearly two decades of trading experience, Dr. Chris Cole, entrepreneur, financial educator, trading algorithm developer, and official member of the Forbes Coaches Council, announces the launch of The 4Hr Trade Week on Skool, an innovative online educational community designed to bridge the gap between financial knowledge, trader psychology, and artificial intelligence.",
-            "content": "Los Angeles, CA, Dec. 04, 2026 (GLOBE NEWSWIRE) -- With nearly two decades of trading experience, Dr. Chris Cole, entrepreneur, financial educator, trading algorithm developer, and official member of the Forbes Coaches Council, announces the launch o... [5583 chars]",
-            "url": "https://www.manilatimes.net/2026/12/05/tmt-newswire/globenewswire/forbes-coaches-council-member-dr-chris-cole-launches-the-4hr-trade-week-an-innovative-trading-education-community-on-skool/2484151",
-            "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/05/1337402.jpg",
-            "publishedAt": "2026-12-05T04:31:33Z",
+            "id": "736f2b3b1dd71eef56e54f8efef06c62",
+            "title": "AI replacing coding and testing jobs? Narayana Murthy explains what India's IT firms should do",
+            "description": "Narayana Murthy emphasized the need for IT companies to redeploy employees affected by AI advancements. Companies should focus on reskilling rather than laying off workers, according to Murthy. He also stressed the importance of developing AI capabilities within India to create job opportunities. Additionally, Murthy advised students to strengthen their skills in mathematics and communication for an AI-driven workforce.",
+            "content": "Synopsis\nNarayana Murthy emphasized the need for IT companies to redeploy employees affected by AI advancements. Companies should focus on reskilling rather than laying off workers, according to Murthy. He also stressed the importance of developing A... [3267 chars]",
+            "url": "https://economictimes.indiatimes.com/news/new-updates/ai-replacing-coding-and-testing-jobs-narayana-murthy-explains-what-indias-it-firms-should-do/articleshow/136492979.cms",
+            "image": "https://img.etimg.com/thumb/msid-136493065,width-1200,height-900,imgsize-74868,overlay-economictimes/articleshow.jpg",
+            "publishedAt": "2026-12-06T04:24:00Z",
             "lang": "en",
             "source": {
-                "id": "7c666ee953f873d3057b310220f510df",
-                "name": "The Manila Times",
-                "url": "https://www.manilatimes.net",
-                "country": "ph"
-            }
-        },
-        {
-            "id": "dd07d13b8dcb92fe0d66dbcae498a8a7",
-            "title": "Bitcoin slides below $45,000 after intelligence agencies urge post-quantum cryptography",
-            "description": "Bitcoin plunged below $45,000 amid fears that AI advancements could threaten its cryptographic security, despite assurances from experts that no immediate threat exists.",
-            "content": "Bitcoin just took a major dip, sliding below $45,000 for the first time in two years and touching about $41,700 before bouncing back a bit.\nA roughly 16.5% drop in 24 hours comes after intelligence agencies and technology companies called for an upgr... [614 chars]",
-            "url": "https://www.newsbytesapp.com/news/science/bitcoin-slides-below-45000-after-intelligence-agencies-urge-post-quantum-cryptography/tldr",
-            "image": "https://i.cdn.newsbytesapp.com/images/l144_6081796445026.jpg",
-            "publishedAt": "2026-12-05T04:31:28Z",
-            "lang": "en",
-            "source": {
-                "id": "eba2f6a49db29efc8343807ba675665f",
-                "name": "NewsBytes",
-                "url": "https://www.newsbytesapp.com",
+                "id": "5464668c1f0466950a0b2fab5249ec6c",
+                "name": "The Economic Times",
+                "url": "https://economictimes.indiatimes.com",
                 "country": "in"
             }
         },
         {
-            "id": "e0dd14c159f06e85960e87a2f5d6dcf2",
-            "title": "ever fully AI film Gods Don't Give Gifts hits theatres",
-            "description": "AI filmmaking takes centre stage as first-ever fully AI film Gods Don't Give Gifts hits theatres - The first-ever major fully artificial intelligence feature film, 'Gods Don't Give Gifts', was released in theatres on Friday, marking ... Get Latest News on Entertainment only on lokmattimes.com",
-            "content": "The first-ever major fully artificial intelligence feature film, 'Gods Don't Give Gifts', was released in theatres on Friday, marking a significant new milestone in AI filmmaking, according to reports. 'Gods Don't Give Gifts', a dark, dystopian scien... [2320 chars]",
-            "url": "https://www.lokmattimes.com/entertainment/ai-filmmaking-takes-centre-stage-as-first-ever-fully-ai-film-gods-dont-give-gifts-hits-theatres-a001-w01/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261205043001_202612.jpg",
-            "publishedAt": "2026-12-05T04:30:13Z",
+            "id": "d7212342a672d4c4563ae5aaf2280190",
+            "title": "AI models from Anthropic, OpenAI found weaknesses in some ways data is protected online",
+            "description": "These weaknesses are unrelated to a separate discovery by Anthropic's AI models, which identified a new theoretical method that could one day be used to crack the math problems used for encryption",
+            "content": "Unreleased artificial intelligence models from Anthropic and OpenAI have separately found weaknesses in some of the complex mathematical problems used to encrypt information online.\nThe companies discovered the vulnerabilities “in recent months” whil... [2892 chars]",
+            "url": "https://www.thehindubusinessline.com/info-tech/ai-models-from-anthropic-openai-found-weaknesses-in-some-ways-data-is-protected-online/article71783067.ece",
+            "image": "https://bl-i.thgim.com/public/todays-paper/tp-others/37vp5d/article71740129.ece/alternates/LANDSCAPE_1200/As-investors-baGICGRFHFP.4.jpg.jpg",
+            "publishedAt": "2026-12-06T04:05:10Z",
+            "lang": "en",
+            "source": {
+                "id": "680f00482cbf9f314921fefd917871d9",
+                "name": "The Hindu Business Line",
+                "url": "https://www.thehindubusinessline.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "b04c8d128cfab4957b314a9eae2d2bc4",
+            "title": "Franklin Templeton's Jenny Johnson: If you want to manage sovereign assets, you need to show up",
+            "description": "Head of $1.8 trillion asset manager discusses Warren Buffett, AI and the human in the loop",
+            "content": "Jenny Johnson, the third-generation chief of $1.8 trillion asset manager Franklin Templeton, says face time with sovereign wealth funds counts for more than headlines, AI's real payoff is a 2027-28 story, and remembers the warmth of Warren Buffett.\nM... [7763 chars]",
+            "url": "https://www.thenationalnews.com/business/markets/2026/12/06/franklin-templetons-jenny-johnson-if-you-want-to-manage-sovereign-assets-you-need-to-show-up/",
+            "image": "https://cdn.jwplayer.com/v2/media/vfhgVCwF/poster.jpg?width=1280&thumbnail_version=2",
+            "publishedAt": "2026-12-06T04:00:00Z",
+            "lang": "en",
+            "source": {
+                "id": "075fbabce69f64ecf3c8f28c83fdd6e0",
+                "name": "The National",
+                "url": "https://www.thenationalnews.com",
+                "country": "ae"
+            }
+        },
+        {
+            "id": "22dc9d9f99e28d5ac3070b63077b98d9",
+            "title": "OpenAI and Anthropic to accelerate post",
+            "description": "OpenAI and Anthropic to accelerate post-quantum migration to early 2027 - Artificial intelligence companies OpenAI and Anthropic have announced that they are aggressively bringing forward the migration of their systems ... Get Latest News on Technology only on lokmattimes.com",
+            "content": "Artificial intelligence companies OpenAI and Anthropic have announced that they are aggressively bringing forward the migration of their systems to post-quantum cryptography standards from several years out to the first half of 2027, with critical sy... [2725 chars]",
+            "url": "https://www.lokmattimes.com/technology/openai-and-anthropic-to-accelerate-post-quantum-migration-to-early-2027-a001-w02/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/20260924078_202612.JPG",
+            "publishedAt": "2026-12-06T03:57:55Z",
             "lang": "en",
             "source": {
                 "id": "f2ddccedc9e60d844e7a1045928cad48",
@@ -119,50 +103,66 @@
             }
         },
         {
-            "id": "7236d27ad223a70c2286efe710059af9",
-            "title": "AI filmmaking takes centre stage as first-ever fully AI film 'Gods Don't Give Gifts' hits theatres",
-            "description": "The first-ever major fully AI feature film, 'Gods Don't Give Gifts', was released in theatres on Friday, marking a new milestone in AI filmmaking, reported CBS News.",
-            "content": "Washington DC [US], December 5 (ANI): The first-ever major fully AI feature film, 'Gods Don't Give Gifts', was released in theatres on Friday, marking a new milestone in AI filmmaking, reported CBS News.\n'Gods Don't Give Gifts,' a dark, dystopian sci... [561 chars]",
-            "url": "https://www.aninews.in/news/entertainment/hollywood/ai-filmmaking-takes-centre-stage-as-first-ever-fully-ai-film-gods-dont-give-gifts-hits-theatres20261205100013/",
-            "image": "https://d3lzcn6mbbadaf.cloudfront.net/media/details/__sized__/ANI-20261205043001-thumbnail-320x180-70.jpg",
-            "publishedAt": "2026-12-05T04:30:13Z",
+            "id": "6713bded33c07f4fc833c04efde0fde4",
+            "title": "AI could crack encryption faster, warns Singapore’s cyber agency",
+            "description": "SINGAPORE, Dec 6 — Recent findings by a coalition of tech companies — OpenAI, Anthropic, Cloudflare and Alphabet’s Google — on how artificial intelligence (AI) could...",
+            "content": "SINGAPORE, Dec 6 — Recent findings by a coalition of tech companies — OpenAI, Anthropic, Cloudflare and Alphabet’s Google — on how artificial intelligence (AI) could advance the development of new methods to attack lattice-based cryptography, undersc... [2972 chars]",
+            "url": "https://www.malaymail.com/news/singapore/2026/12/06/ai-could-crack-encryption-faster-warns-singapores-cyber-agency/246175",
+            "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/06/378282.webp",
+            "publishedAt": "2026-12-06T03:57:00Z",
             "lang": "en",
             "source": {
-                "id": "f282f77e41f55d72f00fefcaccc92954",
-                "name": "ANI (Asian News International)",
-                "url": "https://www.aninews.in",
+                "id": "cc589abcee543815a82a8b2856ebe9ed",
+                "name": "Malay Mail",
+                "url": "https://www.malaymail.com",
+                "country": "my"
+            }
+        },
+        {
+            "id": "ab5b507ca1ecdbc526f569e21aab94d7",
+            "title": "Sergeant woof, reporting for duty. Assignment: Sniffing out cancer",
+            "description": "Bengaluru startup Dognosis is working with dogs, who it says working alongside AI, can detect signs of cancer from the scent left on masks.",
+            "content": "He said the company’s dogs are trained to detect these disease-specific odours in breath samples, with sensors and AI models interpreting their responses.\n“Our dogs can detect as early as stage 1, which is really when it matters most,” Kulgod said. “... [10198 chars]",
+            "url": "https://theprint.in/science/sergeant-woof-reporting-for-duty-assignment-sniffing-out-cancer/3117918/",
+            "image": "https://staticprintenglish.theprint.in/wp-content/uploads/2026/12/7.jpg",
+            "publishedAt": "2026-12-06T03:56:31Z",
+            "lang": "en",
+            "source": {
+                "id": "34cc62608b4607dc3a776802caadb7bd",
+                "name": "ThePrint",
+                "url": "https://theprint.in",
                 "country": "in"
             }
         },
         {
-            "id": "f2778c28d2e8234baf9d950892a44b78",
-            "title": "On India’s AI law agenda: Should foreign firms face additional obligations?",
-            "description": "MeitY consultation paper likely to seek views on local representatives, real-time access to AI systems, safety evaluations and data localisation",
-            "content": "Though the consultation paper is understood to be currently going through final internal reviews, a likely outcome of the exercise, following stakeholder consultations, could be India moving towards a dedicated law to regulate AI. Such legislation co... [6165 chars]",
-            "url": "https://indianexpress.com/article/business/artificial-intelligence-law-agenda-india-foreign-firms-additional-obligations-10992553/",
-            "image": "https://images.indianexpress.com/2026/12/artificial-intelligence.jpg",
-            "publishedAt": "2026-12-05T04:27:33Z",
+            "id": "085da4baf1acc782e501a5d610281f4b",
+            "title": "Sergeant woof, reporting for duty. Assignment: Sniffing out cancer",
+            "description": "Bengaluru startup Dognosis is working with dogs, who it says working alongside AI, can detect signs of cancer from the scent left on masks.",
+            "content": "He said the company’s dogs are trained to detect these disease-specific odours in breath samples, with sensors and AI models interpreting their responses.\n“Our dogs can detect as early as stage 1, which is really when it matters most,” Kulgod said. “... [10198 chars]",
+            "url": "https://theprint.in/health/sergeant-woof-reporting-for-duty-assignment-sniffing-out-cancer/3117918/",
+            "image": "https://staticprintenglish.theprint.in/wp-content/uploads/2026/12/7.jpg",
+            "publishedAt": "2026-12-06T03:56:31Z",
             "lang": "en",
             "source": {
-                "id": "6a3aad3dbb44ac873f72b594aaea22c4",
-                "name": "The Indian Express",
-                "url": "https://indianexpress.com",
+                "id": "34cc62608b4607dc3a776802caadb7bd",
+                "name": "ThePrint",
+                "url": "https://theprint.in",
                 "country": "in"
             }
         },
         {
-            "id": "5ae4f2f9a7e8d10533076aa8a6130fcc",
-            "title": "AI Set To Redraw The Employment Map, 217 Million New Jobs And 128 Million Displacements Expected By 2032",
-            "description": "The WEF projects 217 million new jobs and 128 million job losses by 2032 as AI reshapes employment, with India witnessing rising demand for technology skills and workforce upskilling.",
-            "content": "Mumbai: Artificial intelligence (AI) is set to transform the global employment landscape, creating new career opportunities while reducing demand for several traditional roles, according to the World Economic Forum’s (WEF) Future of Jobs Report 2027.... [2046 chars]",
-            "url": "https://www.freepressjournal.in/business/ai-set-to-redraw-the-employment-map-217-million-new-jobs-and-128-million-displacements-expected-by-2032",
-            "image": "https://media.assettype.com/freepressjournal/2025-06-12/98hvv1xr/AI-AI-AI-AI.jpg",
-            "publishedAt": "2026-12-05T04:26:31Z",
+            "id": "b62b65e024060acc64c6fbbb1435ae7e",
+            "title": "Job eliminator to job creator: Narayana Murthy's vision for India's AI future",
+            "description": "Narayana Murthy urged Indian companies to keep hiring graduates while building AI-led businesses. He said reskilling, research and continuous learning could turn automation into higher-value employment.",
+            "content": "As artificial intelligence reshapes the global software industry, companies must rethink how they hire, train and deploy employees rather than view the technology only as a threat to jobs, Infosys founder and Chairman Emeritus N R Narayana Murthy sai... [2722 chars]",
+            "url": "https://www.indiatoday.in/jobs/story/job-eliminator-to-job-creator-narayana-murthys-vision-for-indias-ai-future-iit-educ-3055003-2026-12-06",
+            "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/job-eliminator-to-job-creator-narayana-murthys-vision-for-indias-ai-future-ai-enhanced-image-065216207-16x9_0.png?VersionId=QDW3hwIrivLcdiV5zGwUviSWoz1nqnWY",
+            "publishedAt": "2026-12-06T03:53:38Z",
             "lang": "en",
             "source": {
-                "id": "7eeaf9a839918543cc708f2d331c3be4",
-                "name": "Free Press Journal",
-                "url": "https://www.freepressjournal.in",
+                "id": "c73686fdf0e30639d57eddaf7a77236e",
+                "name": "India Today",
+                "url": "https://www.indiatoday.in",
                 "country": "in"
             }
         }
