@@ -4,48 +4,16 @@
             "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
         }
     },
-    "totalArticles": 523934,
+    "totalArticles": 524628,
     "articles": [
         {
-            "id": "6f247d4647841f66b37b0bd6f2d0e084",
-            "title": "Anthropic and OpenAI AI models find weaknesses in online encryption math",
-            "description": "Unreleased AI models from Anthropic and OpenAI discovered vulnerabilities in online encryption math problems, prompting urgent calls to upgrade digital security",
-            "content": "Unreleased artificial intelligence models from Anthropic and OpenAI have separately found weaknesses in some of the complex mathematical problems used to encrypt information online.\nThe companies discovered the vulnerabilities “in recent months” whil... [2866 chars]",
-            "url": "https://www.cnbctv18.com/technology/ai-models-from-anthropic-openai-found-weaknesses-in-some-ways-data-is-protected-online-20048989.htm",
-            "image": "https://images.cnbctv18.com/uploads/2026/12/image-2026-12-891684889e84f2ebc0b638d9505f22c1.jpg?im=FitAndFill,width=1200,height=675",
-            "publishedAt": "2026-12-06T04:25:52Z",
-            "lang": "en",
-            "source": {
-                "id": "4bf882bd9fc07a7fc3ab723f04e4f261",
-                "name": "CNBC TV18",
-                "url": "https://www.cnbctv18.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "ad370e53ce81b7c77b1e97fda15f621b",
-            "title": "China's top fund managers diversify bets beyond AI painful reversal",
-            "description": "Top-performing mainland funds are looking beyond AI to sectors such as innovative drugs and fuel cells, while betting on Beijing's technology push and broader earnings growth",
-            "content": "Top-performing mainland funds are looking beyond AI to sectors such as innovative drugs and fuel cells, while betting on Beijing's technology push and broader earnings growth\nIn looking beyond the core beneficiaries of the AI supply chain, healthcare... [6278 chars]",
-            "url": "https://www.business-standard.com/world-news/china-s-top-fund-managers-diversify-bets-beyond-ai-painful-reversal-126120600098_1.html",
-            "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/07/thumb/fitandfill/1200X628/1794029699-2813.jpg",
-            "publishedAt": "2026-12-06T04:24:04Z",
-            "lang": "en",
-            "source": {
-                "id": "44d394a4e765f82b49b452e4302a72b0",
-                "name": "Business Standard",
-                "url": "https://www.business-standard.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "736f2b3b1dd71eef56e54f8efef06c62",
-            "title": "AI replacing coding and testing jobs? Narayana Murthy explains what India's IT firms should do",
-            "description": "Narayana Murthy emphasized the need for IT companies to redeploy employees affected by AI advancements. Companies should focus on reskilling rather than laying off workers, according to Murthy. He also stressed the importance of developing AI capabilities within India to create job opportunities. Additionally, Murthy advised students to strengthen their skills in mathematics and communication for an AI-driven workforce.",
-            "content": "Synopsis\nNarayana Murthy emphasized the need for IT companies to redeploy employees affected by AI advancements. Companies should focus on reskilling rather than laying off workers, according to Murthy. He also stressed the importance of developing A... [3267 chars]",
-            "url": "https://economictimes.indiatimes.com/news/new-updates/ai-replacing-coding-and-testing-jobs-narayana-murthy-explains-what-indias-it-firms-should-do/articleshow/136492979.cms",
-            "image": "https://img.etimg.com/thumb/msid-136493065,width-1200,height-900,imgsize-74868,overlay-economictimes/articleshow.jpg",
-            "publishedAt": "2026-12-06T04:24:00Z",
+            "id": "e745fc94f3007bd7c270badfcd33acbf",
+            "title": "Centre alerts to threat from AI agents for India's banking, financial sector",
+            "description": "Growing use of Artificial Intelligence in financial transactions raises concerns about the security of banking systems. Cyber hackers are increasingly exploiting vulnerabilities in financial institutions through sophisticated attacks. The Indian Cybercrime Coordination Centre and CERT-In have warned about this escalating threat. Financial institutions must enhance their cybersecurity measures and comply with established guidelines to mitigate risks. Prompt reporting of cybersecurity incidents is also essential to safeguard the digital financial ecosystem.",
+            "content": "Synopsis\nGrowing use of Artificial Intelligence in financial transactions raises concerns about the security of banking systems. Cyber hackers are increasingly exploiting vulnerabilities in financial institutions through sophisticated attacks. The In... [5139 chars]",
+            "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/centre-alerts-to-threat-from-ai-agents-for-indias-banking-financial-sector/articleshow/136521457.cms",
+            "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-75278,resizemode-75,msid-136521457/industry/banking/finance/banking/centre-alerts-to-threat-from-ai-agents-for-indias-banking-financial-sector.jpg",
+            "publishedAt": "2026-12-07T09:05:43Z",
             "lang": "en",
             "source": {
                 "id": "5464668c1f0466950a0b2fab5249ec6c",
@@ -55,61 +23,45 @@
             }
         },
         {
-            "id": "d7212342a672d4c4563ae5aaf2280190",
-            "title": "AI models from Anthropic, OpenAI found weaknesses in some ways data is protected online",
-            "description": "These weaknesses are unrelated to a separate discovery by Anthropic's AI models, which identified a new theoretical method that could one day be used to crack the math problems used for encryption",
-            "content": "Unreleased artificial intelligence models from Anthropic and OpenAI have separately found weaknesses in some of the complex mathematical problems used to encrypt information online.\nThe companies discovered the vulnerabilities “in recent months” whil... [2892 chars]",
-            "url": "https://www.thehindubusinessline.com/info-tech/ai-models-from-anthropic-openai-found-weaknesses-in-some-ways-data-is-protected-online/article71783067.ece",
-            "image": "https://bl-i.thgim.com/public/todays-paper/tp-others/37vp5d/article71740129.ece/alternates/LANDSCAPE_1200/As-investors-baGICGRFHFP.4.jpg.jpg",
-            "publishedAt": "2026-12-06T04:05:10Z",
+            "id": "4a73f55e091a048ebe063b4f98cc7695",
+            "title": "Centre alerts to threat from AI agents for India's banking, financial sector",
+            "description": "Growing use of Artificial Intelligence (AI) agents has heightened the threat, with cyber wings of the Central government cautioning that \"attackers may be able to initiate large volumes of unauthorised financial transactions within seconds by automating malicious activities\", warning India's banking system and financial sectors.",
+            "content": "Synopsis\nGrowing use of Artificial Intelligence (AI) agents has heightened the threat, with cyber wings of the Central government cautioning that \"attackers may be able to initiate large volumes of unauthorised financial transactions within seconds b... [4877 chars]",
+            "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/centre-alerts-to-threat-from-ai-agents-for-indias-banking-financial-sector/articleshow/136521315.cms",
+            "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-273839,resizemode-75,msid-136521315/tech/artificial-intelligence/centre-alerts-to-threat-from-ai-agents-for-indias-banking-financial-sector.jpg",
+            "publishedAt": "2026-12-07T09:01:23Z",
             "lang": "en",
             "source": {
-                "id": "680f00482cbf9f314921fefd917871d9",
-                "name": "The Hindu Business Line",
-                "url": "https://www.thehindubusinessline.com",
+                "id": "5464668c1f0466950a0b2fab5249ec6c",
+                "name": "The Economic Times",
+                "url": "https://economictimes.indiatimes.com",
                 "country": "in"
             }
         },
         {
-            "id": "b04c8d128cfab4957b314a9eae2d2bc4",
-            "title": "Franklin Templeton's Jenny Johnson: If you want to manage sovereign assets, you need to show up",
-            "description": "Head of $1.8 trillion asset manager discusses Warren Buffett, AI and the human in the loop",
-            "content": "Jenny Johnson, the third-generation chief of $1.8 trillion asset manager Franklin Templeton, says face time with sovereign wealth funds counts for more than headlines, AI's real payoff is a 2027-28 story, and remembers the warmth of Warren Buffett.\nM... [7763 chars]",
-            "url": "https://www.thenationalnews.com/business/markets/2026/12/06/franklin-templetons-jenny-johnson-if-you-want-to-manage-sovereign-assets-you-need-to-show-up/",
-            "image": "https://cdn.jwplayer.com/v2/media/vfhgVCwF/poster.jpg?width=1280&thumbnail_version=2",
-            "publishedAt": "2026-12-06T04:00:00Z",
+            "id": "991d264073a0c9ddca31ae3b38795da1",
+            "title": "Want to replay your own dreams? Generative AI can help",
+            "description": "If you feel the urge to look into your own subconscious, you can turn to generative AI for a dream transcription. But look out for videos trying take creative license.",
+            "content": "No one wants to hear about your dream. However vivid or profound the images and feelings may have seemed when your head was on the pillow, if you try to tell people about them, they’ll mostly be bored and confused. The only place it all fit together ... [10348 chars]",
+            "url": "https://edition.cnn.com/2026/12/07/health/reconstructing-dreams-generative-ai-wellness-cec",
+            "image": "https://media.cnn.com/api/v1/images/stellar/prod/david-s-dream-00-00-00-00-still005.jpg?c=16x9&q=w_800,c_fill",
+            "publishedAt": "2026-12-07T09:00:15Z",
             "lang": "en",
             "source": {
-                "id": "075fbabce69f64ecf3c8f28c83fdd6e0",
-                "name": "The National",
-                "url": "https://www.thenationalnews.com",
-                "country": "ae"
+                "id": "26269dbc42635df9af8c24f3cdab8e37",
+                "name": "Cable News Network",
+                "url": "https://edition.cnn.com",
+                "country": "us"
             }
         },
         {
-            "id": "22dc9d9f99e28d5ac3070b63077b98d9",
-            "title": "OpenAI and Anthropic to accelerate post",
-            "description": "OpenAI and Anthropic to accelerate post-quantum migration to early 2027 - Artificial intelligence companies OpenAI and Anthropic have announced that they are aggressively bringing forward the migration of their systems ... Get Latest News on Technology only on lokmattimes.com",
-            "content": "Artificial intelligence companies OpenAI and Anthropic have announced that they are aggressively bringing forward the migration of their systems to post-quantum cryptography standards from several years out to the first half of 2027, with critical sy... [2725 chars]",
-            "url": "https://www.lokmattimes.com/technology/openai-and-anthropic-to-accelerate-post-quantum-migration-to-early-2027-a001-w02/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/20260924078_202612.JPG",
-            "publishedAt": "2026-12-06T03:57:55Z",
-            "lang": "en",
-            "source": {
-                "id": "f2ddccedc9e60d844e7a1045928cad48",
-                "name": "Lokmat Times",
-                "url": "https://www.lokmattimes.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "6713bded33c07f4fc833c04efde0fde4",
-            "title": "AI could crack encryption faster, warns Singapore’s cyber agency",
-            "description": "SINGAPORE, Dec 6 — Recent findings by a coalition of tech companies — OpenAI, Anthropic, Cloudflare and Alphabet’s Google — on how artificial intelligence (AI) could...",
-            "content": "SINGAPORE, Dec 6 — Recent findings by a coalition of tech companies — OpenAI, Anthropic, Cloudflare and Alphabet’s Google — on how artificial intelligence (AI) could advance the development of new methods to attack lattice-based cryptography, undersc... [2972 chars]",
-            "url": "https://www.malaymail.com/news/singapore/2026/12/06/ai-could-crack-encryption-faster-warns-singapores-cyber-agency/246175",
-            "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/06/378282.webp",
-            "publishedAt": "2026-12-06T03:57:00Z",
+            "id": "e4fb062635043e7a4c327062a2843e4c",
+            "title": "Stocks drop as traders struggle to recover from latest tech-led losses",
+            "description": "HONG KONG, Dec 7 — Asian stocks mostly fell today as investors struggled to recover last week’s hefty losses that were sparked by renewed AI worries, while bitcoin bounced...",
+            "content": "HONG KONG, Dec 7 — Asian stocks mostly fell today as investors struggled to recover last week’s hefty losses that were sparked by renewed AI worries, while bitcoin bounced after an eye-watering drop in recent days fuelled by security fears.\nTraders w... [4195 chars]",
+            "url": "https://www.malaymail.com/news/money/2026/12/07/stocks-drop-as-traders-struggle-to-recover-from-latest-tech-led-losses/246342",
+            "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/07/378513.webp",
+            "publishedAt": "2026-12-07T08:59:00Z",
             "lang": "en",
             "source": {
                 "id": "cc589abcee543815a82a8b2856ebe9ed",
@@ -119,50 +71,98 @@
             }
         },
         {
-            "id": "ab5b507ca1ecdbc526f569e21aab94d7",
-            "title": "Sergeant woof, reporting for duty. Assignment: Sniffing out cancer",
-            "description": "Bengaluru startup Dognosis is working with dogs, who it says working alongside AI, can detect signs of cancer from the scent left on masks.",
-            "content": "He said the company’s dogs are trained to detect these disease-specific odours in breath samples, with sensors and AI models interpreting their responses.\n“Our dogs can detect as early as stage 1, which is really when it matters most,” Kulgod said. “... [10198 chars]",
-            "url": "https://theprint.in/science/sergeant-woof-reporting-for-duty-assignment-sniffing-out-cancer/3117918/",
-            "image": "https://staticprintenglish.theprint.in/wp-content/uploads/2026/12/7.jpg",
-            "publishedAt": "2026-12-06T03:56:31Z",
+            "id": "faf827c8d93e39d02146eaf2dda4683d",
+            "title": "Anakai AI Appoints Dr. John Sachtouras CEO, Bringing Nearly Five Decades of Human Relationship Expertise to AI",
+            "description": "Anakai AI Appoints Dr. John Sachtouras CEO, Bringing Nearly Five Decades of Human Relationship Expertise to AI",
+            "content": "ATHENS, Greece, Dec. 07, 2026 (GLOBE NEWSWIRE) --\nAnakai AI announced that Dr. John Sachtouras has taken the role of Chief Executive Officer. He brings 48 years of experience in international business, entrepreneurship, corporate management, educatio... [4320 chars]",
+            "url": "https://www.manilatimes.net/2026/12/07/tmt-newswire/globenewswire/anakai-ai-appoints-dr-john-sachtouras-ceo-bringing-nearly-five-decades-of-human-relationship-expertise-to-ai/2484670",
+            "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/07/1338762.jpg",
+            "publishedAt": "2026-12-07T08:58:42Z",
             "lang": "en",
             "source": {
-                "id": "34cc62608b4607dc3a776802caadb7bd",
-                "name": "ThePrint",
-                "url": "https://theprint.in",
+                "id": "7c666ee953f873d3057b310220f510df",
+                "name": "The Manila Times",
+                "url": "https://www.manilatimes.net",
+                "country": "ph"
+            }
+        },
+        {
+            "id": "3061c07287e94e7eb950649d654462b0",
+            "title": "How Good Are You at Using AI at Work? Test Yourself in 5 Steps",
+            "description": "Most professionals now use AI at work, but very few know whether they're any good at it.",
+            "content": "AI-Generated Image\nMost professionals now use AI at work, but very few know whether they're any good at it. Microsoft and LinkedIn's 2024 Work Trend Index found that 75% of knowledge workers use AI on the job, yet only 39% of those users have receive... [4709 chars]",
+            "url": "https://timesofindia.indiatimes.com/technology/aiq/how-good-are-you-at-using-ai-at-work-test-yourself-in-5-steps/articleshow/136521067.cms",
+            "image": "https://static.toiimg.com/thumb/msid-136521342,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+            "publishedAt": "2026-12-07T08:58:00Z",
+            "lang": "en",
+            "source": {
+                "id": "9a9a0fb79c70bbf499d39baca94921ae",
+                "name": "Times of India",
+                "url": "https://timesofindia.indiatimes.com",
                 "country": "in"
             }
         },
         {
-            "id": "085da4baf1acc782e501a5d610281f4b",
-            "title": "Sergeant woof, reporting for duty. Assignment: Sniffing out cancer",
-            "description": "Bengaluru startup Dognosis is working with dogs, who it says working alongside AI, can detect signs of cancer from the scent left on masks.",
-            "content": "He said the company’s dogs are trained to detect these disease-specific odours in breath samples, with sensors and AI models interpreting their responses.\n“Our dogs can detect as early as stage 1, which is really when it matters most,” Kulgod said. “... [10198 chars]",
-            "url": "https://theprint.in/health/sergeant-woof-reporting-for-duty-assignment-sniffing-out-cancer/3117918/",
-            "image": "https://staticprintenglish.theprint.in/wp-content/uploads/2026/12/7.jpg",
-            "publishedAt": "2026-12-06T03:56:31Z",
+            "id": "b46997574d51221ad3d64546715c7470",
+            "title": "After flagging CBSE's OSM blunder, Sarthak digitises voters' list data, analysis next",
+            "description": "Teenager Sarthak Sidhant and his team digitised India's scanned electoral rolls into open-source data using minor AI models. Backed by Malpani",
+            "content": "Remember Sarthak Sidhant, the Ranchi student who shot into the national spotlight with his findings about the CBSE's digital On-Screen Marking system? The 18-year-old teen is in the news again after he and his team digitised India's electoral rolls a... [3341 chars]",
+            "url": "https://www.onmanorama.com/news/india/2026/12/07/ranchi-student-digitises-electoral-rolls.html",
+            "image": "https://img.onmanorama.com/content/dam/mm/en/archive/news/india/images/2026/12/7/sarthak-sidhant.jpg",
+            "publishedAt": "2026-12-07T08:56:54Z",
             "lang": "en",
             "source": {
-                "id": "34cc62608b4607dc3a776802caadb7bd",
-                "name": "ThePrint",
-                "url": "https://theprint.in",
+                "id": "60c457b35b486691319f105c3a760060",
+                "name": "Malayala Manorama",
+                "url": "https://www.onmanorama.com",
                 "country": "in"
             }
         },
         {
-            "id": "b62b65e024060acc64c6fbbb1435ae7e",
-            "title": "Job eliminator to job creator: Narayana Murthy's vision for India's AI future",
-            "description": "Narayana Murthy urged Indian companies to keep hiring graduates while building AI-led businesses. He said reskilling, research and continuous learning could turn automation into higher-value employment.",
-            "content": "As artificial intelligence reshapes the global software industry, companies must rethink how they hire, train and deploy employees rather than view the technology only as a threat to jobs, Infosys founder and Chairman Emeritus N R Narayana Murthy sai... [2722 chars]",
-            "url": "https://www.indiatoday.in/jobs/story/job-eliminator-to-job-creator-narayana-murthys-vision-for-indias-ai-future-iit-educ-3055003-2026-12-06",
-            "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/job-eliminator-to-job-creator-narayana-murthys-vision-for-indias-ai-future-ai-enhanced-image-065216207-16x9_0.png?VersionId=QDW3hwIrivLcdiV5zGwUviSWoz1nqnWY",
-            "publishedAt": "2026-12-06T03:53:38Z",
+            "id": "05f638739a2d4e9ac8e24155ad89268d",
+            "title": "Dictionaries and their words of the year: A 50-year record of how each year felt",
+            "description": "A German society chose the first word of the year in 1971. English dictionaries followed, and their picks now track what worries people, from the economy to AI. | HT Explainers",
+            "content": "In 1990, a small group of scholars who study American English did something unusual at their annual meeting. They voted to pick one word that captured the year. The winner was \"bushlips\", which the American Dialect Society (ADS) defines as insincere ... [6970 chars]",
+            "url": "https://www.hindustantimes.com/ht-explainers/oxford-word-of-the-year-dictionary-history-of-word-of-the-year-cambridge-slopaganda-word-year-explained-101796632254476.html",
+            "image": "https://www.hindustantimes.com/ht-img/img/2026/12/07/1600x900/logo/Word_of_the_year_1796633181232_hpKL_1796633181395_rWUj_379749db-8da0-4348-819e-128a0bb2444a_fMCe.jpg",
+            "publishedAt": "2026-12-07T08:54:32Z",
             "lang": "en",
             "source": {
-                "id": "c73686fdf0e30639d57eddaf7a77236e",
-                "name": "India Today",
-                "url": "https://www.indiatoday.in",
+                "id": "21468bec836de1ebb209ff6f78fbfe3e",
+                "name": "Hindustan Times",
+                "url": "https://www.hindustantimes.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "f10920d3f1ba74321279146f9e524117",
+            "title": "Why Modi Wants Police To Study Gen Z",
+            "description": "Why has PM Narendra Modi asked police chiefs to study Gen Z? Explore youth behaviour, digital surveillance concerns, AI deepfake scams, voice cloning fraud and India's 10-year police modernisation roadmap.",
+            "content": "Prime Minister Narendra Modi has warned about criminals using artificial intelligence (AI) to clone voices and faces for fraud, and called for stronger technology-driven policing. Separately, The Indian Express reported, citing sources, that Modi had... [6546 chars]",
+            "url": "https://www.outlookindia.com/national/pm-modi-gen-z-police-study-ai-deepfake-cybercrime-voice-cloning-surveillance-india",
+            "image": "https://cf-images.assettype.com/outlookindia/2026-12-07/amgq9u6t/PTI07242026000436B.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+            "publishedAt": "2026-12-07T08:53:54Z",
+            "lang": "en",
+            "source": {
+                "id": "b76d069607ae6330d5f65a02c543a320",
+                "name": "Outlook India",
+                "url": "https://www.outlookindia.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "1c22abd15b0212587615b07818d9e700",
+            "title": "HCLTech Explores $500 Million AI and Deeptech Investment Fund: Report",
+            "description": "The proposed vehicle comes as the IT major increases its exposure to AI startups, semiconductor technology and data centre infrastructure.",
+            "content": "HCLTech is exploring the launch of a $500 million (around ₹4,650 crore) fund to invest in artificial intelligence (AI) and deeptech startups, The Economic Times reported, citing people familiar with the development.\nThe proposed fund would mark a shi... [904 chars]",
+            "url": "https://analyticsindiamag.com/ai-news/hcltech-explores-500-million-ai-and-deeptech-investment-fund-report",
+            "image": "https://analyticsindiamag.com/og/image.jpg?src=https%3A%2F%2Fgspoceeuwjazjpplxtxe.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fimported-images%2F1769243454556-db464d97-27e1-4056-ad3e-0652c8108fc0-6xl1r4.webp&v=2",
+            "publishedAt": "2026-12-07T08:53:35Z",
+            "lang": "en",
+            "source": {
+                "id": "628299239469ffa8b7dbb809aabbcc2e",
+                "name": "Analytics India Magazine",
+                "url": "https://analyticsindiamag.com",
                 "country": "in"
             }
         }
