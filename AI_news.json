@@ -4,64 +4,80 @@
             "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
         }
     },
-    "totalArticles": 527183,
+    "totalArticles": 528601,
     "articles": [
         {
-            "id": "c4880e0f1af58245d47f447a39021289",
-            "title": "Cloud and AI operators running out of rack space can now make four WD hard drives hold the data of five — using a single command to flip TrackFlex drives from CMR to UltraSMR",
-            "description": "Data center operators can switch recording methods without replacing their drives",
-            "content": "WD's TrackFlex technology unlocks up to 25% more capacity on compatible hard drives\nFour TrackFlex drives in UltraSMR mode can provide the same capacity as five in CMR mode\nWD introduces one-command switching between two different hard drive recordin... [2870 chars]",
-            "url": "https://www.techradar.com/pro/wds-new-trackflex-hard-drives-unlock-up-to-25-more-storage-capacity-with-a-single-command-letting-ai-data-centers-switch-from-cmr-to-ultrasmr-without-adding-power-or-racks",
-            "image": "https://cdn.mos.cms.futurecdn.net/tjKhfUBZM6gcnfXUpcmCW5-1920-80.jpg",
-            "publishedAt": "2026-12-09T10:49:28Z",
+            "id": "22827a20e8af2e80982e41444b9c0d13",
+            "title": "South Korea targets crypto theft under new national cybersecurity strategy",
+            "description": "South Korea has prioritized crypto theft prevention and ransomware response under its new national cybersecurity strategy, with plans to deploy AI systems.",
+            "content": "South Korea’s National Security Office has made cryptocurrency theft and ransomware attacks key priorities under its new national cybersecurity strategy, which includes plans to strengthen defenses against threats arising from artificial intelligence... [4526 chars]",
+            "url": "https://crypto.news/south-korea-targets-crypto-theft-under-new-national-cybersecurity-strategy/",
+            "image": "https://media.crypto.news/2025/08/crypto-news-South-Korea-option05.webp",
+            "publishedAt": "2026-12-10T12:47:01Z",
             "lang": "en",
             "source": {
-                "id": "76684855c5d801b81fd06490668d04fe",
-                "name": "TechRadar",
-                "url": "https://www.techradar.com",
-                "country": "au"
+                "id": "e1b896cc9b8775d3aaac2320e6dcf1f6",
+                "name": "Crypto News",
+                "url": "https://crypto.news",
+                "country": "lt"
             }
         },
         {
-            "id": "932a2d6d4e876b98ce085313ecd78bf3",
-            "title": "MOBIA Named AI Trailblazer in Arrow Electronics 2026 Partner of the Year Awards",
-            "description": "Award recognizes MOBIA's growth in AI and its investment in helping organizations move AI from idea to productionVANCOUVER, British Columbia, Dec. 09,",
-            "content": "Award recognizes MOBIA’s growth in AI and its investment in helping organizations move AI from idea to production\nVANCOUVER, British Columbia, Dec. 09, 2026 (GLOBE NEWSWIRE) — MOBIA Technology Innovations (“MOBIA”) today announced that it has been na... [3326 chars]",
-            "url": "https://www.thewhig.com/press-releases/globe-newswire/mobia-named-ai-trailblazer-in-arrow-electronics-2026-partner-of-the-year-awards/",
-            "image": "https://www.thewhig.com/wp-content/uploads/sites/5/2026/12/mobia-accepts-ai-trailblazer-award.jpeg?resize=1200,801",
-            "publishedAt": "2026-12-09T10:49:10Z",
+            "id": "f67fd25f2fb25b7c431836397c24eda0",
+            "title": "How AI could reshape IVF treatments",
+            "description": "Today's health news includes AI coming for your sperm, experts updating measles vaccine recommendations, and more",
+            "content": "Get your daily dose of health and medicine every weekday with STAT’s free newsletter Morning Rounds. Sign up here.\nI think every edition of Morning Rounds should be read until the end. But especially today. We’ve got a full slate of news, and the las... [5562 chars]",
+            "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/",
+            "image": "https://www.statnews.com/wp-content/uploads/2017/12/AP75845424-1-1024x576.jpg",
+            "publishedAt": "2026-12-10T12:46:39Z",
             "lang": "en",
             "source": {
-                "id": "e2b598a29c7ee64ba90dd28fd6eb5df2",
-                "name": "The Kingston Whig-Standard",
-                "url": "https://www.thewhig.com",
-                "country": "ca"
+                "id": "8867e8e7dcb6466620736bb48c455572",
+                "name": "STAT",
+                "url": "https://www.statnews.com",
+                "country": "us"
             }
         },
         {
-            "id": "e16ccfa33084de60fb30cbe72baba57e",
-            "title": "Indian Navy is technology-intensive, yet people remain at heart of everything: Admiral Krishna Swaminathan",
-            "description": "Indian Navy prioritizes people while using advancing tech, stressing skilling and modular, AI-driven platforms amid rapid technological evolution.",
-            "content": "Chief of the Naval Staff of the Indian Navy, Admiral Krishna Swaminathan, said the Indian Navy was technology-intensive, yet people remain at the heart of everything it does, and preparing the personnel was central.\n“As technologies evolve, skilling,... [1790 chars]",
-            "url": "https://www.thehindu.com/news/national/telangana/indian-navy-is-technology-intensive-yet-people-remain-at-heart-of-everything-admiral-krishna-swaminathan/article71794738.ece",
-            "image": "https://th-i.thgim.com/public/news/national/telangana/txol0b/article71794881.ece/alternates/LANDSCAPE_1200/Raksha.jpeg",
-            "publishedAt": "2026-12-09T10:46:52Z",
+            "id": "396c88b5ed9d09317ebf137300475c35",
+            "title": "Getty Images loses appeal in UK copyright lawsuit over AI image generator",
+            "description": "LONDON, Dec 10 (Reuters) - Getty ⁠Images lost an appeal on Thursday after its ⁠London lawsuit against artificial intelligence company Stability AI's ‌image generator was largely rejected by a lower court.",
+            "content": "LONDON, Dec 10 (Reuters) - Getty ⁠Images lost an appeal on Thursday after its ⁠London lawsuit against artificial intelligence company Stability AI's ‌image generator was largely rejected by a lower court.\nSeattle-based Getty, which produces editorial... [1280 chars]",
+            "url": "https://www.thestar.com.my/tech/tech-news/2026/12/10/getty-images-loses-appeal-in-uk-copyright-lawsuit-over-ai-image-generator",
+            "image": "https://apicms.thestar.com.my/uploads/images/2026/12/10/4256689.jpg",
+            "publishedAt": "2026-12-10T12:46:00Z",
             "lang": "en",
             "source": {
-                "id": "b33a42ef1c098421f66aad47a76d6a3c",
-                "name": "The Hindu",
-                "url": "https://www.thehindu.com",
+                "id": "1e30d944d63d9090db5a2c2e28a8772f",
+                "name": "The Star",
+                "url": "https://www.thestar.com.my",
+                "country": "my"
+            }
+        },
+        {
+            "id": "18df46796e6aa9aa7d6e70c2737f6533",
+            "title": "'Go Do Dishes': AI Startup Intern's Sexist Remark To Woman Consultant Sparks Outrage, CEO Apologises",
+            "description": "An Agnost AI intern faced backlash for telling a woman AI consultant to “go do dishes” after she questioned the startup's launch. The CEO and co-founder later issued public apologies over the sexist remark., Viral, Times Now",
+            "content": "A sexist remark by an intern at Indian AI startup Agnost AI has triggered a storm on X after a woman working in the artificial intelligence industry was told to “go do dishes” for questioning the company's latest launch. The exchange drew widespread ... [2903 chars]",
+            "url": "https://www.timesnownews.com/viral/go-do-dishes-ai-startup-interns-sexist-remark-to-woman-consultant-sparks-outrage-ceo-apologises-article-156649128",
+            "image": "https://images.timesnownews.com/thumb/msid-156649257,thumbsize-85321,width-1280,height-720,resizemode-75/156649257.jpg",
+            "publishedAt": "2026-12-10T12:45:48Z",
+            "lang": "en",
+            "source": {
+                "id": "d708b971b2f5b1049778dcf0e6f9ef3e",
+                "name": "Times Now",
+                "url": "https://www.timesnownews.com",
                 "country": "in"
             }
         },
         {
-            "id": "07b786ddc2dfa619ec89d9d02f039b20",
-            "title": "UN human rights chief urges AI regulation amid growing risk concerns",
-            "description": "UN human rights chief Volker Turk urged strict regulation and human oversight for artificial intelligence to protect global security and privacy.",
-            "content": "The United Nations human rights chief on Wednesday called for regulation on the design, development and use of artificial intelligence as technology companies warn of the risks posed by the rapidly evolving technology.\n\"We need effective safeguards, ... [1127 chars]",
-            "url": "https://www.cnbctv18.com/world/un-human-rights-chief-urges-ai-regulation-amid-growing-risk-concerns-20051472.htm",
-            "image": "https://images.cnbctv18.com/uploads/2026/12/volker-tuerk-un-2026-12-04f6ae88df1048c50ae1c569d98ab137.jpg?im=FitAndFill,width=1200,height=675",
-            "publishedAt": "2026-12-09T10:44:37Z",
+            "id": "045de4afb08debd5ada9089334c037d8",
+            "title": "Amazon's India growth plans: More quick commerce cities, an AI push and $80 billion in exports by 2030",
+            "description": "Amit Agarwal, Senior Vice President – Emerging Markets, Amazon, says the company is stepping up its focus on India's apparel and textile sector to accelerate exports. Amazon aims to enable $80 billion in cumulative exports by 2030, with a goal of powering 10% of India's merchandise exports in these segments.",
+            "content": "Amazon expects its India business to maintain strong growth momentum in 2027, with quick commerce, artificial intelligence (AI), digital payments and exports emerging as key growth drivers, according to Amit Agarwal, Senior Vice President – Emerging ... [4534 chars]",
+            "url": "https://www.cnbctv18.com/business/companies/amazons-india-growth-plans-more-quick-commerce-cities-an-ai-push-and-80-billion-in-exports-by-2030-20052348.htm",
+            "image": "https://images.cnbctv18.com/uploads/2026/11/amazon-1-2026-11-5f28684802e183aec4e25be2ce78122e.jpg?im=FitAndFill,width=1200,height=675",
+            "publishedAt": "2026-12-10T12:45:27Z",
             "lang": "en",
             "source": {
                 "id": "4bf882bd9fc07a7fc3ab723f04e4f261",
@@ -71,98 +87,82 @@
             }
         },
         {
-            "id": "2b5875596f920855a76ec7c25b531567",
-            "title": "From a historic Oakland temple to a centre for human consciousness: Art of Living brings ancient Indian wisdom, meditation and conversations on AI to the San Francisco Bay Area",
-            "description": "In California's San Francisco Bay Area, a historic building is preparing to take on a new purpose.",
-            "content": "In California's San Francisco Bay Area, a historic building is preparing to take on a new purpose. Once known as the Scottish Rite Temple, the landmark in Oakland is set to become a space where people can explore meditation, human consciousness and t... [5655 chars]",
-            "url": "https://timesofindia.indiatimes.com/life-style/soul-search/from-a-historic-oakland-temple-to-a-centre-for-human-consciousness-art-of-living-brings-ancient-indian-wisdom-meditation-and-conversations-on-ai-to-the-san-francisco-bay-area/articleshow/136588809.cms",
-            "image": "https://static.toiimg.com/thumb/msid-136588833,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-            "publishedAt": "2026-12-09T10:42:00Z",
+            "id": "dac604cf2c8d5f8866e9ade4488d4fb0",
+            "title": "Artprice by Artmarket.com launches Artprice Visual Search: the proprietary AI freeing collectors from the keyword barrier across 24 centuries of art history",
+            "description": "SAINT-ROMAIN-AU-MONT-D'OR, France, Dec. 10, 2026 /PRNewswire/ -- With the global rollout of Artprice Visual Search, powered by its proprietary artificial intelligence Intuitive Art Market®, Artmarket.com (global operator of the Artprice databanks covering more than 930,000 artists) is driving a major epistemological and economic paradigm shift in the art market. Trained exclusively on an unrivaled proprietary corpus of 23 million high-definition artworks, each documented across several dozen standardized fields over nearly thirty years by in-house historians, experts, and editors, the system goes far beyond the instant identification of a photographed artwork (benchmark index 1).",
+            "content": "SAINT-ROMAIN-AU-MONT-D'OR, France, Dec. 10, 2026 /PRNewswire/ -- With the global rollout of Artprice Visual Search, powered by its proprietary artificial intelligence Intuitive Art Market®, Artmarket.com (global operator of the Artprice databanks cov... [10937 chars]",
+            "url": "https://www.manilatimes.net/2026/12/10/tmt-newswire/pr-newswire/artprice-by-artmarketcom-launches-artprice-visual-search-the-proprietary-ai-freeing-collectors-from-the-keyword-barrier-across-24-centuries-of-art-history/2487615",
+            "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/10/1344434.jpg",
+            "publishedAt": "2026-12-10T12:41:33Z",
             "lang": "en",
             "source": {
-                "id": "9a9a0fb79c70bbf499d39baca94921ae",
-                "name": "Times of India",
-                "url": "https://timesofindia.indiatimes.com",
-                "country": "in"
+                "id": "7c666ee953f873d3057b310220f510df",
+                "name": "The Manila Times",
+                "url": "https://www.manilatimes.net",
+                "country": "ph"
             }
         },
         {
-            "id": "5554d5f872f0460176c4ea32b4c0f446",
-            "title": "New AI model creates shared map of brain states across patients",
-            "description": "Mayo Clinic researchers have developed an artificial intelligence (AI) tool to map patterns of brain activity across people, an advance that could eventually help physicians anticipate and prevent seizures and other symptoms of brain disorders.",
-            "content": "Mayo Clinic researchers have developed an artificial intelligence (AI) tool to map patterns of brain activity across people, an advance that could eventually help physicians anticipate and prevent seizures and other symptoms of brain disorders.\nThe s... [3879 chars]",
-            "url": "https://www.news-medical.net/news/20261209/New-AI-model-creates-shared-map-of-brain-states-across-patients.aspx",
-            "image": "https://www.news-medical.net/image-handler/picture/2016/3/Artificially_Colored_MRI_Scan_Of_Human_Brain-Daisy_Daisy_a8c5d8bbbf824bc8932308e30187510f-620x480.jpg",
-            "publishedAt": "2026-12-09T10:42:00Z",
+            "id": "ab4ab9a9b008a5e9f76995eab5ca8843",
+            "title": "SnE Company Expands Its Vietnam-Proven AI Farming Platform to Malaysia and Japan, Establishes U.S. Entity to Prepare for Larger Markets",
+            "description": "After a two-year Vietnam field trial cut farm input costs by 17%, B•good has moved to paid subscriptions",
+            "content": "After a two-year Vietnam field trial cut farm input costs by 17%, B•good has moved to paid subscriptions\nSEOUL, South Korea, Dec. 10, 2026 /PRNewswire/ -- SnE Company, a Seoul-based AI agtech company and a participant in X-DIGITAL@GLOBAL hosted by Gr... [5343 chars]",
+            "url": "https://www.manilatimes.net/2026/12/10/tmt-newswire/pr-newswire/sne-company-expands-its-vietnam-proven-ai-farming-platform-to-malaysia-and-japan-establishes-us-entity-to-prepare-for-larger-markets/2487614",
+            "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/10/1344432.jpg",
+            "publishedAt": "2026-12-10T12:41:32Z",
             "lang": "en",
             "source": {
-                "id": "6fea3ee012f060c6309366516e8d00be",
-                "name": "News-Medical.net",
-                "url": "https://www.news-medical.net",
-                "country": "gb"
+                "id": "7c666ee953f873d3057b310220f510df",
+                "name": "The Manila Times",
+                "url": "https://www.manilatimes.net",
+                "country": "ph"
             }
         },
         {
-            "id": "2a41f2060bd6ac249f58884051c46b8f",
-            "title": "Spotify Cuts 5% of Jobs As It Reshapes Operations For AI Era",
-            "description": "As part of the changes, Spotify will close its office in the ​Netherlands and reduce its engineering footprint in Germany",
-            "content": "Spotify said on Wednesday it is trimming 5% of its workforce, or around 400 employees, in a restructuring as the music industry faces ​new challenges with generative AI raising piracy concerns.\nThe Swedish music streaming ‌company also proposed chang... [1725 chars]",
-            "url": "https://www.deccanchronicle.com/business/spotify-cuts-5-of-jobs-as-it-reshapes-operations-for-ai-era-2012272",
-            "image": "https://www.deccanchronicle.com/h-upload/2024/04/20/1085127-spotify.jpg",
-            "publishedAt": "2026-12-09T10:40:50Z",
+            "id": "e8c49dfe6f324b6d573af8e312d080e5",
+            "title": "THOMASTONE Expands Multimodal AI Healthcare Across Asia to Advance Health Equity and Integrated Care",
+            "description": "Empowering a Few to Care for Many",
+            "content": "Empowering a Few to Care for Many\nCHEONAN, South Korea, Dec. 10, 2026 /PRNewswire/ -- THOMASTONE Co., Ltd., a participant in X-DIGITAL@GLOBAL hosted by Gravity Ventures, is expanding AI-powered preventive healthcare for underserved children and aging... [2757 chars]",
+            "url": "https://www.manilatimes.net/2026/12/10/tmt-newswire/pr-newswire/thomastone-expands-multimodal-ai-healthcare-across-asia-to-advance-health-equity-and-integrated-care/2487613",
+            "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/10/1344430.jpg",
+            "publishedAt": "2026-12-10T12:41:31Z",
             "lang": "en",
             "source": {
-                "id": "214d496d625fc657723cf4da80cff8ce",
-                "name": "Deccan Chronicle",
-                "url": "https://www.deccanchronicle.com",
-                "country": "in"
+                "id": "7c666ee953f873d3057b310220f510df",
+                "name": "The Manila Times",
+                "url": "https://www.manilatimes.net",
+                "country": "ph"
             }
         },
         {
-            "id": "09f4c97410b4bb7d3dacea376889fd46",
-            "title": "Money, memes and match days: What Indians searched for on Google in 2026",
-            "description": "Google's Year in Search 2026 revealed the fastest-rising search topics in India. The list reflected interest in precious metals, sport, digital payments, artificial intelligence and meme culture.",
-            "content": "Google's Year in Search 2026 list for India is here, and it captures the many things that kept the country busy online this year. From tracking gold prices and following cricket tournaments to exploring AI tools and trying to decode the internet's ob... [3155 chars]",
-            "url": "https://www.indiatoday.in/trending-news/story/money-memes-and-match-days-what-indians-searched-for-on-google-in-2026-3057657-2026-12-09",
-            "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/google-094035795-16x9_0.jpg?VersionId=rCrL902zELQLgV4Y48NKXeyRCyVmR.f_",
-            "publishedAt": "2026-12-09T10:40:45Z",
+            "id": "3a19783d9f4609c2f7d82c4b7ef65043",
+            "title": "Amazon plans mobile devices for Alexa agent starting in 2027",
+            "description": "Amazon plans mobile AI devices for Alexa from 2027 as it seeks to expand its assistant beyond the home, Panos Panay says. Read more at straitstimes.com.",
+            "content": "Amazon is developing a variety of mobile devices for release starting in 2027, seeking to take a more agent-like version of the Alexa assistant beyond the home and establish a new hardware ecosystem.\nThe company’s hardware unit, known for its Kindle ... [6717 chars]",
+            "url": "https://www.straitstimes.com/world/united-states/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027",
+            "image": "https://cassette.sphdigital.com.sg/image/straitstimes/771115d38112319164148bf1dc120211bd01d6ed7ae9633e2ea23cb936641d00?t=og",
+            "publishedAt": "2026-12-10T12:40:00Z",
             "lang": "en",
             "source": {
-                "id": "c73686fdf0e30639d57eddaf7a77236e",
-                "name": "India Today",
-                "url": "https://www.indiatoday.in",
-                "country": "in"
+                "id": "72bbcd9c095a3d51c97cdda7a97dba31",
+                "name": "The Straits Times",
+                "url": "https://www.straitstimes.com",
+                "country": "sg"
             }
         },
         {
-            "id": "b4c32dec4d32c80bb1f2ca872bfaeb45",
-            "title": "AI governance moves beyond model risk as banks confront agentic controls",
-            "description": "The growing distinction between established governance principles and the controls needed to oversee increasingly autonomous systems",
-            "content": "As banks expand artificial intelligence adoption, risk leaders examine how to strengthen oversight across risk functions, govern multi-agent systems and scale AI applications within established risk management frameworks\nAs banks continue to expand g... [7976 chars]",
-            "url": "https://www.risk.net/insight/ai-and-machine-learning/7965300/ai-governance-moves-beyond-model-risk-as-banks-confront-agentic-controls",
-            "image": "https://www.risk.net/sites/default/files/styles/metatag_image_large_webp/public/2026-12/GettyImages-2299839499.jpg.webp?itok=413aQoML",
-            "publishedAt": "2026-12-09T10:40:02Z",
+            "id": "d94d8fd9d5c8ea3b42b15ee2bb051945",
+            "title": "Introhive Brings Faster Relationship Answers to Copilot and Claude, Reinforcing Its Role as the Governed Relationship Context Layer for AI in Professional Services",
+            "description": "FREDERICTON, NB, Dec. 10, 2026 /CNW/ -- Introhive, the Relationship Intelligence Platform for professional services firms, today announced new workflow",
+            "content": "FREDERICTON, NB, Dec. 10, 2026 /CNW/ — Introhive, the Relationship Intelligence Platform for professional services firms, today announced new workflow capabilities for its Model Context Protocol (MCP) server, expanding how firms put relationship inte... [5735 chars]",
+            "url": "https://lfpress.com/press-releases/pr-newswire/introhive-brings-faster-relationship-answers-to-copilot-and-claude-reinforcing-its-role-as-the-governed-relationship-context-layer-for-ai-in-professional-services/",
+            "image": "https://mmx.prnewswire.com/media/MS646776/Introhive-Logo.jpg?id=OA3121125",
+            "publishedAt": "2026-12-10T12:39:58Z",
             "lang": "en",
             "source": {
-                "id": "e9ffcda79e63b215e396971c62694624",
-                "name": "Risk.net",
-                "url": "https://www.risk.net",
-                "country": "gb"
-            }
-        },
-        {
-            "id": "2c7f4e8f43f25f0dffb9aaa9a8ac0676",
-            "title": "Free AI training returns to help UK small businesses unlock growth",
-            "description": "/PRNewswire/ -- Small business owners across the UK are being offered free practical training to help them learn how AI can save time, strengthen marketing and...",
-            "content": "LONDON, Dec. 9, 2026 /PRNewswire/ -- Small business owners across the UK are being offered free practical training to help them learn how AI can save time, strengthen marketing and grow their businesses, as Bot Up Your Business, a free four-week onli... [3730 chars]",
-            "url": "https://www.prnewswire.co.uk/news-releases/free-ai-training-returns-to-help-uk-small-businesses-unlock-growth-302961894.html",
-            "image": "https://www.prnewswire.co.uk/content/dam/prnewswire/icons/2019-Q4-PRN-Icon-32-32.png",
-            "publishedAt": "2026-12-09T10:40:00Z",
-            "lang": "en",
-            "source": {
-                "id": "f4d035ae0463df22c36ae97972a33ba6",
-                "name": "PR Newswire UK",
-                "url": "https://www.prnewswire.co.uk",
+                "id": "8c6e9834b8fccfc4c516038dbb543005",
+                "name": "The London Free Press",
+                "url": "https://lfpress.com",
                 "country": "gb"
             }
         }
