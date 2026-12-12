@@ -4,166 +4,166 @@
             "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
         }
     },
-    "totalArticles": 528601,
+    "totalArticles": 529826,
     "articles": [
         {
-            "id": "22827a20e8af2e80982e41444b9c0d13",
-            "title": "South Korea targets crypto theft under new national cybersecurity strategy",
-            "description": "South Korea has prioritized crypto theft prevention and ransomware response under its new national cybersecurity strategy, with plans to deploy AI systems.",
-            "content": "South Korea’s National Security Office has made cryptocurrency theft and ransomware attacks key priorities under its new national cybersecurity strategy, which includes plans to strengthen defenses against threats arising from artificial intelligence... [4526 chars]",
-            "url": "https://crypto.news/south-korea-targets-crypto-theft-under-new-national-cybersecurity-strategy/",
-            "image": "https://media.crypto.news/2025/08/crypto-news-South-Korea-option05.webp",
-            "publishedAt": "2026-12-10T12:47:01Z",
+            "id": "11160a7c2276b3858ea9f02191c80656",
+            "title": "Meet Mehul and Gauri Agarwal, the Indian-origin siblings in San Francisco who built an AI tool to turn audio into films; their startup has raised $3.5 million and earned them a place on the Forbes 30",
+            "description": "Mehul and Gauri Agarwal run a San Francisco startup called Koyal that turns sound and scripts into finished video.",
+            "content": "Meet Mehul and Gauri Agarwal\nMehul and Gauri Agarwal run a San Francisco startup called Koyal that turns sound and scripts into finished video. The company has raised $3.5 million and earned a spot on the 2027 Forbes 30 Under 30 Media list. The broth... [4373 chars]",
+            "url": "https://timesofindia.indiatimes.com/world/us/meet-mehul-and-gauri-agarwal-the-indian-origin-siblings-in-san-francisco-who-built-an-ai-tool-to-turn-audio-into-films-their-startup-has-raised-3-5-million-and-earned-them-a-place-on-the-forbes-30-under-30-list/articleshow/136655846.cms",
+            "image": "https://static.toiimg.com/thumb/msid-136655986,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+            "publishedAt": "2026-12-11T12:54:00Z",
             "lang": "en",
             "source": {
-                "id": "e1b896cc9b8775d3aaac2320e6dcf1f6",
-                "name": "Crypto News",
-                "url": "https://crypto.news",
-                "country": "lt"
-            }
-        },
-        {
-            "id": "f67fd25f2fb25b7c431836397c24eda0",
-            "title": "How AI could reshape IVF treatments",
-            "description": "Today's health news includes AI coming for your sperm, experts updating measles vaccine recommendations, and more",
-            "content": "Get your daily dose of health and medicine every weekday with STAT’s free newsletter Morning Rounds. Sign up here.\nI think every edition of Morning Rounds should be read until the end. But especially today. We’ve got a full slate of news, and the las... [5562 chars]",
-            "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/",
-            "image": "https://www.statnews.com/wp-content/uploads/2017/12/AP75845424-1-1024x576.jpg",
-            "publishedAt": "2026-12-10T12:46:39Z",
-            "lang": "en",
-            "source": {
-                "id": "8867e8e7dcb6466620736bb48c455572",
-                "name": "STAT",
-                "url": "https://www.statnews.com",
-                "country": "us"
-            }
-        },
-        {
-            "id": "396c88b5ed9d09317ebf137300475c35",
-            "title": "Getty Images loses appeal in UK copyright lawsuit over AI image generator",
-            "description": "LONDON, Dec 10 (Reuters) - Getty ⁠Images lost an appeal on Thursday after its ⁠London lawsuit against artificial intelligence company Stability AI's ‌image generator was largely rejected by a lower court.",
-            "content": "LONDON, Dec 10 (Reuters) - Getty ⁠Images lost an appeal on Thursday after its ⁠London lawsuit against artificial intelligence company Stability AI's ‌image generator was largely rejected by a lower court.\nSeattle-based Getty, which produces editorial... [1280 chars]",
-            "url": "https://www.thestar.com.my/tech/tech-news/2026/12/10/getty-images-loses-appeal-in-uk-copyright-lawsuit-over-ai-image-generator",
-            "image": "https://apicms.thestar.com.my/uploads/images/2026/12/10/4256689.jpg",
-            "publishedAt": "2026-12-10T12:46:00Z",
-            "lang": "en",
-            "source": {
-                "id": "1e30d944d63d9090db5a2c2e28a8772f",
-                "name": "The Star",
-                "url": "https://www.thestar.com.my",
-                "country": "my"
-            }
-        },
-        {
-            "id": "18df46796e6aa9aa7d6e70c2737f6533",
-            "title": "'Go Do Dishes': AI Startup Intern's Sexist Remark To Woman Consultant Sparks Outrage, CEO Apologises",
-            "description": "An Agnost AI intern faced backlash for telling a woman AI consultant to “go do dishes” after she questioned the startup's launch. The CEO and co-founder later issued public apologies over the sexist remark., Viral, Times Now",
-            "content": "A sexist remark by an intern at Indian AI startup Agnost AI has triggered a storm on X after a woman working in the artificial intelligence industry was told to “go do dishes” for questioning the company's latest launch. The exchange drew widespread ... [2903 chars]",
-            "url": "https://www.timesnownews.com/viral/go-do-dishes-ai-startup-interns-sexist-remark-to-woman-consultant-sparks-outrage-ceo-apologises-article-156649128",
-            "image": "https://images.timesnownews.com/thumb/msid-156649257,thumbsize-85321,width-1280,height-720,resizemode-75/156649257.jpg",
-            "publishedAt": "2026-12-10T12:45:48Z",
-            "lang": "en",
-            "source": {
-                "id": "d708b971b2f5b1049778dcf0e6f9ef3e",
-                "name": "Times Now",
-                "url": "https://www.timesnownews.com",
+                "id": "9a9a0fb79c70bbf499d39baca94921ae",
+                "name": "Times of India",
+                "url": "https://timesofindia.indiatimes.com",
                 "country": "in"
             }
         },
         {
-            "id": "045de4afb08debd5ada9089334c037d8",
-            "title": "Amazon's India growth plans: More quick commerce cities, an AI push and $80 billion in exports by 2030",
-            "description": "Amit Agarwal, Senior Vice President – Emerging Markets, Amazon, says the company is stepping up its focus on India's apparel and textile sector to accelerate exports. Amazon aims to enable $80 billion in cumulative exports by 2030, with a goal of powering 10% of India's merchandise exports in these segments.",
-            "content": "Amazon expects its India business to maintain strong growth momentum in 2027, with quick commerce, artificial intelligence (AI), digital payments and exports emerging as key growth drivers, according to Amit Agarwal, Senior Vice President – Emerging ... [4534 chars]",
-            "url": "https://www.cnbctv18.com/business/companies/amazons-india-growth-plans-more-quick-commerce-cities-an-ai-push-and-80-billion-in-exports-by-2030-20052348.htm",
-            "image": "https://images.cnbctv18.com/uploads/2026/11/amazon-1-2026-11-5f28684802e183aec4e25be2ce78122e.jpg?im=FitAndFill,width=1200,height=675",
-            "publishedAt": "2026-12-10T12:45:27Z",
+            "id": "c5919142e9061b5fd6589204e4bf5ced",
+            "title": "Amazon Plans ‘Slew’ of Mobile Devices for Alexa Agent Starting in 2027",
+            "description": "The effort is part of a broader push by technology companies to develop hardware built around AI agents",
+            "content": "Amazon is developing a variety of mobile devices for release starting in 2027, seeking to take a more agent-like version of the Alexa assistant beyond the home and establish a new hardware ecosystem.\nThe company’s hardware unit, known for its Kindle ... [6689 chars]",
+            "url": "https://www.deccanchronicle.com/technology/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027-2012962",
+            "image": "https://www.deccanchronicle.com/h-upload/2026/12/11/2125245-478184886.jpg",
+            "publishedAt": "2026-12-11T12:53:29Z",
             "lang": "en",
             "source": {
-                "id": "4bf882bd9fc07a7fc3ab723f04e4f261",
-                "name": "CNBC TV18",
-                "url": "https://www.cnbctv18.com",
+                "id": "214d496d625fc657723cf4da80cff8ce",
+                "name": "Deccan Chronicle",
+                "url": "https://www.deccanchronicle.com",
                 "country": "in"
             }
         },
         {
-            "id": "dac604cf2c8d5f8866e9ade4488d4fb0",
-            "title": "Artprice by Artmarket.com launches Artprice Visual Search: the proprietary AI freeing collectors from the keyword barrier across 24 centuries of art history",
-            "description": "SAINT-ROMAIN-AU-MONT-D'OR, France, Dec. 10, 2026 /PRNewswire/ -- With the global rollout of Artprice Visual Search, powered by its proprietary artificial intelligence Intuitive Art Market®, Artmarket.com (global operator of the Artprice databanks covering more than 930,000 artists) is driving a major epistemological and economic paradigm shift in the art market. Trained exclusively on an unrivaled proprietary corpus of 23 million high-definition artworks, each documented across several dozen standardized fields over nearly thirty years by in-house historians, experts, and editors, the system goes far beyond the instant identification of a photographed artwork (benchmark index 1).",
-            "content": "SAINT-ROMAIN-AU-MONT-D'OR, France, Dec. 10, 2026 /PRNewswire/ -- With the global rollout of Artprice Visual Search, powered by its proprietary artificial intelligence Intuitive Art Market®, Artmarket.com (global operator of the Artprice databanks cov... [10937 chars]",
-            "url": "https://www.manilatimes.net/2026/12/10/tmt-newswire/pr-newswire/artprice-by-artmarketcom-launches-artprice-visual-search-the-proprietary-ai-freeing-collectors-from-the-keyword-barrier-across-24-centuries-of-art-history/2487615",
-            "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/10/1344434.jpg",
-            "publishedAt": "2026-12-10T12:41:33Z",
+            "id": "72ee99470a1cfb7c3a0a85c4c852ad75",
+            "title": "origin Gorilla Technology CEO Jay Chandan Wins 2026 Nobel Sustainability Trust Medal for AI for Public Good",
+            "description": "Bangalore, Karnataka, India (NewsVoir) • Recognition highlights Gorilla Technology’s leadership in advancing practical, responsible AI applications that support public safety, infrastructure resilience and sustainable development • The honour comes as Gorilla Technology strengthens its India presence through AI infrastructure initiatives,...",
+            "content": "Bangalore, Karnataka, India (NewsVoir)\n• Recognition highlights Gorilla Technology’s leadership in advancing practical, responsible AI applications that support public safety, infrastructure resilience and sustainable development\n• The honour comes a... [5841 chars]",
+            "url": "https://www.tribuneindia.com/news/business/indian-origin-gorilla-technology-ceo-jay-chandan-wins-2026-nobel-sustainability-trust-medal-for-ai-for-public-good/",
+            "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTI5Mjc3ZDUwLWY1NjItMTFmMS04MGQ5LWYxMjM0ZDkwYTIyNS5qcGc=",
+            "publishedAt": "2026-12-11T12:53:16Z",
             "lang": "en",
             "source": {
-                "id": "7c666ee953f873d3057b310220f510df",
-                "name": "The Manila Times",
-                "url": "https://www.manilatimes.net",
-                "country": "ph"
+                "id": "c5725557f39c24c8b029ee39900a8406",
+                "name": "The Tribune",
+                "url": "https://www.tribuneindia.com",
+                "country": "in"
             }
         },
         {
-            "id": "ab4ab9a9b008a5e9f76995eab5ca8843",
-            "title": "SnE Company Expands Its Vietnam-Proven AI Farming Platform to Malaysia and Japan, Establishes U.S. Entity to Prepare for Larger Markets",
-            "description": "After a two-year Vietnam field trial cut farm input costs by 17%, B•good has moved to paid subscriptions",
-            "content": "After a two-year Vietnam field trial cut farm input costs by 17%, B•good has moved to paid subscriptions\nSEOUL, South Korea, Dec. 10, 2026 /PRNewswire/ -- SnE Company, a Seoul-based AI agtech company and a participant in X-DIGITAL@GLOBAL hosted by Gr... [5343 chars]",
-            "url": "https://www.manilatimes.net/2026/12/10/tmt-newswire/pr-newswire/sne-company-expands-its-vietnam-proven-ai-farming-platform-to-malaysia-and-japan-establishes-us-entity-to-prepare-for-larger-markets/2487614",
-            "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/10/1344432.jpg",
-            "publishedAt": "2026-12-10T12:41:32Z",
+            "id": "717b5c634f7c8904ad292b029dacca79",
+            "title": "Global equity funds see renewed outflows",
+            "description": "Global equity funds saw renewed outflows in the week to December 9, as mounting concerns over the AI investment boom and expectations of further Federal Reserve interest rate increases dampened investor sentiment.",
+            "content": "Global equity funds saw renewed outflows in the week to December 9, as mounting concerns over the AI investment boom and expectations of further Federal Reserve interest rate increases dampened investor sentiment.\nGlobal equity funds recorded net out... [2307 chars]",
+            "url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/",
+            "image": "https://www.bnnbloomberg.ca/resizer/v2/6IN7UC3QTMRMKCGVIME3J22F64.jpg?smart=true&auth=c5042edc3888bf639237291e621de6367e76e4475c5c6f90129234e04b7b05ff&width=1200&height=630",
+            "publishedAt": "2026-12-11T12:52:55Z",
             "lang": "en",
             "source": {
-                "id": "7c666ee953f873d3057b310220f510df",
-                "name": "The Manila Times",
-                "url": "https://www.manilatimes.net",
-                "country": "ph"
+                "id": "1b697445987e8a33f6c82842e17d60d9",
+                "name": "Bnn Bloomberg",
+                "url": "https://www.bnnbloomberg.ca",
+                "country": "ca"
             }
         },
         {
-            "id": "e8c49dfe6f324b6d573af8e312d080e5",
-            "title": "THOMASTONE Expands Multimodal AI Healthcare Across Asia to Advance Health Equity and Integrated Care",
-            "description": "Empowering a Few to Care for Many",
-            "content": "Empowering a Few to Care for Many\nCHEONAN, South Korea, Dec. 10, 2026 /PRNewswire/ -- THOMASTONE Co., Ltd., a participant in X-DIGITAL@GLOBAL hosted by Gravity Ventures, is expanding AI-powered preventive healthcare for underserved children and aging... [2757 chars]",
-            "url": "https://www.manilatimes.net/2026/12/10/tmt-newswire/pr-newswire/thomastone-expands-multimodal-ai-healthcare-across-asia-to-advance-health-equity-and-integrated-care/2487613",
-            "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/10/1344430.jpg",
-            "publishedAt": "2026-12-10T12:41:31Z",
+            "id": "750ba173bcfbc6975a564d597bf7d3f2",
+            "title": "Before quitting Google over AI’s ‘reckless’ development, Jeff Klingner helped trace an African dictator’s links to a ‘secret police’ accused of killing hundreds of prisoners",
+            "description": "Jeff Klingner, a Google veteran who resigned over concerns about the reckless pace of AI development, has a history of human rights research. He co-authored a study examining deaths in Chads secret-police prisons and how information about detainees reached former president Hissène Habré.",
+            "content": "Synopsis\nJeff Klingner, a Google veteran who resigned over concerns about the reckless pace of AI development, has a history of human rights research. He co-authored a study examining deaths in Chad’s secret-police prisons and how information about d... [4306 chars]",
+            "url": "https://economictimes.indiatimes.com/world/us/before-quitting-google-over-ais-reckless-development-jeff-klingner-helped-trace-an-african-dictators-links-to-a-secret-police-accused-of-killing-hundreds-of-prisoners/articleshow/136655996.cms",
+            "image": "https://img.etimg.com/thumb/msid-136656169,width-1200,height-900,imgsize-65816,overlay-economictimes/articleshow.jpg",
+            "publishedAt": "2026-12-11T12:52:00Z",
             "lang": "en",
             "source": {
-                "id": "7c666ee953f873d3057b310220f510df",
-                "name": "The Manila Times",
-                "url": "https://www.manilatimes.net",
-                "country": "ph"
+                "id": "5464668c1f0466950a0b2fab5249ec6c",
+                "name": "The Economic Times",
+                "url": "https://economictimes.indiatimes.com",
+                "country": "in"
             }
         },
         {
-            "id": "3a19783d9f4609c2f7d82c4b7ef65043",
-            "title": "Amazon plans mobile devices for Alexa agent starting in 2027",
-            "description": "Amazon plans mobile AI devices for Alexa from 2027 as it seeks to expand its assistant beyond the home, Panos Panay says. Read more at straitstimes.com.",
-            "content": "Amazon is developing a variety of mobile devices for release starting in 2027, seeking to take a more agent-like version of the Alexa assistant beyond the home and establish a new hardware ecosystem.\nThe company’s hardware unit, known for its Kindle ... [6717 chars]",
-            "url": "https://www.straitstimes.com/world/united-states/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027",
-            "image": "https://cassette.sphdigital.com.sg/image/straitstimes/771115d38112319164148bf1dc120211bd01d6ed7ae9633e2ea23cb936641d00?t=og",
-            "publishedAt": "2026-12-10T12:40:00Z",
+            "id": "0098d09dc07cb17088c5fbe39b46870e",
+            "title": "616 points in 35 minutes: How oil price fall helped stock market shrug off global selloff",
+            "description": "Banks and financial services stocks led the rally, with consistent FPI inflows and the ‘anti-AI’ sentiment also helping India",
+            "content": "Despite global volatility and interest rate-related headwinds, Indian markets ended the week with moderate gains. So why did both benchmark indices jump sharply on Friday, ignoring the global volatility?\nBanks, financial services drive gains\nBoth the... [3560 chars]",
+            "url": "https://indianexpress.com/article/explained/explained-economics/how-oil-price-fall-helped-stock-market-shrug-off-global-selloff-11001715/",
+            "image": "https://images.indianexpress.com/2026/12/ch1621228.jpg",
+            "publishedAt": "2026-12-11T12:51:08Z",
             "lang": "en",
             "source": {
-                "id": "72bbcd9c095a3d51c97cdda7a97dba31",
-                "name": "The Straits Times",
-                "url": "https://www.straitstimes.com",
-                "country": "sg"
+                "id": "6a3aad3dbb44ac873f72b594aaea22c4",
+                "name": "The Indian Express",
+                "url": "https://indianexpress.com",
+                "country": "in"
             }
         },
         {
-            "id": "d94d8fd9d5c8ea3b42b15ee2bb051945",
-            "title": "Introhive Brings Faster Relationship Answers to Copilot and Claude, Reinforcing Its Role as the Governed Relationship Context Layer for AI in Professional Services",
-            "description": "FREDERICTON, NB, Dec. 10, 2026 /CNW/ -- Introhive, the Relationship Intelligence Platform for professional services firms, today announced new workflow",
-            "content": "FREDERICTON, NB, Dec. 10, 2026 /CNW/ — Introhive, the Relationship Intelligence Platform for professional services firms, today announced new workflow capabilities for its Model Context Protocol (MCP) server, expanding how firms put relationship inte... [5735 chars]",
-            "url": "https://lfpress.com/press-releases/pr-newswire/introhive-brings-faster-relationship-answers-to-copilot-and-claude-reinforcing-its-role-as-the-governed-relationship-context-layer-for-ai-in-professional-services/",
-            "image": "https://mmx.prnewswire.com/media/MS646776/Introhive-Logo.jpg?id=OA3121125",
-            "publishedAt": "2026-12-10T12:39:58Z",
+            "id": "902dccf6a947f450adc523e2c44af497",
+            "title": "HLL’s HINDLABS introduces affordable AI-enabled MRI scans at government medical college",
+            "description": "Affordable AI-enabled MRI scans at Government Medical College Thrissur, with 1.5T GE system, AIR Recon DL tech, and about 50% lower rates.",
+            "content": "HINDLABS, the diagnostic services initiative of HLL Lifecare Limited, is offering AI-enabled MRI scanning at affordable rates at the Government Medical College Hospital here, officials said on Friday (December 11, 2026).\nAccording to an HLL Lifecare ... [1571 chars]",
+            "url": "https://www.thehindu.com/news/national/hlls-hindlabs-introduces-affordable-ai-enabled-mri-scans-at-government-medical-college/article71804057.ece",
+            "image": "https://th-i.thgim.com/public/incoming/3psssf/article71804135.ece/alternates/LANDSCAPE_1200/IMG_iStock-2210069702_2_1_3QFGNJ6O.jpg",
+            "publishedAt": "2026-12-11T12:50:57Z",
             "lang": "en",
             "source": {
-                "id": "8c6e9834b8fccfc4c516038dbb543005",
-                "name": "The London Free Press",
-                "url": "https://lfpress.com",
+                "id": "b33a42ef1c098421f66aad47a76d6a3c",
+                "name": "The Hindu",
+                "url": "https://www.thehindu.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "12898ea7706d3c8e669278e1f14dee2a",
+            "title": "New £1.2m cyber defence lab opened in Birmingham to tackle 'growing security threats'",
+            "description": "The facility will offer practical training with emerging technologies like AI and create new opportunities for research",
+            "content": "A new cyber defence laboratory has opened in Birmingham to help tackle the growing security threats faced by businesses in the West Midlands and beyond.\nDeveloped by Birmingham City University (BCU), the £1.2 million facility was launched at the STEA... [2569 chars]",
+            "url": "https://www.birminghammail.co.uk/news/midlands-news/new-12m-cyber-defence-lab-35042620",
+            "image": "https://i2-prod.birminghammail.co.uk/article35042971.ece/ALTERNATES/s1200d/0_unnamed.jpg",
+            "publishedAt": "2026-12-11T12:50:47Z",
+            "lang": "en",
+            "source": {
+                "id": "cc0de8416f75329df7c88d7524745d12",
+                "name": "Birmingham Live",
+                "url": "https://www.birminghammail.co.uk",
                 "country": "gb"
+            }
+        },
+        {
+            "id": "1338941a3a429757d7cef7d8dd02e6f2",
+            "title": "India, Israel conclude third round of FTA talks",
+            "description": "The negotiations covered trade in goods and services, digital trade, intellectual property rights and customs procedures, besides cooperation in artificial intelligence, agri-tech and advanced manufacturing",
+            "content": "50+ Live Trades a month\nLive Trades 50+ calls/month\n1-6 Months ACTIVE\nPotential upside* 25.24%\nIndia and Israel have concluded the third round of negotiations for a proposed bilateral Free Trade Agreement (FTA), with discussions covering market acces... [2673 chars]",
+            "url": "https://www.moneycontrol.com/news/business/trade/india-israel-conclude-third-round-of-fta-talks-14101971.html",
+            "image": "https://images.moneycontrol.com/static-mcnews/2026/11/20261125143351_India-Export.jpg",
+            "publishedAt": "2026-12-11T12:48:27Z",
+            "lang": "en",
+            "source": {
+                "id": "fd3677545b80d5db7541de8e111d27ba",
+                "name": "Moneycontrol",
+                "url": "https://www.moneycontrol.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "acea61b83c44dd69914b431da71eb543",
+            "title": "Kind AI Brain to Turn Goals Into Revenue : Wiseorg.ai",
+            "description": "Bengaluru, Karnataka, India (NewsVoir) Serial entrepreneurs Nishant Das and Avinash Upadhyay, founders of Cheerio AI and Wise Labs and among India’s leading AI entrepreneurs, today announced the launch of WiseOrg.ai, the world’s first resident (on-premises) AI platform. The platform is...",
+            "content": "Bengaluru, Karnataka, India (NewsVoir)\nSerial entrepreneurs Nishant Das and Avinash Upadhyay, founders of Cheerio AI and Wise Labs and among India’s leading AI entrepreneurs, today announced the launch of WiseOrg.ai, the world’s first resident (on-pr... [6514 chars]",
+            "url": "https://www.tribuneindia.com/news/business/wise-labs-unveils-first-of-its-kind-ai-brain-to-turn-goals-into-revenue-wiseorg-ai-2-2/",
+            "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTczNWI2YjgwLWY1NjEtMTFmMS04MGQ5LWYxMjM0ZDkwYTIyNS5qcGc=",
+            "publishedAt": "2026-12-11T12:48:25Z",
+            "lang": "en",
+            "source": {
+                "id": "c5725557f39c24c8b029ee39900a8406",
+                "name": "The Tribune",
+                "url": "https://www.tribuneindia.com",
+                "country": "in"
             }
         }
     ]
