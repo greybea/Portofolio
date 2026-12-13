@@ -4,165 +4,165 @@
             "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
         }
     },
-    "totalArticles": 530566,
+    "totalArticles": 530997,
     "articles": [
         {
-            "id": "20c560f701768e359071e0ba0f9ee440",
-            "title": "Maryland governor declares emergency as AI-linked cyberattacks hit US states",
-            "description": "Maryland Governor Wes Moore declared a state of emergency after cybersecurity incidents linked to artificial intelligence shut down the state's unemployment insurance system.",
-            "content": "Moore highlighted a 60% increase in reported cybersecurity incidents in Maryland over the past few months.\nHe also noted attacks on public and private networks around the world, calling it \"the world's new normal.\"\nThe governor said Maryland was work... [1303 chars]",
-            "url": "https://www.newsbytesapp.com/news/science/cyberattacks-trigger-state-of-emergency-in-maryland/story",
-            "image": "https://i.cdn.newsbytesapp.com/images/l271_30351797071980.jpg",
-            "publishedAt": "2026-12-12T11:27:02Z",
+            "id": "474208ed1d9745cbf355205050a49e02",
+            "title": "Kroger faces US heat over 3,000 layoffs, India hiring; senator demands answers by Dec 21",
+            "description": "US Senator Bernie Moreno demands Kroger address layoffs of 3,000 corporate jobs and its expansion in India by December 21, amid criticism over shifting jobs overseas and focusing on AI to cut costs. Kroger faces scrutiny over transparency and impact on American workers.",
+            "content": "The news comes after the US supermarket giant announced in October that it would cut about 3,000 roles across its corporate workforce (accounting for 37% of jobs) over the next three years amid plans to expand its use of artificial intelligence. Near... [5573 chars]",
+            "url": "https://www.financialexpress.com/world-news/us-news/kroger-faces-us-heat-over-3000-layoffs-india-hiring-senator-demands-answers-by-dec-21/4408600/",
+            "image": "https://images.financialexpressdigital.com/2026/12/kroger-layoffs_20261213110044.jpg",
+            "publishedAt": "2026-12-13T11:14:53Z",
             "lang": "en",
             "source": {
-                "id": "eba2f6a49db29efc8343807ba675665f",
-                "name": "NewsBytes",
-                "url": "https://www.newsbytesapp.com",
+                "id": "63361c66f51ee0c82a5325ba1c7b8d06",
+                "name": "The Financial Express",
+                "url": "https://www.financialexpress.com",
                 "country": "in"
             }
         },
         {
-            "id": "f1a555cc66460f0b14eff5d0d63df310",
-            "title": "OpenAI takes on Anthropic and Google with GPT 6.3 Astra, CEO Sam Altman asks for ‘forgiveness’",
-            "description": "OpenAI has launched its newest flagship artificial intelligence (AI) model, GPT-6.3 Astra, taking direct aim at rival models from Google and Anthropic,",
-            "content": "OpenAI launches GPT 6.3 Astra\nOpenAI has launched its newest flagship artificial intelligence (AI) model, GPT-6.3 Astra, taking direct aim at rival models from Google and Anthropic, and prompting a candid apology from CEO Sam Altman over the company’... [3174 chars]",
-            "url": "https://timesofindia.indiatimes.com/technology/tech-news/openai-takes-on-anthropic-and-google-with-gpt-6-3-astra-ceo-sam-altman-asks-for-forgiveness/articleshow/136679115.cms",
-            "image": "https://static.toiimg.com/thumb/msid-136679146,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-            "publishedAt": "2026-12-12T11:24:00Z",
+            "id": "25bf5a0a8508d922958e40da4b19c208",
+            "title": "Keep learning, transform every 2-3 years: AWS's VP Agentic AI to young engineers",
+            "description": "AWS VP Swami Sivasubramanian urges young engineers to continuously learn and refresh skills every 2-3 years as AI agents reshape industry.",
+            "content": "Young engineers who want to stay relevant must keep learning and refresh their skills every two to three years as AI agents take on a growing share of work, says Amazon Web Services (AWS) Vice President - Agentic AI, Swami Sivasubramanian.\nIn an inte... [2371 chars]",
+            "url": "https://www.thehindubusinessline.com/info-tech/keep-learning-transform-every-2-3-years-awss-vp-agentic-ai-to-young-engineers/article71810506.ece",
+            "image": "https://bl-i.thgim.com/public/incoming/pzuiis/article71810553.ece/alternates/LANDSCAPE_1200/AWS_re_Invent_2_26__18_2.jpg",
+            "publishedAt": "2026-12-13T11:13:42Z",
             "lang": "en",
             "source": {
-                "id": "9a9a0fb79c70bbf499d39baca94921ae",
-                "name": "Times of India",
-                "url": "https://timesofindia.indiatimes.com",
+                "id": "680f00482cbf9f314921fefd917871d9",
+                "name": "The Hindu Business Line",
+                "url": "https://www.thehindubusinessline.com",
                 "country": "in"
             }
         },
         {
-            "id": "c3470009f12c67764cc4bafc4aaacf6a",
-            "title": "old math problems, tranforming research and unsettling young mathematicians",
-            "description": "AI models solved mathematical problems this year, including longstanding challenges and a Millennium Prize problem. OpenAI released findings, while an Anthropic mathematician announced a Claude-assisted proof concerning the Riemann hypothesis. Researchers said advances are changing training and creating uncertainty for early-career mathematicians seeking academic careers. Some scholars fear declining interest and funding, while others say understanding remains central to mathematics.",
-            "content": "Synopsis\nAI models solved mathematical problems this year, including longstanding challenges and a Millennium Prize problem. OpenAI released findings, while an Anthropic mathematician announced a Claude-assisted proof concerning the Riemann hypothesi... [291 chars]",
-            "url": "https://economictimes.indiatimes.com/ai/ai-insights/ai-solves-century-old-math-problems-tranforming-research-and-unsettling-young-mathematicians/articleshow/136679012.cms",
-            "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-178196,resizemode-75,msid-136679012/ai/ai-insights/ai-solves-century-old-math-problems-tranforming-research-and-unsettling-young-mathematicians.jpg",
-            "publishedAt": "2026-12-12T11:23:07Z",
+            "id": "456626654dbae6e568af2d46c2fafb1d",
+            "title": "OpenAI Will Not Reveal Hardware Device in 2026 As Planned: Report",
+            "description": "The product, which resembles a speaker, is designed to act as a humanlike AI companion in the home",
+            "content": "OpenAI will not reveal what its consumer hardware device is until 2027, rather than provide a first look ‌in 2026 as initially planned, Fortune reported on Friday.\nOpenAI did not immediately respond to a Reuters request for comment.\nOpenAI is develop... [904 chars]",
+            "url": "https://www.deccanchronicle.com/technology/openai-will-not-reveal-hardware-device-in-2026-as-planned-report-2013499",
+            "image": "https://www.deccanchronicle.com/h-upload/2026/12/13/2125964-openai.jpg",
+            "publishedAt": "2026-12-13T11:07:28Z",
             "lang": "en",
             "source": {
-                "id": "5464668c1f0466950a0b2fab5249ec6c",
-                "name": "The Economic Times",
-                "url": "https://economictimes.indiatimes.com",
+                "id": "214d496d625fc657723cf4da80cff8ce",
+                "name": "Deccan Chronicle",
+                "url": "https://www.deccanchronicle.com",
                 "country": "in"
             }
         },
         {
-            "id": "9970a0f4c7a3cbe690b2603455a9e81d",
-            "title": "Social media addiction damages brain cells, says IT minister; govt working on AI regulation",
-            "description": "IT Minister Ashwini Vaishnaw raised concerns about social media addiction and platform accountability and said an AI regulation consultation paper",
-            "content": "New Delhi: Addiction to social media, driven by algorithms, is causing physical damage to brain cells, and platforms must take responsibility for the content available on them, Union Minister Ashwini Vaishnaw said on Friday.\nThe Electronics and IT mi... [2081 chars]",
-            "url": "https://www.onmanorama.com/news/business/2026/12/12/social-media-addiction-damages-brain-cells-says-it-minister-govt-working-on-ai-regulation.html",
-            "image": "https://img.onmanorama.com/content/dam/mm/en/archive/kerala/top-news/images/2026/8/7/social-media.jpg",
-            "publishedAt": "2026-12-12T11:18:20Z",
+            "id": "d65adf34589e11b09313e064591b40fc",
+            "title": "Delta cuts routes and bets fliers will keep paying higher fares-while United grows 3 times as fast",
+            "description": "Delta has dropped 19 nonstop routes as fares climb. Analysts say it's trading scale for premium revenue and pricing power, even with an AI-pricing lawsuit pending.",
+            "content": "The other eight are international, including New York JFK to Brussels and JFK service to Caribbean islands, including Jamaica and Antigua.\nThe airline is still growing, just slowly. Simple Flying puts Delta’s increase in daily flights at 1.8%, agains... [5248 chars]",
+            "url": "https://fortune.com/2026/12/13/delta-air-lines-route-cuts-higher-fares-strategy/",
+            "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2307897324.jpg?resize=1200,600",
+            "publishedAt": "2026-12-13T11:04:00Z",
             "lang": "en",
             "source": {
-                "id": "60c457b35b486691319f105c3a760060",
-                "name": "Malayala Manorama",
-                "url": "https://www.onmanorama.com",
+                "id": "02bfab6ed0cea51c8a0eb8e58d8caef7",
+                "name": "Fortune",
+                "url": "https://fortune.com",
+                "country": "us"
+            }
+        },
+        {
+            "id": "865729fa8d1643f93fc74d1980f85b1d",
+            "title": "5 things you're paying cloud AI for that a free local model handles just fine",
+            "description": "It's time to break the habit and prioritize your privacy",
+            "content": "Back in 2023, never using tools like Claude and ChatGPT meant you were part of a significant majority. In 2026, 49% of adults in the U.S. alone said they had used an AI chatbot, and around 25% use them daily. I was one of those who struggled to adopt... [5541 chars]",
+            "url": "https://www.xda-developers.com/things-youre-paying-cloud-ai-that-free-local-model-can-handle/",
+            "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/llama-cpp-local-ai-pc.JPG?w=1600&h=900&fit=crop",
+            "publishedAt": "2026-12-13T11:00:19Z",
+            "lang": "en",
+            "source": {
+                "id": "891063cd06eaab8a5cf530418fb4c0be",
+                "name": "XDA Developers",
+                "url": "https://www.xda-developers.com",
+                "country": "us"
+            }
+        },
+        {
+            "id": "4728a525022237aacc541d4493b85407",
+            "title": "Carney heading to Miami today for Trump's G20 summit as he pushes for AI safeguards",
+            "description": "OTTAWA — Prime Minister Mark Carney is headed to Miami today for the G20 summit hosted by U.S. President Donald Trump.",
+            "content": "OTTAWA — Prime Minister Mark Carney is headed to Miami today for the G20 summit hosted by U.S. President Donald Trump.\nCarney has said he will make a major push for international co-operation on AI security and regulation, despite Trump rejecting mos... [920 chars]",
+            "url": "https://www.sootoday.com/national-news/carney-heading-to-miami-today-for-trumps-g20-summit-as-he-pushes-for-ai-safeguards-13125731",
+            "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/6b16dae8ae7122012334c4e6ca90d42922673d5ae2eced52e1675260f88a0f3b.jpg;w=1200;h=800;mode=crop",
+            "publishedAt": "2026-12-13T11:00:11Z",
+            "lang": "en",
+            "source": {
+                "id": "0ce70f407e0fa82ddaeeb29243aa8210",
+                "name": "SooToday",
+                "url": "https://www.sootoday.com",
+                "country": "ca"
+            }
+        },
+        {
+            "id": "651375f8e5eb8dfac1070cc43ccecb08",
+            "title": "Carney heading to Miami today for Trump's G20 summit as he pushes for AI safeguards",
+            "description": "OTTAWA — Prime Minister Mark Carney is headed to Miami today for the G20 summit hosted by U.S. President Donald Trump.",
+            "content": "OTTAWA — Prime Minister Mark Carney is headed to Miami today for the G20 summit hosted by U.S. President Donald Trump.\nCarney has said he will make a major push for international co-operation on AI security and regulation, despite Trump rejecting mos... [920 chars]",
+            "url": "https://www.baytoday.ca/national-news/carney-heading-to-miami-today-for-trumps-g20-summit-as-he-pushes-for-ai-safeguards-13125731",
+            "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/6b16dae8ae7122012334c4e6ca90d42922673d5ae2eced52e1675260f88a0f3b.jpg;w=1200;h=800;mode=crop",
+            "publishedAt": "2026-12-13T11:00:11Z",
+            "lang": "en",
+            "source": {
+                "id": "cadb39a62eb53fe1fd1524fc363c0a5f",
+                "name": "BayToday",
+                "url": "https://www.baytoday.ca",
+                "country": "ca"
+            }
+        },
+        {
+            "id": "4841c6df67d850975be92f3da08abaab",
+            "title": "Keep learning, transform every 2-3 years: AWS's VP Agentic AI to young engineers",
+            "description": "Keep learning, transform every 2-3 years: AWS's VP Agentic AI to young engineers",
+            "content": "New Delhi, Dec 13 (PTI) Young engineers who want to stay relevant must keep learning and refresh their skills every two to three years as AI agents take on a growing share of work, says Amazon Web Services (AWS) Vice President – Agentic AI, Swami Siv... [2380 chars]",
+            "url": "https://www.news18.com/agency-feeds/keep-learning-transform-every-2-3-years-awss-vp-agentic-ai-to-young-engineers-10465067.html",
+            "image": "https://images.news18.com/ibnlive/uploads/2025/07/News18_Business_Section_Default_Image_1600x900-2025-07-454f4d093355309283e1b9f3be42698a-16x9.jpg",
+            "publishedAt": "2026-12-13T11:00:03Z",
+            "lang": "en",
+            "source": {
+                "id": "ca84296ef941bfa461f4239a2290cb99",
+                "name": "News18",
+                "url": "https://www.news18.com",
                 "country": "in"
             }
         },
         {
-            "id": "d5ed8227eefc9b0133231bbf16683263",
-            "title": "AI upends mathematics as machines tackle problems once reserved for humans",
-            "description": "NEW YORK, Dec 12 (Reuters) - In May, an OpenAI model solved an ⁠80-year-old mathematical puzzle known as the planar unit distance problem. In September, another model cracked the Navier-Stokes existence and smoothness problem, one of seven Millennium Prize Problems carrying $1 million rewards.",
-            "content": "NEW YORK, Dec 12 (Reuters) - In May, an OpenAI model solved an ⁠80-year-old mathematical puzzle known as the planar unit distance problem. In September, another model cracked the Navier-Stokes existence and smoothness problem, one of seven Millennium... [5439 chars]",
-            "url": "https://www.thestar.com.my/tech/tech-news/2026/12/12/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans",
-            "image": "https://apicms.thestar.com.my/uploads/images/2026/12/12/4259709.jpg",
-            "publishedAt": "2026-12-12T11:16:00Z",
+            "id": "48bfcc70cab3800cca0e649d1b58f7e5",
+            "title": "New AI training helps Winnipeg first responders learn to deliver tough news to grieving families",
+            "description": "Winnipeg first responders are using artificial intelligence to practise delivering death notifications to grieving families.",
+            "content": "A mother begs a paramedic to check on her baby in his crib. She says that when she checked on him after his nap, he wasn't breathing.\nThe paramedic check s. Now, he must tell this mother her baby has died.\nThe scenario is hypothetical, but it models ... [4097 chars]",
+            "url": "https://www.cbc.ca/news/canada/manitoba/first-responders-death-notifications-ai-training-9.7457456",
+            "image": "https://i.cbc.ca/ais/ffc744bd-5d9b-4622-83fe-02f94b2f61e1,1797006206913/full/max/0/default.jpg?im=Crop%2Crect%3D%28360%2C94%2C1526%2C858%29%3BResize%3D620",
+            "publishedAt": "2026-12-13T11:00:00Z",
             "lang": "en",
             "source": {
-                "id": "1e30d944d63d9090db5a2c2e28a8772f",
-                "name": "The Star",
-                "url": "https://www.thestar.com.my",
-                "country": "my"
+                "id": "8e6a3c91c14a7267c52e13a72ed4cdd6",
+                "name": "CBC.ca",
+                "url": "https://www.cbc.ca",
+                "country": "ca"
             }
         },
         {
-            "id": "57303fedb146024f1234344a6aca0547",
-            "title": "OpenAI discusses AI data center investment with Telangana chief minister",
-            "description": "A high-level team from OpenAI, led by CTO Uday Ruddarraju, met with Telangana Chief Minister A. Revanth Reddy to discuss AI investment and collaboration opportunities in the state.",
-            "content": "OpenAI's CTO Uday Ruddarraju just met with Telangana's Chief Minister to talk about bringing major AI investments to the state.\nThe big idea? Boosting local tech by building data centers and investing in AI computing and data center infrastructure.\nO... [583 chars]",
-            "url": "https://www.newsbytesapp.com/news/business/openai-discusses-ai-data-center-investment-with-telangana-chief-minister/tldr",
-            "image": "https://i.cdn.newsbytesapp.com/images/l144_26661797074027.jpg",
-            "publishedAt": "2026-12-12T11:14:50Z",
+            "id": "93b8c35f1aff4dfb7d41f5fd7b8ad958",
+            "title": "Infinite AI Agents Vs. Free Market Capitalism",
+            "description": "ZeroHedge - On a long enough timeline, the survival rate for everyone drops to zero",
+            "content": "Submitted by QTR's Fringe Finance\nI’ve spent a considerable amount of time over the last several weeks writing about cybersecurity, both from an investment perspective and because I increasingly believe it represents one of the most significant threa... [3976 chars]",
+            "url": "https://www.zerohedge.com/news/2026-12-12/infinite-ai-agents-vs-free-market-capitalism",
+            "image": "https://www.zerohedge.com/favicons/favicon-32x32.png",
+            "publishedAt": "2026-12-13T11:00:00Z",
             "lang": "en",
             "source": {
-                "id": "eba2f6a49db29efc8343807ba675665f",
-                "name": "NewsBytes",
-                "url": "https://www.newsbytesapp.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "87a603bfa7078ed47a97d55c13487c39",
-            "title": "‘AI Is way ahead of humans, except when it comes to making money’",
-            "description": "There’s a striking disconnect in artificial intelligence at the moment: The capabilities of AI models are expanding rapidly, while revenue growth for the companies that make them is slowing down, says Parmy Olson.",
-            "content": "In a recent paper, researchers at US universities showed an AI model could reprogram its own “weights,” which determine how it decides whether input is important or irrelevant. That’s a startling finding analogous to humans being able to change the n... [5194 chars]",
-            "url": "https://theprint.in/world/ai-is-way-ahead-of-humans-except-when-it-comes-to-making-money/3124774/",
-            "image": "https://staticprintenglish.theprint.in/wp-content/uploads/2026/12/478403301-e1797073973424.jpg",
-            "publishedAt": "2026-12-12T11:14:37Z",
-            "lang": "en",
-            "source": {
-                "id": "34cc62608b4607dc3a776802caadb7bd",
-                "name": "ThePrint",
-                "url": "https://theprint.in",
-                "country": "in"
-            }
-        },
-        {
-            "id": "5a30b598f1f3133179369b5fc5a33e31",
-            "title": "AI's major math breakthroughs raise new concerns across academia",
-            "description": "AI models are solving complex mathematical problems, reshaping the field and raising concerns about the future roles of human mathematicians.",
-            "content": "AI has started cracking math problems that used to be only for humans, like the planar unit distance problem and the Navier-Stokes existence and smoothness problem, solved by an OpenAI model and another model, respectively, in 2025.\nWhile this is exc... [481 chars]",
-            "url": "https://www.newsbytesapp.com/news/science/ais-major-math-breakthroughs-raise-new-concerns-across-academia/tldr",
-            "image": "https://i.cdn.newsbytesapp.com/images/l144_27031797073957.jpg",
-            "publishedAt": "2026-12-12T11:13:37Z",
-            "lang": "en",
-            "source": {
-                "id": "eba2f6a49db29efc8343807ba675665f",
-                "name": "NewsBytes",
-                "url": "https://www.newsbytesapp.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "5953a06ffa8c524b5b34ea562dc23f9d",
-            "title": "AI accelerates healthcare shift from drug discovery to early diagnosis",
-            "description": "Artificial intelligence (AI) is driving a broad shift in healthcare, from accelerating drug discovery and designing novel molecules to predicting diseases years before",
-            "content": "Artificial intelligence (AI) is driving a broad shift in healthcare, from accelerating drug discovery and designing novel molecules to predicting diseases years before symptoms appear, global biotech and pharmaceutical leaders said.\nSpeaking at LivX ... [4149 chars]",
-            "url": "https://www.nation.com.pk/12-Dec-2026/ai-accelerates-healthcare-shift-drug-discovery-early-diagnosis",
-            "image": "https://www.nation.com.pk/digital_images/large/2026-12-12/ai-accelerates-healthcare-shift-drug-discovery-early-diagnosis-1797073904-8797.png",
-            "publishedAt": "2026-12-12T11:12:11Z",
-            "lang": "en",
-            "source": {
-                "id": "a3391c15eb1d3136f9b9dd080940d0e8",
-                "name": "The Nation",
-                "url": "https://www.nation.com.pk",
-                "country": "pk"
-            }
-        },
-        {
-            "id": "c91c03cbb9a4b09d00e8f3de61a395ee",
-            "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states",
-            "description": "Cyberattacks impacted government payroll and unemployment insurance benefit systems in more than a dozen states this week, possibly delaying some employee paychecks and changing the way unemployment claims must be filed.",
-            "content": "President Donald Trump directed his administration Friday to require states that receive some federal grants to follow basic security protocols, as part of a presidential memorandum ordering a cybersecurity review across the federal government's civi... [2207 chars]",
-            "url": "https://www.pbs.org/newshour/politics/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states",
-            "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-10T143308Z_231292868_RC225PA4V1RD_RTRMADP_3_USA-TRUMP-1024x683.jpg",
-            "publishedAt": "2026-12-12T11:10:30Z",
-            "lang": "en",
-            "source": {
-                "id": "31177620c1e6e610b5d2b67916ed3615",
-                "name": "PBS News",
-                "url": "https://www.pbs.org",
+                "id": "26f1ac0f127e346707d5f2a114f4ceaf",
+                "name": "ZeroHedge",
+                "url": "https://www.zerohedge.com",
                 "country": "us"
             }
         }
