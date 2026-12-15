@@ -4,166 +4,166 @@
             "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
         }
     },
-    "totalArticles": 530997,
+    "totalArticles": 532068,
     "articles": [
         {
-            "id": "474208ed1d9745cbf355205050a49e02",
-            "title": "Kroger faces US heat over 3,000 layoffs, India hiring; senator demands answers by Dec 21",
-            "description": "US Senator Bernie Moreno demands Kroger address layoffs of 3,000 corporate jobs and its expansion in India by December 21, amid criticism over shifting jobs overseas and focusing on AI to cut costs. Kroger faces scrutiny over transparency and impact on American workers.",
-            "content": "The news comes after the US supermarket giant announced in October that it would cut about 3,000 roles across its corporate workforce (accounting for 37% of jobs) over the next three years amid plans to expand its use of artificial intelligence. Near... [5573 chars]",
-            "url": "https://www.financialexpress.com/world-news/us-news/kroger-faces-us-heat-over-3000-layoffs-india-hiring-senator-demands-answers-by-dec-21/4408600/",
-            "image": "https://images.financialexpressdigital.com/2026/12/kroger-layoffs_20261213110044.jpg",
-            "publishedAt": "2026-12-13T11:14:53Z",
+            "id": "987a54aa9ccc74f952b5a8dff9a9eada",
+            "title": "Nvidia invests $24 million in AI infrastructure unit of India's L&T",
+            "description": "Nvidia has invested 2.19 billion rupees ($24 million) in LTN Compute, a unit of Larsen and Toubro, securing a 14.04% stake in the company. The Vyoma.AI subsidiary is building data centres, computing facilities and cloud capacity across India.",
+            "content": "Synopsis\nNvidia has invested 2.19 billion rupees ($24 million) in LTN Compute, a unit of Larsen and Toubro, securing a 14.04% stake in the company. The Vyoma.AI subsidiary is building data centres, computing facilities and cloud capacity across India... [948 chars]",
+            "url": "https://economictimes.indiatimes.com/tech/technology/nvidia-invests-24-million-in-ai-infrastructure-unit-of-indias-lt/articleshow/136734256.cms",
+            "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-60688,resizemode-75,msid-136734256/tech/technology/nvidia-invests-24-million-in-ai-infrastructure-unit-of-indias-lt.jpg",
+            "publishedAt": "2026-12-14T16:09:45Z",
             "lang": "en",
             "source": {
-                "id": "63361c66f51ee0c82a5325ba1c7b8d06",
-                "name": "The Financial Express",
-                "url": "https://www.financialexpress.com",
+                "id": "5464668c1f0466950a0b2fab5249ec6c",
+                "name": "The Economic Times",
+                "url": "https://economictimes.indiatimes.com",
                 "country": "in"
             }
         },
         {
-            "id": "25bf5a0a8508d922958e40da4b19c208",
-            "title": "Keep learning, transform every 2-3 years: AWS's VP Agentic AI to young engineers",
-            "description": "AWS VP Swami Sivasubramanian urges young engineers to continuously learn and refresh skills every 2-3 years as AI agents reshape industry.",
-            "content": "Young engineers who want to stay relevant must keep learning and refresh their skills every two to three years as AI agents take on a growing share of work, says Amazon Web Services (AWS) Vice President - Agentic AI, Swami Sivasubramanian.\nIn an inte... [2371 chars]",
-            "url": "https://www.thehindubusinessline.com/info-tech/keep-learning-transform-every-2-3-years-awss-vp-agentic-ai-to-young-engineers/article71810506.ece",
-            "image": "https://bl-i.thgim.com/public/incoming/pzuiis/article71810553.ece/alternates/LANDSCAPE_1200/AWS_re_Invent_2_26__18_2.jpg",
-            "publishedAt": "2026-12-13T11:13:42Z",
+            "id": "963d026e579c16266a74c75d5000a217",
+            "title": "Wall Street says buy Anthropic. It's falling • Buttondown",
+            "description": "Happy Monday, and happy start of finals week! That second part isn't as fun, but it makes us one day closer to break. Some big AI companies, Anthropic and",
+            "content": "Happy Monday, and happy start of finals week! That second part isn’t as fun, but it makes us one day closer to break. Some big AI companies, Anthropic and Oracle, have been making headlines over the past few days. Anthropic’s CEO Dario Amodei was jus... [6771 chars]",
+            "url": "https://www.europesays.com/3442923/",
+            "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797264554.png",
+            "publishedAt": "2026-12-14T16:09:11Z",
             "lang": "en",
             "source": {
-                "id": "680f00482cbf9f314921fefd917871d9",
-                "name": "The Hindu Business Line",
-                "url": "https://www.thehindubusinessline.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "456626654dbae6e568af2d46c2fafb1d",
-            "title": "OpenAI Will Not Reveal Hardware Device in 2026 As Planned: Report",
-            "description": "The product, which resembles a speaker, is designed to act as a humanlike AI companion in the home",
-            "content": "OpenAI will not reveal what its consumer hardware device is until 2027, rather than provide a first look ‌in 2026 as initially planned, Fortune reported on Friday.\nOpenAI did not immediately respond to a Reuters request for comment.\nOpenAI is develop... [904 chars]",
-            "url": "https://www.deccanchronicle.com/technology/openai-will-not-reveal-hardware-device-in-2026-as-planned-report-2013499",
-            "image": "https://www.deccanchronicle.com/h-upload/2026/12/13/2125964-openai.jpg",
-            "publishedAt": "2026-12-13T11:07:28Z",
-            "lang": "en",
-            "source": {
-                "id": "214d496d625fc657723cf4da80cff8ce",
-                "name": "Deccan Chronicle",
-                "url": "https://www.deccanchronicle.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "d65adf34589e11b09313e064591b40fc",
-            "title": "Delta cuts routes and bets fliers will keep paying higher fares-while United grows 3 times as fast",
-            "description": "Delta has dropped 19 nonstop routes as fares climb. Analysts say it's trading scale for premium revenue and pricing power, even with an AI-pricing lawsuit pending.",
-            "content": "The other eight are international, including New York JFK to Brussels and JFK service to Caribbean islands, including Jamaica and Antigua.\nThe airline is still growing, just slowly. Simple Flying puts Delta’s increase in daily flights at 1.8%, agains... [5248 chars]",
-            "url": "https://fortune.com/2026/12/13/delta-air-lines-route-cuts-higher-fares-strategy/",
-            "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2307897324.jpg?resize=1200,600",
-            "publishedAt": "2026-12-13T11:04:00Z",
-            "lang": "en",
-            "source": {
-                "id": "02bfab6ed0cea51c8a0eb8e58d8caef7",
-                "name": "Fortune",
-                "url": "https://fortune.com",
+                "id": "ed23d65928efaec6669dd2212a773d9f",
+                "name": "EUROPE SAYS",
+                "url": "https://www.europesays.com",
                 "country": "us"
             }
         },
         {
-            "id": "865729fa8d1643f93fc74d1980f85b1d",
-            "title": "5 things you're paying cloud AI for that a free local model handles just fine",
-            "description": "It's time to break the habit and prioritize your privacy",
-            "content": "Back in 2023, never using tools like Claude and ChatGPT meant you were part of a significant majority. In 2026, 49% of adults in the U.S. alone said they had used an AI chatbot, and around 25% use them daily. I was one of those who struggled to adopt... [5541 chars]",
-            "url": "https://www.xda-developers.com/things-youre-paying-cloud-ai-that-free-local-model-can-handle/",
-            "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/llama-cpp-local-ai-pc.JPG?w=1600&h=900&fit=crop",
-            "publishedAt": "2026-12-13T11:00:19Z",
+            "id": "f6fd51da2df2703b0e686ad5b973b30a",
+            "title": "EXCLUSIVE-US space, energy and patent agencies hit by new AI hacking wave, data shows",
+            "description": "Read more about EXCLUSIVE-US space, energy and patent agencies hit by new AI hacking wave, data shows on Devdiscourse",
+            "content": "A fresh wave of ‌AI-powered hacks ​has hit the US space agency NASA, the Department of Energy and the Patent Office, along with nearly 80 other federal, state and local government agencies, following the disclosure of a weakness in Microsoft software... [4803 chars]",
+            "url": "https://www.devdiscourse.com/article/international/4020941-exclusive-us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows",
+            "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/imagegallery/25_06_2019_19_12_10_0069135.jpg&width=920&format=jpeg",
+            "publishedAt": "2026-12-14T16:08:10Z",
             "lang": "en",
             "source": {
-                "id": "891063cd06eaab8a5cf530418fb4c0be",
-                "name": "XDA Developers",
-                "url": "https://www.xda-developers.com",
-                "country": "us"
-            }
-        },
-        {
-            "id": "4728a525022237aacc541d4493b85407",
-            "title": "Carney heading to Miami today for Trump's G20 summit as he pushes for AI safeguards",
-            "description": "OTTAWA — Prime Minister Mark Carney is headed to Miami today for the G20 summit hosted by U.S. President Donald Trump.",
-            "content": "OTTAWA — Prime Minister Mark Carney is headed to Miami today for the G20 summit hosted by U.S. President Donald Trump.\nCarney has said he will make a major push for international co-operation on AI security and regulation, despite Trump rejecting mos... [920 chars]",
-            "url": "https://www.sootoday.com/national-news/carney-heading-to-miami-today-for-trumps-g20-summit-as-he-pushes-for-ai-safeguards-13125731",
-            "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/6b16dae8ae7122012334c4e6ca90d42922673d5ae2eced52e1675260f88a0f3b.jpg;w=1200;h=800;mode=crop",
-            "publishedAt": "2026-12-13T11:00:11Z",
-            "lang": "en",
-            "source": {
-                "id": "0ce70f407e0fa82ddaeeb29243aa8210",
-                "name": "SooToday",
-                "url": "https://www.sootoday.com",
-                "country": "ca"
-            }
-        },
-        {
-            "id": "651375f8e5eb8dfac1070cc43ccecb08",
-            "title": "Carney heading to Miami today for Trump's G20 summit as he pushes for AI safeguards",
-            "description": "OTTAWA — Prime Minister Mark Carney is headed to Miami today for the G20 summit hosted by U.S. President Donald Trump.",
-            "content": "OTTAWA — Prime Minister Mark Carney is headed to Miami today for the G20 summit hosted by U.S. President Donald Trump.\nCarney has said he will make a major push for international co-operation on AI security and regulation, despite Trump rejecting mos... [920 chars]",
-            "url": "https://www.baytoday.ca/national-news/carney-heading-to-miami-today-for-trumps-g20-summit-as-he-pushes-for-ai-safeguards-13125731",
-            "image": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/6b16dae8ae7122012334c4e6ca90d42922673d5ae2eced52e1675260f88a0f3b.jpg;w=1200;h=800;mode=crop",
-            "publishedAt": "2026-12-13T11:00:11Z",
-            "lang": "en",
-            "source": {
-                "id": "cadb39a62eb53fe1fd1524fc363c0a5f",
-                "name": "BayToday",
-                "url": "https://www.baytoday.ca",
-                "country": "ca"
-            }
-        },
-        {
-            "id": "4841c6df67d850975be92f3da08abaab",
-            "title": "Keep learning, transform every 2-3 years: AWS's VP Agentic AI to young engineers",
-            "description": "Keep learning, transform every 2-3 years: AWS's VP Agentic AI to young engineers",
-            "content": "New Delhi, Dec 13 (PTI) Young engineers who want to stay relevant must keep learning and refresh their skills every two to three years as AI agents take on a growing share of work, says Amazon Web Services (AWS) Vice President – Agentic AI, Swami Siv... [2380 chars]",
-            "url": "https://www.news18.com/agency-feeds/keep-learning-transform-every-2-3-years-awss-vp-agentic-ai-to-young-engineers-10465067.html",
-            "image": "https://images.news18.com/ibnlive/uploads/2025/07/News18_Business_Section_Default_Image_1600x900-2025-07-454f4d093355309283e1b9f3be42698a-16x9.jpg",
-            "publishedAt": "2026-12-13T11:00:03Z",
-            "lang": "en",
-            "source": {
-                "id": "ca84296ef941bfa461f4239a2290cb99",
-                "name": "News18",
-                "url": "https://www.news18.com",
+                "id": "c6a01ba91c1a2bc3f53f4707110bfee5",
+                "name": "Devdiscourse",
+                "url": "https://www.devdiscourse.com",
                 "country": "in"
             }
         },
         {
-            "id": "48bfcc70cab3800cca0e649d1b58f7e5",
-            "title": "New AI training helps Winnipeg first responders learn to deliver tough news to grieving families",
-            "description": "Winnipeg first responders are using artificial intelligence to practise delivering death notifications to grieving families.",
-            "content": "A mother begs a paramedic to check on her baby in his crib. She says that when she checked on him after his nap, he wasn't breathing.\nThe paramedic check s. Now, he must tell this mother her baby has died.\nThe scenario is hypothetical, but it models ... [4097 chars]",
-            "url": "https://www.cbc.ca/news/canada/manitoba/first-responders-death-notifications-ai-training-9.7457456",
-            "image": "https://i.cbc.ca/ais/ffc744bd-5d9b-4622-83fe-02f94b2f61e1,1797006206913/full/max/0/default.jpg?im=Crop%2Crect%3D%28360%2C94%2C1526%2C858%29%3BResize%3D620",
-            "publishedAt": "2026-12-13T11:00:00Z",
+            "id": "793565777938e47c7679c840c9b5d581",
+            "title": "Webster’s 2026 Word of the Year Is a Reminder You Still Have Control in the Age of AI",
+            "description": "‘Agency’ encapsulates both new trepidation and an important resolution.",
+            "content": "I predicted in February that 2026 would be the year of the agent. Merriam-Webster must have agreed, as the renowned dictionary named on Monday its new word of the year: agency.\nAgency as in AI agents that act on their own? Or agency like human choice... [2950 chars]",
+            "url": "https://www.cnet.com/tech/services-and-software/merriam-websters-2026-word-of-the-year-agency-ai-human/",
+            "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-1497735754.jpg",
+            "publishedAt": "2026-12-14T16:07:04Z",
             "lang": "en",
             "source": {
-                "id": "8e6a3c91c14a7267c52e13a72ed4cdd6",
-                "name": "CBC.ca",
-                "url": "https://www.cbc.ca",
+                "id": "6f4f13c21bb217801ab4b37c367f97aa",
+                "name": "CNET",
+                "url": "https://www.cnet.com",
+                "country": "us"
+            }
+        },
+        {
+            "id": "a72221f6de7f0441f7a61f0bc180313f",
+            "title": "Brightfin Launches AI Clarity to Help Enterprises Control AI Spend, with E78 as First Partner",
+            "description": "E78 becomes the first Brightfin partner to deploy AI Clarity, bringing cost optimization, usage analytics, and governance controls for AI tools to its",
+            "content": "E78 becomes the first Brightfin partner to deploy AI Clarity, bringing cost optimization, usage analytics, and governance controls for AI tools to its client base.\nENGLEWOOD, Colo. — Brightfin, the leading company for total spend intelligence in ente... [4098 chars]",
+            "url": "https://www.brantfordexpositor.ca/press-releases/business-wire/brightfin-launches-ai-clarity-to-help-enterprises-control-ai-spend-with-e78-as-first-partner/",
+            "image": "https://www.brantfordexpositor.ca/wp-content/uploads/sites/20/2026/12/bw20261214678244_ai-clarity-year-to-date_1.jpeg?resize=1200,675",
+            "publishedAt": "2026-12-14T16:06:42Z",
+            "lang": "en",
+            "source": {
+                "id": "1a3615c1358e4d862525999bb4b2aa01",
+                "name": "The Expositor",
+                "url": "https://www.brantfordexpositor.ca",
                 "country": "ca"
             }
         },
         {
-            "id": "93b8c35f1aff4dfb7d41f5fd7b8ad958",
-            "title": "Infinite AI Agents Vs. Free Market Capitalism",
-            "description": "ZeroHedge - On a long enough timeline, the survival rate for everyone drops to zero",
-            "content": "Submitted by QTR's Fringe Finance\nI’ve spent a considerable amount of time over the last several weeks writing about cybersecurity, both from an investment perspective and because I increasingly believe it represents one of the most significant threa... [3976 chars]",
-            "url": "https://www.zerohedge.com/news/2026-12-12/infinite-ai-agents-vs-free-market-capitalism",
-            "image": "https://www.zerohedge.com/favicons/favicon-32x32.png",
-            "publishedAt": "2026-12-13T11:00:00Z",
+            "id": "26b70590fa9068534db6c080f66cf9e0",
+            "title": "Brightfin Launches AI Clarity to Help Enterprises Control AI Spend, with E78 as First Partner",
+            "description": "E78 becomes the first Brightfin partner to deploy AI Clarity, bringing cost optimization, usage analytics, and governance controls for AI tools to its",
+            "content": "E78 becomes the first Brightfin partner to deploy AI Clarity, bringing cost optimization, usage analytics, and governance controls for AI tools to its client base.\nENGLEWOOD, Colo. — Brightfin, the leading company for total spend intelligence in ente... [4098 chars]",
+            "url": "https://www.nugget.ca/press-releases/business-wire/brightfin-launches-ai-clarity-to-help-enterprises-control-ai-spend-with-e78-as-first-partner/",
+            "image": "https://www.nugget.ca/wp-content/uploads/sites/14/2026/12/bw20261214678244_ai-clarity-year-to-date_1.jpeg?resize=1200,675",
+            "publishedAt": "2026-12-14T16:06:14Z",
             "lang": "en",
             "source": {
-                "id": "26f1ac0f127e346707d5f2a114f4ceaf",
-                "name": "ZeroHedge",
-                "url": "https://www.zerohedge.com",
-                "country": "us"
+                "id": "74373d37da4d4a3faf05b8b7af0eafd7",
+                "name": "The North Bay Nugget",
+                "url": "https://www.nugget.ca",
+                "country": "ca"
+            }
+        },
+        {
+            "id": "3f688f4a5422ca47fae014ed34037b85",
+            "title": "Brightfin Launches AI Clarity to Help Enterprises Control AI Spend, with E78 as First Partner",
+            "description": "E78 becomes the first Brightfin partner to deploy AI Clarity, bringing cost optimization, usage analytics, and governance controls for AI tools to its",
+            "content": "E78 becomes the first Brightfin partner to deploy AI Clarity, bringing cost optimization, usage analytics, and governance controls for AI tools to its client base.\nENGLEWOOD, Colo. — Brightfin, the leading company for total spend intelligence in ente... [4098 chars]",
+            "url": "https://lfpress.com/press-releases/business-wire/brightfin-launches-ai-clarity-to-help-enterprises-control-ai-spend-with-e78-as-first-partner/",
+            "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/12/bw20261214678244_ai-clarity-year-to-date_1.jpeg?resize=1200,675",
+            "publishedAt": "2026-12-14T16:05:47Z",
+            "lang": "en",
+            "source": {
+                "id": "8c6e9834b8fccfc4c516038dbb543005",
+                "name": "The London Free Press",
+                "url": "https://lfpress.com",
+                "country": "gb"
+            }
+        },
+        {
+            "id": "88724b896dff41324db38cd304f9e2f9",
+            "title": "Brightfin Launches AI Clarity to Help Enterprises Control AI Spend, with E78 as First Partner",
+            "description": "E78 becomes the first Brightfin partner to deploy AI Clarity, bringing cost optimization, usage analytics, and governance controls for AI tools to its",
+            "content": "E78 becomes the first Brightfin partner to deploy AI Clarity, bringing cost optimization, usage analytics, and governance controls for AI tools to its client base.\nENGLEWOOD, Colo. — Brightfin, the leading company for total spend intelligence in ente... [4098 chars]",
+            "url": "https://www.thewhig.com/press-releases/business-wire/brightfin-launches-ai-clarity-to-help-enterprises-control-ai-spend-with-e78-as-first-partner/",
+            "image": "https://www.thewhig.com/wp-content/uploads/sites/5/2026/12/bw20261214678244_ai-clarity-year-to-date_1.jpeg?resize=1200,675",
+            "publishedAt": "2026-12-14T16:05:32Z",
+            "lang": "en",
+            "source": {
+                "id": "e2b598a29c7ee64ba90dd28fd6eb5df2",
+                "name": "The Kingston Whig-Standard",
+                "url": "https://www.thewhig.com",
+                "country": "ca"
+            }
+        },
+        {
+            "id": "c1c25879d5c729c77f205fbdaf7ef774",
+            "title": "Albanese arrives at Trump golf course for AI-dominated G20",
+            "description": "Anthony Albanese has made a subtle protest against Donald Trump while arriving at one of the US President’s golf courses for a major international summit.",
+            "content": "Anthony Albanese has ditched a hulking, American-made SUV in favour of a fully electric European sedan to chauffeur him to one of US President Donald Trump’s golf courses for the G20 Leaders’ Summit.\nHeld at the glitzy Trump National Doral in Miami, ... [981 chars]",
+            "url": "https://www.perthnow.com.au/news/world/albanese-arrives-at-trump-golf-course-for-ai-dominated-g20-c-23298308",
+            "image": "https://images.perthnow.com.au/publication/C-23298308/a3375482d86b314fb5cb646780258b7b1b4ff541-16x9-x0y0w2048h1152.jpg?imwidth=1200",
+            "publishedAt": "2026-12-14T16:05:31Z",
+            "lang": "en",
+            "source": {
+                "id": "7f6e8514e9d8f8376aaa9a7229861518",
+                "name": "PerthNow",
+                "url": "https://www.perthnow.com.au",
+                "country": "au"
+            }
+        },
+        {
+            "id": "600db13a02d660525819b85055b2b51b",
+            "title": "Meta’s Instagram, Facebook, WhatsApp recover from outage",
+            "description": "META Platforms’ Instagram, Facebook, WhatsApp and artificial intelligent (AI) agent Muse were recovering on Monday after an outage that hit tens of thousands of users across the globe, according to outage-tracking website Downdetector.com and Meta’s status page.",
+            "content": "META Platforms’ Instagram, Facebook, WhatsApp and artificial intelligent (AI) agent Muse were recovering on Monday after an outage that hit tens of thousands of users across the globe, according to outage-tracking website Downdetector.com and Meta’s ... [2127 chars]",
+            "url": "https://www.manilatimes.net/2026/12/15/business/foreign-business/metas-instagram-facebook-whatsapp-recover-from-outage/2489851",
+            "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/14/1348805.jpg",
+            "publishedAt": "2026-12-14T16:05:00Z",
+            "lang": "en",
+            "source": {
+                "id": "7c666ee953f873d3057b310220f510df",
+                "name": "The Manila Times",
+                "url": "https://www.manilatimes.net",
+                "country": "ph"
             }
         }
     ]
