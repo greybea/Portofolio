@@ -4,112 +4,16 @@
             "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
         }
     },
-    "totalArticles": 532068,
+    "totalArticles": 533406,
     "articles": [
         {
-            "id": "987a54aa9ccc74f952b5a8dff9a9eada",
-            "title": "Nvidia invests $24 million in AI infrastructure unit of India's L&T",
-            "description": "Nvidia has invested 2.19 billion rupees ($24 million) in LTN Compute, a unit of Larsen and Toubro, securing a 14.04% stake in the company. The Vyoma.AI subsidiary is building data centres, computing facilities and cloud capacity across India.",
-            "content": "Synopsis\nNvidia has invested 2.19 billion rupees ($24 million) in LTN Compute, a unit of Larsen and Toubro, securing a 14.04% stake in the company. The Vyoma.AI subsidiary is building data centres, computing facilities and cloud capacity across India... [948 chars]",
-            "url": "https://economictimes.indiatimes.com/tech/technology/nvidia-invests-24-million-in-ai-infrastructure-unit-of-indias-lt/articleshow/136734256.cms",
-            "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-60688,resizemode-75,msid-136734256/tech/technology/nvidia-invests-24-million-in-ai-infrastructure-unit-of-indias-lt.jpg",
-            "publishedAt": "2026-12-14T16:09:45Z",
-            "lang": "en",
-            "source": {
-                "id": "5464668c1f0466950a0b2fab5249ec6c",
-                "name": "The Economic Times",
-                "url": "https://economictimes.indiatimes.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "963d026e579c16266a74c75d5000a217",
-            "title": "Wall Street says buy Anthropic. It's falling • Buttondown",
-            "description": "Happy Monday, and happy start of finals week! That second part isn't as fun, but it makes us one day closer to break. Some big AI companies, Anthropic and",
-            "content": "Happy Monday, and happy start of finals week! That second part isn’t as fun, but it makes us one day closer to break. Some big AI companies, Anthropic and Oracle, have been making headlines over the past few days. Anthropic’s CEO Dario Amodei was jus... [6771 chars]",
-            "url": "https://www.europesays.com/3442923/",
-            "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797264554.png",
-            "publishedAt": "2026-12-14T16:09:11Z",
-            "lang": "en",
-            "source": {
-                "id": "ed23d65928efaec6669dd2212a773d9f",
-                "name": "EUROPE SAYS",
-                "url": "https://www.europesays.com",
-                "country": "us"
-            }
-        },
-        {
-            "id": "f6fd51da2df2703b0e686ad5b973b30a",
-            "title": "EXCLUSIVE-US space, energy and patent agencies hit by new AI hacking wave, data shows",
-            "description": "Read more about EXCLUSIVE-US space, energy and patent agencies hit by new AI hacking wave, data shows on Devdiscourse",
-            "content": "A fresh wave of ‌AI-powered hacks ​has hit the US space agency NASA, the Department of Energy and the Patent Office, along with nearly 80 other federal, state and local government agencies, following the disclosure of a weakness in Microsoft software... [4803 chars]",
-            "url": "https://www.devdiscourse.com/article/international/4020941-exclusive-us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows",
-            "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/imagegallery/25_06_2019_19_12_10_0069135.jpg&width=920&format=jpeg",
-            "publishedAt": "2026-12-14T16:08:10Z",
-            "lang": "en",
-            "source": {
-                "id": "c6a01ba91c1a2bc3f53f4707110bfee5",
-                "name": "Devdiscourse",
-                "url": "https://www.devdiscourse.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "793565777938e47c7679c840c9b5d581",
-            "title": "Webster’s 2026 Word of the Year Is a Reminder You Still Have Control in the Age of AI",
-            "description": "‘Agency’ encapsulates both new trepidation and an important resolution.",
-            "content": "I predicted in February that 2026 would be the year of the agent. Merriam-Webster must have agreed, as the renowned dictionary named on Monday its new word of the year: agency.\nAgency as in AI agents that act on their own? Or agency like human choice... [2950 chars]",
-            "url": "https://www.cnet.com/tech/services-and-software/merriam-websters-2026-word-of-the-year-agency-ai-human/",
-            "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-1497735754.jpg",
-            "publishedAt": "2026-12-14T16:07:04Z",
-            "lang": "en",
-            "source": {
-                "id": "6f4f13c21bb217801ab4b37c367f97aa",
-                "name": "CNET",
-                "url": "https://www.cnet.com",
-                "country": "us"
-            }
-        },
-        {
-            "id": "a72221f6de7f0441f7a61f0bc180313f",
-            "title": "Brightfin Launches AI Clarity to Help Enterprises Control AI Spend, with E78 as First Partner",
-            "description": "E78 becomes the first Brightfin partner to deploy AI Clarity, bringing cost optimization, usage analytics, and governance controls for AI tools to its",
-            "content": "E78 becomes the first Brightfin partner to deploy AI Clarity, bringing cost optimization, usage analytics, and governance controls for AI tools to its client base.\nENGLEWOOD, Colo. — Brightfin, the leading company for total spend intelligence in ente... [4098 chars]",
-            "url": "https://www.brantfordexpositor.ca/press-releases/business-wire/brightfin-launches-ai-clarity-to-help-enterprises-control-ai-spend-with-e78-as-first-partner/",
-            "image": "https://www.brantfordexpositor.ca/wp-content/uploads/sites/20/2026/12/bw20261214678244_ai-clarity-year-to-date_1.jpeg?resize=1200,675",
-            "publishedAt": "2026-12-14T16:06:42Z",
-            "lang": "en",
-            "source": {
-                "id": "1a3615c1358e4d862525999bb4b2aa01",
-                "name": "The Expositor",
-                "url": "https://www.brantfordexpositor.ca",
-                "country": "ca"
-            }
-        },
-        {
-            "id": "26b70590fa9068534db6c080f66cf9e0",
-            "title": "Brightfin Launches AI Clarity to Help Enterprises Control AI Spend, with E78 as First Partner",
-            "description": "E78 becomes the first Brightfin partner to deploy AI Clarity, bringing cost optimization, usage analytics, and governance controls for AI tools to its",
-            "content": "E78 becomes the first Brightfin partner to deploy AI Clarity, bringing cost optimization, usage analytics, and governance controls for AI tools to its client base.\nENGLEWOOD, Colo. — Brightfin, the leading company for total spend intelligence in ente... [4098 chars]",
-            "url": "https://www.nugget.ca/press-releases/business-wire/brightfin-launches-ai-clarity-to-help-enterprises-control-ai-spend-with-e78-as-first-partner/",
-            "image": "https://www.nugget.ca/wp-content/uploads/sites/14/2026/12/bw20261214678244_ai-clarity-year-to-date_1.jpeg?resize=1200,675",
-            "publishedAt": "2026-12-14T16:06:14Z",
-            "lang": "en",
-            "source": {
-                "id": "74373d37da4d4a3faf05b8b7af0eafd7",
-                "name": "The North Bay Nugget",
-                "url": "https://www.nugget.ca",
-                "country": "ca"
-            }
-        },
-        {
-            "id": "3f688f4a5422ca47fae014ed34037b85",
-            "title": "Brightfin Launches AI Clarity to Help Enterprises Control AI Spend, with E78 as First Partner",
-            "description": "E78 becomes the first Brightfin partner to deploy AI Clarity, bringing cost optimization, usage analytics, and governance controls for AI tools to its",
-            "content": "E78 becomes the first Brightfin partner to deploy AI Clarity, bringing cost optimization, usage analytics, and governance controls for AI tools to its client base.\nENGLEWOOD, Colo. — Brightfin, the leading company for total spend intelligence in ente... [4098 chars]",
-            "url": "https://lfpress.com/press-releases/business-wire/brightfin-launches-ai-clarity-to-help-enterprises-control-ai-spend-with-e78-as-first-partner/",
-            "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/12/bw20261214678244_ai-clarity-year-to-date_1.jpeg?resize=1200,675",
-            "publishedAt": "2026-12-14T16:05:47Z",
+            "id": "95439a21cfb7375b2e89913995ae89ed",
+            "title": "Boston Dynamics and Veho Partner to Bring Advanced Robotics to Parcel Delivery",
+            "description": "Partnership brings together leaders in robotics and AI-powered logistics to reimagine the delivery experiencePilot underway in Boston-area neighborhoods,",
+            "content": "Partnership brings together leaders in robotics and AI-powered logistics to reimagine the delivery experience\nPilot underway in Boston-area neighborhoods, with broader deployment anticipated in 2027\nBOSTON — Boston Dynamics, the global leader in mobi... [5474 chars]",
+            "url": "https://lfpress.com/press-releases/business-wire/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/",
+            "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/12/bw20261215660823_dsc01335.jpeg?resize=1200,800",
+            "publishedAt": "2026-12-15T15:16:20Z",
             "lang": "en",
             "source": {
                 "id": "8c6e9834b8fccfc4c516038dbb543005",
@@ -119,13 +23,93 @@
             }
         },
         {
-            "id": "88724b896dff41324db38cd304f9e2f9",
-            "title": "Brightfin Launches AI Clarity to Help Enterprises Control AI Spend, with E78 as First Partner",
-            "description": "E78 becomes the first Brightfin partner to deploy AI Clarity, bringing cost optimization, usage analytics, and governance controls for AI tools to its",
-            "content": "E78 becomes the first Brightfin partner to deploy AI Clarity, bringing cost optimization, usage analytics, and governance controls for AI tools to its client base.\nENGLEWOOD, Colo. — Brightfin, the leading company for total spend intelligence in ente... [4098 chars]",
-            "url": "https://www.thewhig.com/press-releases/business-wire/brightfin-launches-ai-clarity-to-help-enterprises-control-ai-spend-with-e78-as-first-partner/",
-            "image": "https://www.thewhig.com/wp-content/uploads/sites/5/2026/12/bw20261214678244_ai-clarity-year-to-date_1.jpeg?resize=1200,675",
-            "publishedAt": "2026-12-14T16:05:32Z",
+            "id": "6dfd43c227a1b698340dc3e6ba0e388d",
+            "title": "Boston Dynamics and Veho Partner to Bring Advanced Robotics to Parcel Delivery",
+            "description": "Partnership brings together leaders in robotics and AI-powered logistics to reimagine the delivery experiencePilot underway in Boston-area neighborhoods,",
+            "content": "Partnership brings together leaders in robotics and AI-powered logistics to reimagine the delivery experience\nPilot underway in Boston-area neighborhoods, with broader deployment anticipated in 2027\nBOSTON — Boston Dynamics, the global leader in mobi... [5474 chars]",
+            "url": "https://nationalpost.com/press-releases/business-wire/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/",
+            "image": "https://nationalpost.com/wp-content/uploads/sites/2/2026/12/bw20261215660823_dsc01335.jpeg?resize=1200,800",
+            "publishedAt": "2026-12-15T15:15:13Z",
+            "lang": "en",
+            "source": {
+                "id": "21429acfcc768f50c40264e7c8cbe16c",
+                "name": "National Post",
+                "url": "https://nationalpost.com",
+                "country": "ca"
+            }
+        },
+        {
+            "id": "a3e33f031f1a42321c774b72681e5cbb",
+            "title": "What is it like running a Fortune 500 business? How HP's Dach chief is navigating 'RAMageddon'",
+            "description": "The AI buildout has sent memory prices soaring. HP's Adrian Müller explains how he renegotiated fixed-price contracts and kept his team motivated.",
+            "content": "The supply squeeze, driven by the pace of the AI buildout, has pushed up the prices of laptops, phones, and video game consoles and reversed the prevailing trend that usually sees technology become faster and cheaper over time.\nThis so-called RAMaged... [5392 chars]",
+            "url": "https://fortune.com/2026/12/15/fortune-500-business-hp-dach-region/",
+            "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Adrian_Mueller-small.jpg?resize=1200,600",
+            "publishedAt": "2026-12-15T15:15:03Z",
+            "lang": "en",
+            "source": {
+                "id": "02bfab6ed0cea51c8a0eb8e58d8caef7",
+                "name": "Fortune",
+                "url": "https://fortune.com",
+                "country": "us"
+            }
+        },
+        {
+            "id": "8c01b6e9bfe8830d2ab2505d2d7712db",
+            "title": "People Are Asking ChatGPT to Take 'Selfies' With Them, and the Results Are Pretty Unsettling",
+            "description": "A viral selfie trend is raising interesting questions about how people perceive their increasingly personal relationships with AI.",
+            "content": "ChatGPT has been privy to some of the most embarrassing details of people’s lives over the past few years. It knows about their marital issues, their questionable bowel movements, and the text they almost sent their ex. Now people want to know what t... [2322 chars]",
+            "url": "https://www.vice.com/en/article/people-are-asking-chatgpt-to-take-selfies-with-them-and-the-results-are-pretty-unsettling/",
+            "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/People-Are-Asking-ChatGPT-to-Take-Selfies-With-Them-and-the-Results-Are-Pretty-Unsettling.jpg?w=1280",
+            "publishedAt": "2026-12-15T15:14:43Z",
+            "lang": "en",
+            "source": {
+                "id": "9c188f87e786da40d8a7261297d97a8f",
+                "name": "VICE",
+                "url": "https://www.vice.com",
+                "country": "us"
+            }
+        },
+        {
+            "id": "f3c6b6193281b222117aafe1e6604d5a",
+            "title": "Creative industries face ‘tsunami’ of job losses due to AI, Oireachtas told",
+            "description": "Animators and musicians outline ‘massive threat’ to copyright protections and livelihoods",
+            "content": "Ireland’s creative industries need urgent stopgap measures to prevent a “tsunami” of job losses from advancements in artificial intelligence (AI) software, an Oireachtas committee has heard.\nRepresentatives from the animation, music and communication... [4062 chars]",
+            "url": "https://www.irishtimes.com/politics/2026/12/15/creative-industries-face-tsunami-of-job-losses-due-to-ai-oireachtas-told/",
+            "image": "https://www.irishtimes.com/resizer/v2/I4NLGCPXABFB5DO46N23Y25JKI.jpg?smart=true&auth=33e63e08beda709b0acd9cb37abaf4f84273596f35a00ece446f5551eb206d03&width=1200&height=630",
+            "publishedAt": "2026-12-15T15:14:05Z",
+            "lang": "en",
+            "source": {
+                "id": "dd1d806725f45e4403e75c1bb23b447a",
+                "name": "The Irish Times",
+                "url": "https://www.irishtimes.com",
+                "country": "ie"
+            }
+        },
+        {
+            "id": "7967fa6253874b6be989a32ca6e6489d",
+            "title": "Firstsource and MoEngage Partner to Bring AI-Powered Customer Engagement into Enterprise Operations",
+            "description": "NEW YORK and MUMBAI, India, Dec. 15, 2026 /CNW/ -- Firstsource Solutions Limited (NSE: FSL) (BSE: 532809), a global intelligence partner and an RP-Sanjiv",
+            "content": "NEW YORK and MUMBAI, India, Dec. 15, 2026 /CNW/ — Firstsource Solutions Limited (NSE: FSL) (BSE: 532809), a global intelligence partner and an RP-Sanjiv Goenka Group company, today announced a partnership with MoEngage, an agentic customer engagement... [4325 chars]",
+            "url": "https://lfpress.com/press-releases/pr-newswire/firstsource-and-moengage-partner-to-bring-ai-powered-customer-engagement-into-enterprise-operations/",
+            "image": "https://mmx.prnewswire.com/media/MS2054199/Firstsource-Logo.jpg?id=OA3132049",
+            "publishedAt": "2026-12-15T15:13:56Z",
+            "lang": "en",
+            "source": {
+                "id": "8c6e9834b8fccfc4c516038dbb543005",
+                "name": "The London Free Press",
+                "url": "https://lfpress.com",
+                "country": "gb"
+            }
+        },
+        {
+            "id": "b6c41e6b17765f20a166fe56004ff426",
+            "title": "Firstsource and MoEngage Partner to Bring AI-Powered Customer Engagement into Enterprise Operations",
+            "description": "NEW YORK and MUMBAI, India, Dec. 15, 2026 /CNW/ -- Firstsource Solutions Limited (NSE: FSL) (BSE: 532809), a global intelligence partner and an RP-Sanjiv",
+            "content": "NEW YORK and MUMBAI, India, Dec. 15, 2026 /CNW/ — Firstsource Solutions Limited (NSE: FSL) (BSE: 532809), a global intelligence partner and an RP-Sanjiv Goenka Group company, today announced a partnership with MoEngage, an agentic customer engagement... [4325 chars]",
+            "url": "https://www.thewhig.com/press-releases/pr-newswire/firstsource-and-moengage-partner-to-bring-ai-powered-customer-engagement-into-enterprise-operations/",
+            "image": "https://mmx.prnewswire.com/media/MS2054199/Firstsource-Logo.jpg?id=OA3132049",
+            "publishedAt": "2026-12-15T15:13:49Z",
             "lang": "en",
             "source": {
                 "id": "e2b598a29c7ee64ba90dd28fd6eb5df2",
@@ -135,29 +119,45 @@
             }
         },
         {
-            "id": "c1c25879d5c729c77f205fbdaf7ef774",
-            "title": "Albanese arrives at Trump golf course for AI-dominated G20",
-            "description": "Anthony Albanese has made a subtle protest against Donald Trump while arriving at one of the US President’s golf courses for a major international summit.",
-            "content": "Anthony Albanese has ditched a hulking, American-made SUV in favour of a fully electric European sedan to chauffeur him to one of US President Donald Trump’s golf courses for the G20 Leaders’ Summit.\nHeld at the glitzy Trump National Doral in Miami, ... [981 chars]",
-            "url": "https://www.perthnow.com.au/news/world/albanese-arrives-at-trump-golf-course-for-ai-dominated-g20-c-23298308",
-            "image": "https://images.perthnow.com.au/publication/C-23298308/a3375482d86b314fb5cb646780258b7b1b4ff541-16x9-x0y0w2048h1152.jpg?imwidth=1200",
-            "publishedAt": "2026-12-14T16:05:31Z",
+            "id": "3fb6542469aaddba416ed93f96c622cd",
+            "title": "Whose Judgment Is Your Crypto Compliance Built on? Elliptic Warns Against Unchecked Data",
+            "description": "Elliptic’s new report demonstrates how its intelligence is built to be actionable, auditable and defensible before real-time screening or an AI agent",
+            "content": "Elliptic’s new report demonstrates how its intelligence is built to be actionable, auditable and defensible before real-time screening or an AI agent relies on it\nNEW YORK — Transactions on agentic payment rails rose more than 500% between May and Au... [3202 chars]",
+            "url": "https://lfpress.com/press-releases/business-wire/whose-judgment-is-your-crypto-compliance-built-on-elliptic-warns-against-unchecked-data/",
+            "image": "https://cts.businesswire.com/ct/CT?id=bwnews&sty=20261215245604r1&sid=cnpm5&distro=ftp",
+            "publishedAt": "2026-12-15T15:12:45Z",
             "lang": "en",
             "source": {
-                "id": "7f6e8514e9d8f8376aaa9a7229861518",
-                "name": "PerthNow",
-                "url": "https://www.perthnow.com.au",
-                "country": "au"
+                "id": "8c6e9834b8fccfc4c516038dbb543005",
+                "name": "The London Free Press",
+                "url": "https://lfpress.com",
+                "country": "gb"
             }
         },
         {
-            "id": "600db13a02d660525819b85055b2b51b",
-            "title": "Meta’s Instagram, Facebook, WhatsApp recover from outage",
-            "description": "META Platforms’ Instagram, Facebook, WhatsApp and artificial intelligent (AI) agent Muse were recovering on Monday after an outage that hit tens of thousands of users across the globe, according to outage-tracking website Downdetector.com and Meta’s status page.",
-            "content": "META Platforms’ Instagram, Facebook, WhatsApp and artificial intelligent (AI) agent Muse were recovering on Monday after an outage that hit tens of thousands of users across the globe, according to outage-tracking website Downdetector.com and Meta’s ... [2127 chars]",
-            "url": "https://www.manilatimes.net/2026/12/15/business/foreign-business/metas-instagram-facebook-whatsapp-recover-from-outage/2489851",
-            "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/14/1348805.jpg",
-            "publishedAt": "2026-12-14T16:05:00Z",
+            "id": "531c6f59d954be009c6ab3ec17c3039b",
+            "title": "Whose Judgment Is Your Crypto Compliance Built on? Elliptic Warns Against Unchecked Data",
+            "description": "Elliptic’s new report demonstrates how its intelligence is built to be actionable, auditable and defensible before real-time screening or an AI agent",
+            "content": "Elliptic’s new report demonstrates how its intelligence is built to be actionable, auditable and defensible before real-time screening or an AI agent relies on it\nNEW YORK — Transactions on agentic payment rails rose more than 500% between May and Au... [3202 chars]",
+            "url": "https://www.thewhig.com/press-releases/business-wire/whose-judgment-is-your-crypto-compliance-built-on-elliptic-warns-against-unchecked-data/",
+            "image": "https://cts.businesswire.com/ct/CT?id=bwnews&sty=20261215245604r1&sid=cnpm5&distro=ftp",
+            "publishedAt": "2026-12-15T15:12:41Z",
+            "lang": "en",
+            "source": {
+                "id": "e2b598a29c7ee64ba90dd28fd6eb5df2",
+                "name": "The Kingston Whig-Standard",
+                "url": "https://www.thewhig.com",
+                "country": "ca"
+            }
+        },
+        {
+            "id": "3165c8b6e827c693d918d377d604c94f",
+            "title": "SAS named a Leader in IDC MarketScape for data integration software platforms",
+            "description": "SAS investments in data integration and governance support trusted data foundations for AI",
+            "content": "SAS investments in data integration and governance support trusted data foundations for AI\nCARY, N.C., Dec. 15, 2026 (GLOBE NEWSWIRE) -- Data and AI company SAS has been named a Leader in the IDC MarketScape: Worldwide Data Integration Software Platf... [3944 chars]",
+            "url": "https://www.manilatimes.net/2026/12/15/tmt-newswire/globenewswire/sas-named-a-leader-in-idc-marketscape-for-data-integration-software-platforms/2490787",
+            "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350473.jpg",
+            "publishedAt": "2026-12-15T15:11:46Z",
             "lang": "en",
             "source": {
                 "id": "7c666ee953f873d3057b310220f510df",
