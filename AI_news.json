@@ -4,166 +4,166 @@
             "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
         }
     },
-    "totalArticles": 534259,
+    "totalArticles": 535513,
     "articles": [
         {
-            "id": "96d57660557830b8eebbf3a80c1c77aa",
-            "title": "PM says people may not be able to take money out of cashpoints because of AI",
-            "description": "Andy Burnham said it could happen within weeks",
-            "content": "People could soon be blocked from withdrawing cash from the bank because of a cyberattack caused by AI, Andy Burnham has warned. The Prime Minister said at the G20 summit in the USA that a dangerous incident involving AI could be “potentially months,... [2320 chars]",
-            "url": "https://www.plymouthherald.co.uk/news/uk-world-news/pm-says-people-not-able-11281670",
-            "image": "https://i2-prod.devonlive.com/news/uk-world-news/article11281671.ece/ALTERNATES/s1200/0_GettyImages-2308156420.jpg",
-            "publishedAt": "2026-12-16T06:28:29Z",
+            "id": "6c21323e5527654db5f75c50def698bb",
+            "title": "ChatGPT Helps South Korean Woman Secure Court Victory Without Lawyer",
+            "description": "South Korean woman wins insurance court case without a lawyer using AI assistance.",
+            "content": "A South Korean woman won a court battle against a major insurance company without hiring a lawyer, relying only on artificial intelligence (AI) to come out on top. Her husband represented her in court, using ChatGPT to prepare for the case. The Inche... [2363 chars]",
+            "url": "https://www.ndtv.com/offbeat/chatgpt-helps-south-korean-woman-secure-court-victory-without-lawyer-12475725",
+            "image": "https://c.ndtvimg.com/2026-12/1mjavjzzu_as_625x300_17_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+            "publishedAt": "2026-12-17T02:40:32Z",
             "lang": "en",
             "source": {
-                "id": "e4c9e4e9d9550870a5c47f12f4415b7f",
-                "name": "Plymouth Live",
-                "url": "https://www.plymouthherald.co.uk",
+                "id": "7daf04fa6272ed0a29583b211dcfe1d4",
+                "name": "NDTV.com",
+                "url": "https://www.ndtv.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "b9465d47743d340785b2b0e85dd1a4bf",
+            "title": "As fellow world leaders warn of AI dangers, Trump shrugs",
+            "description": "The G-20 summit in Miami showed a sanguine U.S. president to be out of sync with other world leaders and tech executives over artificial intelligence.",
+            "content": "An 80-year-old man who depends on aides to print out online material may not be the ideal leader to manage a potentially catastrophic technological revolution.\nPresident Donald Trump continues to regard artificial intelligence first and foremost as a... [7227 chars]",
+            "url": "https://www.adn.com/nation-world/2026/12/16/as-fellow-world-leaders-warn-of-ai-dangers-trump-shrugs/",
+            "image": "https://www.adn.com/resizer/v2/NULAHX2EFIAM4ROUJIGMLOBVOQ.jpg?smart=true&auth=8d763ca8e2949a860263cf197a85c2e88dcd453a541942f6e7e51b42ca5e2a32&width=1200&height=630",
+            "publishedAt": "2026-12-17T02:40:09Z",
+            "lang": "en",
+            "source": {
+                "id": "3ae5ebb8ffc400c9f5ec57c1814b41fa",
+                "name": "Anchorage Daily News",
+                "url": "https://www.adn.com",
+                "country": "us"
+            }
+        },
+        {
+            "id": "f4e2b7c28132e99a1084336e44d03921",
+            "title": "AI predicts post-concussion headaches and fatigue a day in advance",
+            "description": "The patterns are distinct enough for specific types of artificial intelligence models to detect and learn from them. A recent study shows that the models could predict moderate to severe headaches and fatigue with moderate to good accuracy 24 hours before the symptoms occurred.",
+            "content": "Some people who suffer a concussion struggle with headaches and fatigue afterwards. Headaches and fatigue follow a consistent pattern that could potentially be used to warn the patient a full day before the symptoms set in.\nThe patterns are distinct ... [4543 chars]",
+            "url": "https://www.news-medical.net/news/20261216/AI-predicts-post-concussion-headaches-and-fatigue-a-day-in-advance.aspx",
+            "image": "https://www.news-medical.net/image-handler/picture/2019/5/futuristic_techno_design_on_background_of_supercomputer_data_center_-_Image_-_Timofeev_Vladimir_M1_402c068791b640469e416c4f55d84afe-620x480.jpg",
+            "publishedAt": "2026-12-17T02:40:00Z",
+            "lang": "en",
+            "source": {
+                "id": "6fea3ee012f060c6309366516e8d00be",
+                "name": "News-Medical.net",
+                "url": "https://www.news-medical.net",
                 "country": "gb"
             }
         },
         {
-            "id": "5c8ebdc5b7a885895921ca95815377c4",
-            "title": "PM says people may not be able to take money out of cashpoints because of AI",
-            "description": "Andy Burnham said it could happen within weeks",
-            "content": "People could soon be blocked from withdrawing cash from the bank because of a cyberattack caused by AI, Andy Burnham has warned. The Prime Minister said at the G20 summit in the USA that a dangerous incident involving AI could be “potentially months,... [2320 chars]",
-            "url": "https://www.leicestermercury.co.uk/news/uk-world-news/pm-says-people-not-able-11281670",
-            "image": "https://i2-prod.devonlive.com/news/uk-world-news/article11281671.ece/ALTERNATES/s1200/0_GettyImages-2308156420.jpg",
-            "publishedAt": "2026-12-16T06:28:29Z",
+            "id": "073360a6bee3d97be30d5401bc893fb3",
+            "title": "APO, ADBI, and UNU Explore Practical Pathways for AI Adoption and Productivity in Asia and the Pacific",
+            "description": "APO, ADBI, and UNU Explore Practical Pathways for AI Adoption and Productivity in Asia and the Pacific",
+            "content": "Speakers and participants at the APO-ADBI-UNU AI Summit 2026 in Tokyo on 12 December. Front row, from left: Hiroki Takabayashi (Ministry of Foreign Affairs, Japan), Yutaka Kitagami (Ministry of Internal Affairs and Communications, Japan), Prof. Yutak... [6895 chars]",
+            "url": "https://www.manilatimes.net/2026/12/17/tmt-newswire/globenewswire/apo-adbi-and-unu-explore-practical-pathways-for-ai-adoption-and-productivity-in-asia-and-the-pacific/2493161",
+            "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/17/1385502.jpg",
+            "publishedAt": "2026-12-17T02:39:42Z",
             "lang": "en",
             "source": {
-                "id": "8e9e35f26d7c90ba572e7c0a29bec395",
-                "name": "Leicester Mercury",
-                "url": "https://www.leicestermercury.co.uk",
-                "country": "gb"
+                "id": "7c666ee953f873d3057b310220f510df",
+                "name": "The Manila Times",
+                "url": "https://www.manilatimes.net",
+                "country": "ph"
             }
         },
         {
-            "id": "e21fa53696240e2b857d9e679c0e34c9",
-            "title": "PM says people may not be able to take money out of cashpoints because of AI",
-            "description": "Andy Burnham said it could happen within weeks",
-            "content": "People could soon be blocked from withdrawing cash from the bank because of a cyberattack caused by AI, Andy Burnham has warned. The Prime Minister said at the G20 summit in the USA that a dangerous incident involving AI could be “potentially months,... [2320 chars]",
-            "url": "https://www.bristolpost.co.uk/news/uk-world-news/pm-says-people-not-able-11281670",
-            "image": "https://i2-prod.devonlive.com/news/uk-world-news/article11281671.ece/ALTERNATES/s1200/0_GettyImages-2308156420.jpg",
-            "publishedAt": "2026-12-16T06:28:29Z",
+            "id": "a6e3f587ba1f067ad6497e5361686c92",
+            "title": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+            "description": "Settlement lets parents and schools restrict AI features for kids",
+            "content": "Google has agreed to pay $1 billion and let parents and schools use its online search engine without AI mode to settle claims ​by the US Federal Trade Commission, court documents filed on Wednesday showed.\nGoogle came under fire this year when it ann... [2612 chars]",
+            "url": "https://www.thedailystar.net/news/world/news/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-4362991",
+            "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-06/Google%20restricts.png",
+            "publishedAt": "2026-12-17T02:39:38Z",
             "lang": "en",
             "source": {
-                "id": "5c2044417247ef708f41c539b26a51d4",
-                "name": "Bristol Post",
-                "url": "https://www.bristolpost.co.uk",
-                "country": "gb"
+                "id": "1372a9fd77f0fff4a3c189f9c23179cd",
+                "name": "The Daily Star",
+                "url": "https://www.thedailystar.net",
+                "country": "bd"
             }
         },
         {
-            "id": "9ca02305b9f65ebefbce8746da46580f",
-            "title": "PM says people may not be able to take money out of cashpoints because of AI",
-            "description": "Andy Burnham said it could happen within weeks",
-            "content": "People could soon be blocked from withdrawing cash from the bank because of a cyberattack caused by AI, Andy Burnham has warned. The Prime Minister said at the G20 summit in the USA that a dangerous incident involving AI could be “potentially months,... [2320 chars]",
-            "url": "https://www.nottinghampost.com/news/uk-world-news/pm-says-people-not-able-11281670",
-            "image": "https://i2-prod.devonlive.com/news/uk-world-news/article11281671.ece/ALTERNATES/s1200/0_GettyImages-2308156420.jpg",
-            "publishedAt": "2026-12-16T06:28:29Z",
+            "id": "11a8951363063d7ab6731b0c57007b3a",
+            "title": "Trump signals possible easing of US chip curbs on China, says Xi open to AI safeguards",
+            "description": "US President Trump said he discussed artificial intelligence safeguards, semiconductor cooperation and Iran with Chinese President Xi. The talks come as Washington continues to restrict Beijing's access to advanced AI chips and the two countries approach a deadline to extend their trade truce.",
+            "content": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ... [2316 chars]",
+            "url": "https://www.livemint.com/news/world/trump-signals-possible-easing-of-us-chip-curbs-on-china-says-xi-open-to-ai-safeguards-key-things-to-know-11797474345392.html",
+            "image": "https://www.livemint.com/lm-img/img/2026/12/17/1600x900/logo/TOPSHOT-US-POLITICS-DIPLOMACY-G20-17_1797474440598_VdAH_1797474456115_1SuP_7ee8b95d-223d-4df1-986e-73983c88c3ab_KffM.jpg",
+            "publishedAt": "2026-12-17T02:38:15Z",
             "lang": "en",
             "source": {
-                "id": "73221d003e50b98b88ddfd23e69d453d",
-                "name": "Nottinghamshire Live",
-                "url": "https://www.nottinghampost.com",
-                "country": "gb"
+                "id": "3bd4bd306c42647825fa42989624c036",
+                "name": "Livemint",
+                "url": "https://www.livemint.com",
+                "country": "in"
             }
         },
         {
-            "id": "dcc35de023275bb1c6942e99ccff6bcd",
-            "title": "PM says people may not be able to take money out of cashpoints because of AI",
-            "description": "Andy Burnham said it could happen within weeks",
-            "content": "People could soon be blocked from withdrawing cash from the bank because of a cyberattack caused by AI, Andy Burnham has warned. The Prime Minister said at the G20 summit in the USA that a dangerous incident involving AI could be “potentially months,... [2320 chars]",
-            "url": "https://www.derbytelegraph.co.uk/news/uk-world-news/pm-says-people-not-able-11281670",
-            "image": "https://i2-prod.devonlive.com/news/uk-world-news/article11281671.ece/ALTERNATES/s1200/0_GettyImages-2308156420.jpg",
-            "publishedAt": "2026-12-16T06:28:29Z",
+            "id": "70fddfb7561e91fcac5011a3a410d7f5",
+            "title": "Chinese tech firms seek US AI chips despite restrictions",
+            "description": "Chinese firms are exploring legal and illegal avenues to secure AI chips, as US export restrictions tighten, impacting their access to advanced computing power.",
+            "content": "Chinese tech giants like Tencent and Alibaba are scrambling to get their hands on advanced US AI chips, even as new American rules make it much harder.\nThese restrictions limit how much computing power Chinese companies can access from overseas data ... [527 chars]",
+            "url": "https://www.newsbytesapp.com/news/business/chinese-tech-firms-seek-us-ai-chips-despite-restrictions/tldr",
+            "image": "https://i.cdn.newsbytesapp.com/images/l144_28071797474859.jpg",
+            "publishedAt": "2026-12-17T02:37:47Z",
             "lang": "en",
             "source": {
-                "id": "f3123f6c78cae5e4a6929365e7ef4041",
-                "name": "Derby Telegraph",
-                "url": "https://www.derbytelegraph.co.uk",
-                "country": "gb"
+                "id": "eba2f6a49db29efc8343807ba675665f",
+                "name": "NewsBytes",
+                "url": "https://www.newsbytesapp.com",
+                "country": "in"
             }
         },
         {
-            "id": "09e7674dca78d656e20833002f422b92",
-            "title": "PM says people may not be able to take money out of cashpoints because of AI",
-            "description": "Andy Burnham said it could happen within weeks",
-            "content": "People could soon be blocked from withdrawing cash from the bank because of a cyberattack caused by AI, Andy Burnham has warned. The Prime Minister said at the G20 summit in the USA that a dangerous incident involving AI could be “potentially months,... [2320 chars]",
-            "url": "https://www.gloucestershirelive.co.uk/news/uk-world-news/pm-says-people-not-able-11281670",
-            "image": "https://i2-prod.devonlive.com/news/uk-world-news/article11281671.ece/ALTERNATES/s1200/0_GettyImages-2308156420.jpg",
-            "publishedAt": "2026-12-16T06:28:29Z",
+            "id": "8e205b3783b0ccdff16b29e57170bac5",
+            "title": "US markets today: Micron shares rise on Apple deal; NVIDIA, Micron, other AI stocks rise following Wall Street rebound",
+            "description": "US markets today: AMD stock led the gains by surging 9.3%, Micron Technology stock jumped 7.9%, Nvidia stock rose as much as 3.4%, and Broadcom stock advanced 3.1%. Arm Holdings stock also climbed around 9%, while Anthropic shares rose 1.7% amid speculation around a more powerful Claude model.",
+            "content": "US markets today: AI and semiconductor stocks staged a strong rebound on Wednesday, December 16, as investors returned to chipmakers following the recent sell-off.\nAMD stock led the gains by surging 9.3%, Micron Technology stock jumped 7.9%, Nvidia s... [2147 chars]",
+            "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-micron-shares-rise-on-apple-deal-nvidia-micron-other-ai-stocks-rise-following-wall-street-rebound-11797473040776.html",
+            "image": "https://www.livemint.com/lm-img/img/2026/12/17/1600x900/ai_stocks_1797474913938_US5e_1797474914065_lB3q_9f3a972e-e85d-480f-af9d-f20232e56181_5ryq.png",
+            "publishedAt": "2026-12-17T02:37:15Z",
             "lang": "en",
             "source": {
-                "id": "64d10c1ff3b17360a2d85350c6f6e3f9",
-                "name": "Gloucestershire Live",
-                "url": "https://www.gloucestershirelive.co.uk",
-                "country": "gb"
+                "id": "3bd4bd306c42647825fa42989624c036",
+                "name": "Livemint",
+                "url": "https://www.livemint.com",
+                "country": "in"
             }
         },
         {
-            "id": "d0ff7a2a801210a5a5bbf57d609d7971",
-            "title": "PM says people may not be able to take money out of cashpoints because of AI",
-            "description": "Andy Burnham said it could happen within weeks",
-            "content": "People could soon be blocked from withdrawing cash from the bank because of a cyberattack caused by AI, Andy Burnham has warned. The Prime Minister said at the G20 summit in the USA that a dangerous incident involving AI could be “potentially months,... [2320 chars]",
-            "url": "https://www.hulldailymail.co.uk/news/uk-world-news/pm-says-people-not-able-11281670",
-            "image": "https://i2-prod.devonlive.com/news/uk-world-news/article11281671.ece/ALTERNATES/s1200/0_GettyImages-2308156420.jpg",
-            "publishedAt": "2026-12-16T06:28:29Z",
+            "id": "728d8730357caf4a4f4d65d5c70ad1e3",
+            "title": "Pilot first, then scale: Dr Vandana Lulla on how schools should handle AI",
+            "description": "In the latest Learning for Tomorrow vodcast, Podar International School’s head says schools should test AI before adopting it.",
+            "content": "She says she did not simply roll the devices out. She did a lot of research on the pros and cons of using technology in the classroom, ran a pilot first and compared the results. “I gave two divisions a lot of technology, and two divisions no technol... [4698 chars]",
+            "url": "https://www.hindustantimes.com/genesis/pilot-first-then-scale-dr-vandana-lulla-on-how-schools-should-handle-ai-101797412778208.html",
+            "image": "https://www.hindustantimes.com/ht-img/img/2026/12/16/1600x900/logo/dr_vandana_1_1797413101575_o3Fq_1797413109847_Eie6_c4688ad7-10d2-4242-aeb8-e0ef45781a05_iawt.png",
+            "publishedAt": "2026-12-17T02:36:18Z",
             "lang": "en",
             "source": {
-                "id": "37b49195f52c57ef3abeb5dcc5602503",
-                "name": "Hull Daily Mail",
-                "url": "https://www.hulldailymail.co.uk",
-                "country": "gb"
+                "id": "21468bec836de1ebb209ff6f78fbfe3e",
+                "name": "Hindustan Times",
+                "url": "https://www.hindustantimes.com",
+                "country": "in"
             }
         },
         {
-            "id": "21db8655aefdcf20b961613341835553",
-            "title": "PM says people may not be able to take money out of cashpoints because of AI",
-            "description": "Andy Burnham said it could happen within weeks",
-            "content": "People could soon be blocked from withdrawing cash from the bank because of a cyberattack caused by AI, Andy Burnham has warned. The Prime Minister said at the G20 summit in the USA that a dangerous incident involving AI could be “potentially months,... [2320 chars]",
-            "url": "https://www.stokesentinel.co.uk/news/uk-world-news/pm-says-people-not-able-11281670",
-            "image": "https://i2-prod.devonlive.com/news/uk-world-news/article11281671.ece/ALTERNATES/s1200/0_GettyImages-2308156420.jpg",
-            "publishedAt": "2026-12-16T06:28:29Z",
+            "id": "2c2cdd5525d969658750008d879ae9f2",
+            "title": "Google finally lets schools disable AI features in Search after $1 billion FTC settlement",
+            "description": "Google will allow schools and parents to switch off AI-powered features in its search engine, marking a significant shift in the company's education strategy. The decision follows a $1 billion settlement with the US Federal Trade Commission over allegations that Google introduced AI tools for children without adequate parental controls.",
+            "content": "Google is preparing to give schools and parents greater control over the use of artificial intelligence in its search engine, following a $1 billion settlement with the US Federal Trade Commission (FTC). The company will allow educational institution... [3799 chars]",
+            "url": "https://www.firstpost.com/tech/google-finally-lets-schools-disable-ai-features-in-search-after-1-billion-ftc-settlement-14067291.html",
+            "image": "https://images.firstpost.com/uploads/2026/11/Google-3-2026-11-d16edf651f87902c67b20516665195a1-1200x675.jpg?im=FitAndFill,width=1200,height=675",
+            "publishedAt": "2026-12-17T02:34:38Z",
             "lang": "en",
             "source": {
-                "id": "81e717fc72fbfeaa70d2a932452a5188",
-                "name": "Stoke Sentinel",
-                "url": "https://www.stokesentinel.co.uk",
-                "country": "gb"
-            }
-        },
-        {
-            "id": "e090c304cbcdbe23ca55fb34f5712c23",
-            "title": "PM says people may not be able to take money out of cashpoints because of AI",
-            "description": "Andy Burnham said it could happen within weeks",
-            "content": "People could soon be blocked from withdrawing cash from the bank because of a cyberattack caused by AI, Andy Burnham has warned. The Prime Minister said at the G20 summit in the USA that a dangerous incident involving AI could be “potentially months,... [2320 chars]",
-            "url": "https://www.cornwalllive.com/news/uk-world-news/pm-says-people-not-able-11281670",
-            "image": "https://i2-prod.devonlive.com/news/uk-world-news/article11281671.ece/ALTERNATES/s1200/0_GettyImages-2308156420.jpg",
-            "publishedAt": "2026-12-16T06:28:29Z",
-            "lang": "en",
-            "source": {
-                "id": "e43740ade09d301960387780a92a42f1",
-                "name": "Cornwall Live",
-                "url": "https://www.cornwalllive.com",
-                "country": "gb"
-            }
-        },
-        {
-            "id": "56ea29f264b8c964c92dad2c20ddeed2",
-            "title": "PM says people may not be able to take money out of cashpoints because of AI",
-            "description": "Andy Burnham said it could happen within weeks",
-            "content": "People could soon be blocked from withdrawing cash from the bank because of a cyberattack caused by AI, Andy Burnham has warned. The Prime Minister said at the G20 summit in the USA that a dangerous incident involving AI could be “potentially months,... [2320 chars]",
-            "url": "https://www.grimsbytelegraph.co.uk/news/uk-world-news/pm-says-people-not-able-11281670",
-            "image": "https://i2-prod.devonlive.com/news/uk-world-news/article11281671.ece/ALTERNATES/s1200/0_GettyImages-2308156420.jpg",
-            "publishedAt": "2026-12-16T06:28:29Z",
-            "lang": "en",
-            "source": {
-                "id": "56d611e7e8973433b5f35278cc85f89c",
-                "name": "Grimsby Telegraph",
-                "url": "https://www.grimsbytelegraph.co.uk",
-                "country": "gb"
+                "id": "a7ae5ecb2b2c41a3addf1d2e51ceb032",
+                "name": "Firstpost",
+                "url": "https://www.firstpost.com",
+                "country": "in"
             }
         }
     ]
