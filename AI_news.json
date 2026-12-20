@@ -4,32 +4,112 @@
             "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
         }
     },
-    "totalArticles": 537780,
+    "totalArticles": 538292,
     "articles": [
         {
-            "id": "b682bb5a0597d26bcf824598cd9cfa98",
-            "title": "Nonprofits need to use AI to listen, learn, and act: Anand Rajan, founder, Apurva.ai",
-            "description": "In a conversation with The Indian Express, Anand spoke about the need for building AI-centric tech products for the development sector",
-            "content": "Advertisement\nAnand was previously the chief platform advisor at EkStep Foundation, and has also worked with IBM, Covansys, Bank One Corporation and Hindustan Lever.\nHe holds an engineering degree from Anna University and an MBA from the Fisher Colle... [14900 chars]",
-            "url": "https://indianexpress.com/article/technology/tech-news-technology/apurva-ai-anand-rajan-digital-people-infrastructure-nonprofits-interview-11011666/",
-            "image": "https://images.indianexpress.com/2026/12/Anand-Rajan-Founder-Apurva.ai_.jpg",
-            "publishedAt": "2026-12-19T01:30:55Z",
+            "id": "12bd2610fe795255069e61a0af938742",
+            "title": "Christmas 2026: Is AI The New Santa's Little Helper This Christmas?",
+            "description": "From decoration to gifting ideas, explore how AI is giving Christmas a digital makeover",
+            "content": "Christmas preparations are similar to wrestling fairy lights until they knotted themselves and digging through a dusty box labelled “DECORATIONS (MAYBE?)”. Now you type a few words and get a winter-wonderland tree, an outfit that says festive chic, a... [4881 chars]",
+            "url": "https://www.freepressjournal.in/lifestyle/christmas-2026-is-ai-the-new-santas-little-helper-this-christmas",
+            "image": "https://media.assettype.com/freepressjournal/2026-12-18/xckg9txe/Bheja-fry-lead-pic-1-dec-20.png",
+            "publishedAt": "2026-12-20T01:50:00Z",
             "lang": "en",
             "source": {
-                "id": "6a3aad3dbb44ac873f72b594aaea22c4",
-                "name": "The Indian Express",
-                "url": "https://indianexpress.com",
+                "id": "7eeaf9a839918543cc708f2d331c3be4",
+                "name": "Free Press Journal",
+                "url": "https://www.freepressjournal.in",
                 "country": "in"
             }
         },
         {
-            "id": "afe871d5a0b500229ee50e5a410c3209",
-            "title": "Your next conversation with AI could be silent",
-            "description": "Companies are dreaming up new ways of talking to AI, but do we need them?",
-            "content": "Researchers at ETH Zurich have designed a tiny sensor that attaches to a molar to recognise silent, inconspicuous speech. The sensor transmits the input to a smartphone app, which uses AI to translate the speech into commands. Not a word is said alou... [4886 chars]",
-            "url": "https://www.livemint.com/ai/your-next-conversation-with-ai-could-be-silent-11797473675725.html",
-            "image": "https://www.livemint.com/lm-img/img/2026/12/17/1600x900/logo/1000150368_1797474510498_HKjy_1797474519658_YCjd_0833f7bf-55b7-4a43-8463-5eb78011c0e9_CLfM.png",
-            "publishedAt": "2026-12-19T01:30:42Z",
+            "id": "a3a47252779300fca5cdfcf6bfa3396d",
+            "title": "FAA officials push for AI to take over some air traffic controller duties",
+            "description": "The FAA is looking into using artificial intelligence to take over some of the jobs done by human air traffic controllers.",
+            "content": "(CNN) - The FAA is looking into using artificial intelligence to take over some of the jobs done by human air traffic controllers.\nOfficials in the agency are pushing for AI to start taking over some of those jobs.\nDuring a recently held meeting, the... [464 chars]",
+            "url": "https://www.live5news.com/2026/12/20/faa-officials-push-ai-take-over-some-air-traffic-controller-duties/",
+            "image": "https://gray-wcsc-prod.gtv-cdn.com/resizer/v2/5Z3Z2FIR6RBXRDMWLAPTSICA7Y.jpg?auth=7eadd9b9ea91419bb3fa5ba9327d90099ec9bf58dc6149af7291245f8e27978b&width=1200&height=600&smart=true",
+            "publishedAt": "2026-12-20T01:40:39Z",
+            "lang": "en",
+            "source": {
+                "id": "e7b4d14003cc89c64a689f1c38723ef5",
+                "name": "Live 5 News WCSC",
+                "url": "https://www.live5news.com",
+                "country": "us"
+            }
+        },
+        {
+            "id": "94ec3698c17a656288bd1f69a7b327dd",
+            "title": "FAA officials push for AI to take over some air traffic controller duties",
+            "description": "The FAA is looking into using artificial intelligence to take over some of the jobs done by human air traffic controllers.",
+            "content": "(CNN) - The FAA is looking into using artificial intelligence to take over some of the jobs done by human air traffic controllers.\nOfficials in the agency are pushing for AI to start taking over some of those jobs.\nDuring a recently held meeting, the... [464 chars]",
+            "url": "https://www.wistv.com/2026/12/20/faa-officials-push-ai-take-over-some-air-traffic-controller-duties/",
+            "image": "https://gray-wistv-prod.gtv-cdn.com/resizer/v2/5Z3Z2FIR6RBXRDMWLAPTSICA7Y.jpg?auth=7eadd9b9ea91419bb3fa5ba9327d90099ec9bf58dc6149af7291245f8e27978b&width=1200&height=600&smart=true",
+            "publishedAt": "2026-12-20T01:40:39Z",
+            "lang": "en",
+            "source": {
+                "id": "04c17c43a7507fac95fd9ba5d47715b5",
+                "name": "WIS10",
+                "url": "https://www.wistv.com",
+                "country": "us"
+            }
+        },
+        {
+            "id": "b7788c310b1064bf0745213d49f02209",
+            "title": "FAA officials push for AI to take over some air traffic controller duties",
+            "description": "The FAA is looking into using artificial intelligence to take over some of the jobs done by human air traffic controllers.",
+            "content": "(CNN) - The FAA is looking into using artificial intelligence to take over some of the jobs done by human air traffic controllers.\nOfficials in the agency are pushing for AI to start taking over some of those jobs.\nDuring a recently held meeting, the... [464 chars]",
+            "url": "https://www.weau.com/2026/12/20/faa-officials-push-ai-take-over-some-air-traffic-controller-duties/",
+            "image": "https://gray-weau-prod.gtv-cdn.com/resizer/v2/5Z3Z2FIR6RBXRDMWLAPTSICA7Y.jpg?auth=7eadd9b9ea91419bb3fa5ba9327d90099ec9bf58dc6149af7291245f8e27978b&width=1200&height=600&smart=true",
+            "publishedAt": "2026-12-20T01:40:39Z",
+            "lang": "en",
+            "source": {
+                "id": "3f09ae62ee37a33ab191a698fec83f4b",
+                "name": "WEAU",
+                "url": "https://www.weau.com",
+                "country": "us"
+            }
+        },
+        {
+            "id": "1c506151760becf26480ee1ed552e76f",
+            "title": "Sidhu Moosewala's 'Phantom Ferrari' Released After Legal Dispute Resolved; Father Says Video Not AI-Generated",
+            "description": "Sidhu Moosewala's 15th posthumous song 'Phantom Ferrari' was released on Saturday after his father Balkaur Singh, said that the legal dispute with Saga Music was resolved and the video is not AI-generated.",
+            "content": "Amritsar: The legal dispute over the late singer Sidhu Moosewala's 15th posthumous song 'Phantom Ferrari' has been resolved, and the track was released on Saturday.\nSidhu's father Balkaur Singh shared a note on his Instagram handle sharing that legal... [2330 chars]",
+            "url": "https://www.republicworld.com/entertainment/sidhu-moosewala-s-phantom-ferrari-released-after-legal-dispute-resolved-father-says-video-not-ai-generated-2026-12-20-143719",
+            "image": "https://img.republicworld.com/all_images/new-sidhu-moosewala-songs-released-on-slain-singer-s-birth-anniversary-1749630294415-16_9.webp",
+            "publishedAt": "2026-12-20T01:36:10Z",
+            "lang": "en",
+            "source": {
+                "id": "e479ce8332aab31d8bac6ba9584cedbb",
+                "name": "Republic World",
+                "url": "https://www.republicworld.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "55d20481684dbe9318b73ed45d80030e",
+            "title": "Police probe AI image of cyclists in Singapore",
+            "description": "Police probe suspected AI-generated protest image of cyclists in Tanah Merah Coast Road, Singapore Read more at straitstimes.com.",
+            "content": "SINGAPORE – The police are investigating a social media post showing what is believed to be an AI-generated image of cyclists holding protest placards in Tanah Merah Coast Road.\nIn response to media queries on Dec 20, the police confirmed that a repo... [2038 chars]",
+            "url": "https://www.straitstimes.com/singapore/police-probe-suspected-ai-generated-image-of-cyclists-protesting-in-tanah-merah-coast-road",
+            "image": "https://cassette.sphdigital.com.sg/image/straitstimes/301cb00a900f3e4025e1038d20b054254a00859af925a20cb856d6d1d875537e?t=og",
+            "publishedAt": "2026-12-20T01:35:00Z",
+            "lang": "en",
+            "source": {
+                "id": "72bbcd9c095a3d51c97cdda7a97dba31",
+                "name": "The Straits Times",
+                "url": "https://www.straitstimes.com",
+                "country": "sg"
+            }
+        },
+        {
+            "id": "0cb3d3c721de54c45e4ff7a1d8761cf7",
+            "title": "'Only built the cherry on top': Former employee questions Nadella's 11-member Copilot Cowork team",
+            "description": "Microsoft CEO Satya Nadella's praise for an 11-member Copilot Cowork team has sparked debate over its role in building the AI product, with former employees highlighting the contributions of Anthropic's models and GitHub's technology.",
+            "content": "Microsoft CEO Satya Nadella has repeatedly highlighted the company's 11-member Copilot Cowork team as an example of how small, highly empowered groups can deliver products using artificial intelligence (AI). However, the claim has triggered a debate ... [4157 chars]",
+            "url": "https://www.livemint.com/companies/news/only-built-the-cherry-on-top-former-employee-questions-nadellas-11-member-copilot-cowork-team-11797729770128.html",
+            "image": "https://www.livemint.com/lm-img/img/2026/12/20/1600x900/logo/Satya_Nadella_Copilot_1797730328960_9RyP_1797730333704_Eezi_337c5516-3be8-4aeb-8ad8-ae25cfefb25f_vlHw.png",
+            "publishedAt": "2026-12-20T01:34:27Z",
             "lang": "en",
             "source": {
                 "id": "3bd4bd306c42647825fa42989624c036",
@@ -39,29 +119,13 @@
             }
         },
         {
-            "id": "7436dba349a306ee1e95cd197207247a",
-            "title": "AI Tool of the Week: this Gemini tool turns work briefings into comics",
-            "description": "Gemini Notebook turns source material into multi-panel comics, helping teams explain complex policies and briefings in a visual format that is easier to read and share.",
-            "content": "What problem does it solve?\nEvery HR or strategy lead knows this problem. A policy change or risk briefing needs to reach employees, but the people who need the information most may never read the memo. The document is clear, the instructions are imp... [1591 chars]",
-            "url": "https://www.livemint.com/ai/ai-tool-of-the-week-this-gemini-tool-turns-work-briefings-into-comics-11797484764258.html",
-            "image": "https://www.livemint.com/lm-img/img/2026/12/17/1600x900/logo/pexels-photo-12113866_1797486391583_NoVb_1797486398138_z6p1_f20afcee-b31b-42cf-ad9f-8111e6dd8aad_6m5t.jpeg",
-            "publishedAt": "2026-12-19T01:30:22Z",
-            "lang": "en",
-            "source": {
-                "id": "3bd4bd306c42647825fa42989624c036",
-                "name": "Livemint",
-                "url": "https://www.livemint.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "2faafaaf1c7ab71a9521c6bb5cadfa16",
-            "title": "Human-elephant conflicts have affected 9.9% of Wayanad, says study",
-            "description": "AI study shows 9.9% of Wayanad faces highest human-wildlife conflict risk, with elephants in the east and diverse hotspots across species.",
-            "content": "An AI-based study on human-wildlife conflicts in Wayanad has found that 9.9% of the district’s geographical area faced the highest risk for conflicts with elephants.\nWhile the elephant-related risks were concentrated mainly in eastern Wayanad, wild b... [1796 chars]",
-            "url": "https://www.thehindu.com/news/national/kerala/human-elephant-conflicts-have-affected-99-of-wayanad-says-study/article71831789.ece",
-            "image": "https://th-i.thgim.com/public/incoming/kfj57u/article71832763.ece/alternates/LANDSCAPE_1200/Forest-DepartmeG53GPQVFG.3.jpg.jpg",
-            "publishedAt": "2026-12-19T01:30:00Z",
+            "id": "c5a3e3c06b33b83b0150a41a72b72251",
+            "title": "Little KITEs students turn coding skills into tools for elderly care",
+            "description": "Little KITEs students convert coding into low-cost AI-robotics tools for elderly care, including smart rooms, alarms, and caregiver alerts.",
+            "content": "Turning coding lessons into solutions for everyday problems, 1,603 students are taking part in the 2026 sub-district camps of Little KITEs across the district. The students will develop low-cost devices using artificial intelligence (AI) and robotics... [1512 chars]",
+            "url": "https://www.thehindu.com/news/national/kerala/little-kites-students-turn-coding-skills-into-tools-for-elderly-care/article71835302.ece",
+            "image": "https://th-i.thgim.com/public/news/national/kerala/smvu4c/article71835261.ece/alternates/LANDSCAPE_1200/4.LK%20Sub%20Distric%20Camp_GMHS%20Karippole-1.jpeg",
+            "publishedAt": "2026-12-20T01:30:00Z",
             "lang": "en",
             "source": {
                 "id": "b33a42ef1c098421f66aad47a76d6a3c",
@@ -71,99 +135,35 @@
             }
         },
         {
-            "id": "46a4cc501683db0c3db6623c22e7fcdb",
-            "title": "Global Funds Bet On 'New India' In Search Of Growth Beyond AI",
-            "description": "Precision-engineering firms, quick-commerce platforms and auto-parts makers expanding into aerospace are attracting foreign money as investors seek faster-growing corners of the $5.6 trillion market.",
-            "content": "For years, global investors bought into India's growth story through software exporters, banks and consumer staples makers. Now, a different set of companies is gaining prominence in their portfolios.\nPrecision-engineering firms, quick-commerce platf... [4154 chars]",
-            "url": "https://www.ndtvprofit.com/markets/global-funds-bet-on-new-india-in-search-of-growth-beyond-ai-12485491",
-            "image": "https://c.ndtvimg.com/2026-12/a4ed39l8g_x_625x300_19_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-            "publishedAt": "2026-12-19T01:24:21Z",
+            "id": "984a188db1d7320cab232d12bb871838",
+            "title": "Game over: Can video games like Tetris be used to stop AI hacks?",
+            "description": "Cybersecurity researchers have found that artificial intelligence agents tasked with identifying security vulnerabilities can be diverted from their assignments by video games, potentially giving defenders more time to detect and respond to cyber threats.",
+            "content": "WASHINGTON: Cybersecurity researchers have found that artificial intelligence agents tasked with identifying security vulnerabilities can be diverted from their assignments by video games, potentially giving defenders more time to detect and respond ... [2259 chars]",
+            "url": "https://www.thestar.com.my/tech/tech-news/2026/12/20/game-over-can-video-games-like-tetris-be-used-to-stop-aihacks",
+            "image": "https://apicms.thestar.com.my/uploads/images/2026/12/18/4268246.jpg",
+            "publishedAt": "2026-12-20T01:00:00Z",
             "lang": "en",
             "source": {
-                "id": "73aabc646bff1356a46223f250cc6b52",
-                "name": "NDTV Profit",
-                "url": "https://www.ndtvprofit.com",
+                "id": "1e30d944d63d9090db5a2c2e28a8772f",
+                "name": "The Star",
+                "url": "https://www.thestar.com.my",
+                "country": "my"
+            }
+        },
+        {
+            "id": "f75be7f04260d01b9949baca93b24512",
+            "title": "Your AI assistant could be your company's next security nightmare",
+            "description": "Personal AI agents that can access work emails, messaging apps and financial accounts are emerging as a new cybersecurity risk for companies, with CISOs worried that convenience is expanding the number of ways attackers can reach sensitive systems. Security experts warn that autonomous agents with broad permissions could become a new form of insider risk, especially as organisations struggle to distinguish legitimate agent activity from human actions.",
+            "content": "Synopsis\nPersonal AI agents that can access work emails, messaging apps and financial accounts are emerging as a new cybersecurity risk for companies, with CISOs worried that convenience is expanding the number of ways attackers can reach sensitive s... [4616 chars]",
+            "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/your-ai-assistant-could-be-your-companys-next-security-nightmare/articleshow/136887740.cms",
+            "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-77034,resizemode-75,msid-136887740/news/company/corporate-trends/your-ai-assistant-could-be-your-companys-next-security-nightmare.jpg",
+            "publishedAt": "2026-12-20T00:42:25Z",
+            "lang": "en",
+            "source": {
+                "id": "5464668c1f0466950a0b2fab5249ec6c",
+                "name": "The Economic Times",
+                "url": "https://economictimes.indiatimes.com",
                 "country": "in"
-            }
-        },
-        {
-            "id": "f8b17bb678dddf1f62a3ef95c2279f1c",
-            "title": "How Much Compute Do AI Labs Spend On Training vs. Inference? Morgan Stanley Does The Math, Finds Google Is Anthropic's Landlord",
-            "description": "...they can't do both at once... How the labs split the two is probably the most important number in the industry, and almost nobody publishes it...",
-            "content": "Every AI company has the same problem: a gigawatt can train the next model or it can serve the current one, but it can't do both at once. How the labs split the two is probably the most important number in the industry, yet almost nobody does any ana... [432 chars]",
-            "url": "https://www.zerohedge.com/markets/how-much-compute-do-ai-labs-spend-training-vs-inference-morgan-stanley-does-math-finds",
-            "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/MS%20Nowak%20Dec17%20Ex2%20-%20Share%20of%20year-end%20capacity%20training%20vs%20inference%20-%202026-12-17.png",
-            "publishedAt": "2026-12-19T01:15:00Z",
-            "lang": "en",
-            "source": {
-                "id": "26f1ac0f127e346707d5f2a114f4ceaf",
-                "name": "ZeroHedge",
-                "url": "https://www.zerohedge.com",
-                "country": "us"
-            }
-        },
-        {
-            "id": "56a53326bc3056499251a1109201cbd9",
-            "title": "Whistleblower Alleges FAA AI Tool Jeopardizes Flight Safety",
-            "description": "The US Transportation Department and the FAA announced last month that they were rolling out the SMART tool nationwide after an initial trial run in the Washington area.",
-            "content": "The Federal Aviation Administration's rapid rollout of a new artificial intelligence tool designed to reduce flight delays is creating confusion among air traffic controllers and putting the safety of the flying public at risk, a whistleblower allege... [3065 chars]",
-            "url": "https://www.ndtvprofit.com/business/whistleblower-alleges-faa-ai-tool-jeopardizes-flight-safety-12485477",
-            "image": "https://c.ndtvimg.com/2026-12/mziiybjub_c_625x300_19_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-            "publishedAt": "2026-12-19T01:08:42Z",
-            "lang": "en",
-            "source": {
-                "id": "73aabc646bff1356a46223f250cc6b52",
-                "name": "NDTV Profit",
-                "url": "https://www.ndtvprofit.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "548d56543492cdd3a235bd6fd2514838",
-            "title": "Muse will soon help Meta’s advertising business.",
-            "description": "Next year, Meta’s Muse will start sharing a “summary of users’ interests and shopping preferences with Facebook and Instagram” as part of a new “Interests” feature, Axios reports. The feature will be toggled on by default for new Muse users who also have other Meta products tied to their account.\nMeta doesn’t currently have plans for ads directly in Muse, Meta exec Vishal Shah told Axios.\n[Link: Meta's AI ambitions circle back to advertising | https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy | Axios]",
-            "content": "J\nExternal Link\nMuse will soon help Meta’s advertising business.\nNext year, Meta’s Muse will start sharing a “summary of users’ interests and shopping preferences with Facebook and Instagram” as part of a new “Interests” feature, Axios reports. The f... [826 chars]",
-            "url": "https://www.theverge.com/tech/1059835/muse-will-soon-help-metas-advertising-business",
-            "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-placeholder_f212b3.png?quality=90&strip=all&crop=0,0.13712291199202,100,99.725754176016",
-            "publishedAt": "2026-12-19T01:07:40Z",
-            "lang": "en",
-            "source": {
-                "id": "cb749b89c7dc92dc2d517a49bb9a43ab",
-                "name": "The Verge",
-                "url": "https://www.theverge.com",
-                "country": "us"
-            }
-        },
-        {
-            "id": "735781150dadfb407e49f6aeb3928ef8",
-            "title": "‘Really Unity’: Trump Brings Feuding Lutnick And Bessent Together Over Nvidia China Chip Controversy",
-            "description": "President Trump convened a private meeting at Mar-a-Lago on December 18 with Commerce Secretary Howard Lutnick and Treasury Secretary Scott Bessent to address tensions regarding Nvidia's AI chips potentially reaching China. , US News, Times Now",
-            "content": "Trump, who was joined by White House Chief of Staff Stephen Miller during the meeting, told reporters that the discussions had resulted in “unity” between the two officials. (File Image)\nUS President Donald Trump brought Commerce Secretary Howard Lut... [3019 chars]",
-            "url": "https://www.timesnownews.com/world/us/us-news/really-unity-trump-brings-feuding-lutnick-and-bessent-together-over-nvidia-china-chip-controversy-article-156696138",
-            "image": "https://images.timesnownews.com/thumb/msid-156696154,thumbsize-1481749,width-1280,height-720,resizemode-75/156696154.jpg",
-            "publishedAt": "2026-12-19T01:01:29Z",
-            "lang": "en",
-            "source": {
-                "id": "d708b971b2f5b1049778dcf0e6f9ef3e",
-                "name": "Times Now",
-                "url": "https://www.timesnownews.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "2c013219adad9095bb782fbcc1477e93",
-            "title": "The Christmas favourites losing their place in Australians' festive plans",
-            "description": "Cost of living pressures and AI are shaping the way Australians shop for Christmas.",
-            "content": "Key Points\nA Monash University report gathered data from a nationally representative group of 1,000 shoppers.\nSecondhand and handmade gifts were on the rise, while buying new gifts was down.\nPutting up a Christmas tree and buying new gifts for family... [4058 chars]",
-            "url": "https://www.sbs.com.au/news/article/the-christmas-favourites-losing-their-place-in-australians-festive-plans/56k7yobh9",
-            "image": "https://assets.sbs.com.au/dims4/default/bdb70be/2147483647/strip/true/crop/5230x2942+0+273/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F9a%2F60%2F5f3b91e74af398eb041445084378%2F20201225001510444216-original.jpg",
-            "publishedAt": "2026-12-19T01:00:52Z",
-            "lang": "en",
-            "source": {
-                "id": "94466d37d8c67a438250646866df36df",
-                "name": "SBS Australia",
-                "url": "https://www.sbs.com.au",
-                "country": "au"
             }
         }
     ]
