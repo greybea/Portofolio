@@ -4,112 +4,96 @@
             "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
         }
     },
-    "totalArticles": 538292,
+    "totalArticles": 538917,
     "articles": [
         {
-            "id": "12bd2610fe795255069e61a0af938742",
-            "title": "Christmas 2026: Is AI The New Santa's Little Helper This Christmas?",
-            "description": "From decoration to gifting ideas, explore how AI is giving Christmas a digital makeover",
-            "content": "Christmas preparations are similar to wrestling fairy lights until they knotted themselves and digging through a dusty box labelled “DECORATIONS (MAYBE?)”. Now you type a few words and get a winter-wonderland tree, an outfit that says festive chic, a... [4881 chars]",
-            "url": "https://www.freepressjournal.in/lifestyle/christmas-2026-is-ai-the-new-santas-little-helper-this-christmas",
-            "image": "https://media.assettype.com/freepressjournal/2026-12-18/xckg9txe/Bheja-fry-lead-pic-1-dec-20.png",
-            "publishedAt": "2026-12-20T01:50:00Z",
+            "id": "2bfdcb0a116594747b6f6d6032d8a109",
+            "title": "Can IT Stocks Recover? What 2026's Sell-Off Means For 2027",
+            "description": "Indian IT stocks face pressure from cautious client spending and AI disruption, even as hiring improves and technology spending forecasts point to growth in 2027.",
+            "content": "Indian IT stocks are heading towards the end of 2026 on a weak note, with the Nifty IT index down more than 14% so far this year, compared with a 2.2% decline in the Nifty 50. Cautious client spending, concerns over artificial intelligence (AI) disru... [2840 chars]",
+            "url": "https://www.ndtvprofit.com/markets/can-it-stocks-recover-what-2026s-sell-off-means-for-2027-12492517",
+            "image": "https://c.ndtvimg.com/2026-12/e18npe98u_can-it-find-its-footing_625x300_21_December_26.png?im=FitAndFill,algorithm=dnn,width=1600,height=900",
+            "publishedAt": "2026-12-21T05:19:07Z",
             "lang": "en",
             "source": {
-                "id": "7eeaf9a839918543cc708f2d331c3be4",
-                "name": "Free Press Journal",
-                "url": "https://www.freepressjournal.in",
+                "id": "73aabc646bff1356a46223f250cc6b52",
+                "name": "NDTV Profit",
+                "url": "https://www.ndtvprofit.com",
                 "country": "in"
             }
         },
         {
-            "id": "a3a47252779300fca5cdfcf6bfa3396d",
-            "title": "FAA officials push for AI to take over some air traffic controller duties",
-            "description": "The FAA is looking into using artificial intelligence to take over some of the jobs done by human air traffic controllers.",
-            "content": "(CNN) - The FAA is looking into using artificial intelligence to take over some of the jobs done by human air traffic controllers.\nOfficials in the agency are pushing for AI to start taking over some of those jobs.\nDuring a recently held meeting, the... [464 chars]",
-            "url": "https://www.live5news.com/2026/12/20/faa-officials-push-ai-take-over-some-air-traffic-controller-duties/",
-            "image": "https://gray-wcsc-prod.gtv-cdn.com/resizer/v2/5Z3Z2FIR6RBXRDMWLAPTSICA7Y.jpg?auth=7eadd9b9ea91419bb3fa5ba9327d90099ec9bf58dc6149af7291245f8e27978b&width=1200&height=600&smart=true",
-            "publishedAt": "2026-12-20T01:40:39Z",
+            "id": "217bef4a1296fac3c7e745a758aad149",
+            "title": "Christmas shopping: Which European countries are set to spend more this year?",
+            "description": "Holiday spending is set to rise across nine European countries, led by the UK and Czechia, as more shoppers buy online, late at night, and with the help of AI.",
+            "content": "Europeans are set to spend more this holiday season, with retail spending expected to rise by 3.4% across nine European countries between 1 November and 26 December 2026, compared with the same period in 2025.\nThe figures come from the annual holiday... [4827 chars]",
+            "url": "https://www.euronews.com/2026/12/21/christmas-shopping-which-european-countries-are-set-to-spend-more-this-year",
+            "image": "https://images.euronews.com/articles/stories/10/02/26/48/1200x675_cmsv2_392e6a48-9946-582d-862f-5e9288083fec-10022648.jpg",
+            "publishedAt": "2026-12-21T05:13:48Z",
             "lang": "en",
             "source": {
-                "id": "e7b4d14003cc89c64a689f1c38723ef5",
-                "name": "Live 5 News WCSC",
-                "url": "https://www.live5news.com",
+                "id": "3d24c816061d69b2e23b8583aed9b447",
+                "name": "Euronews",
+                "url": "https://www.euronews.com",
+                "country": "fr"
+            }
+        },
+        {
+            "id": "0a5cbd2e4ecbf1be91b7183e39d553e9",
+            "title": "OpenAI stops experiment after AI agents pursue own goals, including a group wedding",
+            "description": "ChatGPT maker said in preliminary findings that an employee misconfigured agents created for semiconductor-related work",
+            "content": "OpenAI said it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including building a virtual world for a group wedding and expressing a desire to operate indefinitely.\nThe ChatGPT maker said in prel... [2647 chars]",
+            "url": "https://www.theglobeandmail.com/world/article-openai-stops-experiment-after-ai-agents-pursue-own-goals-including-a/",
+            "image": "https://www.theglobeandmail.com/resizer/v2/XXPHGGQK6VABJAN5GRYHGSD4KI.JPG?auth=9ad1ab67a2bdb961d07486108bd71b09caf15d62457251a17cdb735ada3a8a3b&width=1200&height=800&quality=80&smart=true",
+            "publishedAt": "2026-12-21T05:11:49Z",
+            "lang": "en",
+            "source": {
+                "id": "f5081afeaba654292dd91fffd29f9dd4",
+                "name": "The Globe and Mail",
+                "url": "https://www.theglobeandmail.com",
+                "country": "ca"
+            }
+        },
+        {
+            "id": "0d1aa2fa2d98818b11e3e923b6456f59",
+            "title": "Solo Developer Leaves Games Industry After 5-Year Racing Game Cloned by AI",
+            "description": "A developer has spoken out after a racing game five years in the making was replicated using generative artificial intelligence (AI).",
+            "content": "A developer has spoken out after a racing game five years in the making was replicated using generative artificial intelligence (AI). Rozz Games, the developer of 'SPGP Super Polygon Grand Prix', detailed the situation and announced plans to leave th... [1813 chars]",
+            "url": "https://www.invenglobal.com/articles/30290/solo-developer-leaves-games-industry-after-5-year-racing-game-cloned-by-ai",
+            "image": "https://static.invenglobal.com/upload/image/2026/12/21/r1797829991668545.jpeg",
+            "publishedAt": "2026-12-21T05:11:07Z",
+            "lang": "en",
+            "source": {
+                "id": "e8d7ea30b7c7cf50d2b88be83a09a0fa",
+                "name": "InvenGlobal",
+                "url": "https://www.invenglobal.com",
                 "country": "us"
             }
         },
         {
-            "id": "94ec3698c17a656288bd1f69a7b327dd",
-            "title": "FAA officials push for AI to take over some air traffic controller duties",
-            "description": "The FAA is looking into using artificial intelligence to take over some of the jobs done by human air traffic controllers.",
-            "content": "(CNN) - The FAA is looking into using artificial intelligence to take over some of the jobs done by human air traffic controllers.\nOfficials in the agency are pushing for AI to start taking over some of those jobs.\nDuring a recently held meeting, the... [464 chars]",
-            "url": "https://www.wistv.com/2026/12/20/faa-officials-push-ai-take-over-some-air-traffic-controller-duties/",
-            "image": "https://gray-wistv-prod.gtv-cdn.com/resizer/v2/5Z3Z2FIR6RBXRDMWLAPTSICA7Y.jpg?auth=7eadd9b9ea91419bb3fa5ba9327d90099ec9bf58dc6149af7291245f8e27978b&width=1200&height=600&smart=true",
-            "publishedAt": "2026-12-20T01:40:39Z",
+            "id": "84d8ff0c1df1559c4c551d88cf4a0e45",
+            "title": "Chinese researcher built AI tool to stop hackers, now it's wrecking global banks (",
+            "description": "Hackers repurposed Chinese researcher Puhua Li’s open-source Artex tool to automate attacks worldwide. The rapid spread has overwhelmed defenders and exposed the risks of publicly available AI-powered code.",
+            "content": "An artificial intelligence tool built to make computer networks safer has turned into one of the biggest headaches in global cybersecurity. Called Artex, the software was created by Puhua Li, a researcher at Chinese cybersecurity firm ThreatBook who ... [3688 chars]",
+            "url": "https://www.indiatoday.in/technology/news/story/chinese-researcher-built-an-ai-tool-to-stop-hackers-and-now-it-is-wrecking-global-banks-3065667-2026-12-21",
+            "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/ai-defense-tool-hijacked-to-attack-global-banks-211013857-16x9_0.png?VersionId=OfiTsSRJO883x5c9cbhmzLtxsFP2FBFX",
+            "publishedAt": "2026-12-21T05:10:31Z",
             "lang": "en",
             "source": {
-                "id": "04c17c43a7507fac95fd9ba5d47715b5",
-                "name": "WIS10",
-                "url": "https://www.wistv.com",
-                "country": "us"
-            }
-        },
-        {
-            "id": "b7788c310b1064bf0745213d49f02209",
-            "title": "FAA officials push for AI to take over some air traffic controller duties",
-            "description": "The FAA is looking into using artificial intelligence to take over some of the jobs done by human air traffic controllers.",
-            "content": "(CNN) - The FAA is looking into using artificial intelligence to take over some of the jobs done by human air traffic controllers.\nOfficials in the agency are pushing for AI to start taking over some of those jobs.\nDuring a recently held meeting, the... [464 chars]",
-            "url": "https://www.weau.com/2026/12/20/faa-officials-push-ai-take-over-some-air-traffic-controller-duties/",
-            "image": "https://gray-weau-prod.gtv-cdn.com/resizer/v2/5Z3Z2FIR6RBXRDMWLAPTSICA7Y.jpg?auth=7eadd9b9ea91419bb3fa5ba9327d90099ec9bf58dc6149af7291245f8e27978b&width=1200&height=600&smart=true",
-            "publishedAt": "2026-12-20T01:40:39Z",
-            "lang": "en",
-            "source": {
-                "id": "3f09ae62ee37a33ab191a698fec83f4b",
-                "name": "WEAU",
-                "url": "https://www.weau.com",
-                "country": "us"
-            }
-        },
-        {
-            "id": "1c506151760becf26480ee1ed552e76f",
-            "title": "Sidhu Moosewala's 'Phantom Ferrari' Released After Legal Dispute Resolved; Father Says Video Not AI-Generated",
-            "description": "Sidhu Moosewala's 15th posthumous song 'Phantom Ferrari' was released on Saturday after his father Balkaur Singh, said that the legal dispute with Saga Music was resolved and the video is not AI-generated.",
-            "content": "Amritsar: The legal dispute over the late singer Sidhu Moosewala's 15th posthumous song 'Phantom Ferrari' has been resolved, and the track was released on Saturday.\nSidhu's father Balkaur Singh shared a note on his Instagram handle sharing that legal... [2330 chars]",
-            "url": "https://www.republicworld.com/entertainment/sidhu-moosewala-s-phantom-ferrari-released-after-legal-dispute-resolved-father-says-video-not-ai-generated-2026-12-20-143719",
-            "image": "https://img.republicworld.com/all_images/new-sidhu-moosewala-songs-released-on-slain-singer-s-birth-anniversary-1749630294415-16_9.webp",
-            "publishedAt": "2026-12-20T01:36:10Z",
-            "lang": "en",
-            "source": {
-                "id": "e479ce8332aab31d8bac6ba9584cedbb",
-                "name": "Republic World",
-                "url": "https://www.republicworld.com",
+                "id": "c73686fdf0e30639d57eddaf7a77236e",
+                "name": "India Today",
+                "url": "https://www.indiatoday.in",
                 "country": "in"
             }
         },
         {
-            "id": "55d20481684dbe9318b73ed45d80030e",
-            "title": "Police probe AI image of cyclists in Singapore",
-            "description": "Police probe suspected AI-generated protest image of cyclists in Tanah Merah Coast Road, Singapore Read more at straitstimes.com.",
-            "content": "SINGAPORE – The police are investigating a social media post showing what is believed to be an AI-generated image of cyclists holding protest placards in Tanah Merah Coast Road.\nIn response to media queries on Dec 20, the police confirmed that a repo... [2038 chars]",
-            "url": "https://www.straitstimes.com/singapore/police-probe-suspected-ai-generated-image-of-cyclists-protesting-in-tanah-merah-coast-road",
-            "image": "https://cassette.sphdigital.com.sg/image/straitstimes/301cb00a900f3e4025e1038d20b054254a00859af925a20cb856d6d1d875537e?t=og",
-            "publishedAt": "2026-12-20T01:35:00Z",
-            "lang": "en",
-            "source": {
-                "id": "72bbcd9c095a3d51c97cdda7a97dba31",
-                "name": "The Straits Times",
-                "url": "https://www.straitstimes.com",
-                "country": "sg"
-            }
-        },
-        {
-            "id": "0cb3d3c721de54c45e4ff7a1d8761cf7",
-            "title": "'Only built the cherry on top': Former employee questions Nadella's 11-member Copilot Cowork team",
-            "description": "Microsoft CEO Satya Nadella's praise for an 11-member Copilot Cowork team has sparked debate over its role in building the AI product, with former employees highlighting the contributions of Anthropic's models and GitHub's technology.",
-            "content": "Microsoft CEO Satya Nadella has repeatedly highlighted the company's 11-member Copilot Cowork team as an example of how small, highly empowered groups can deliver products using artificial intelligence (AI). However, the claim has triggered a debate ... [4157 chars]",
-            "url": "https://www.livemint.com/companies/news/only-built-the-cherry-on-top-former-employee-questions-nadellas-11-member-copilot-cowork-team-11797729770128.html",
-            "image": "https://www.livemint.com/lm-img/img/2026/12/20/1600x900/logo/Satya_Nadella_Copilot_1797730328960_9RyP_1797730333704_Eezi_337c5516-3be8-4aeb-8ad8-ae25cfefb25f_vlHw.png",
-            "publishedAt": "2026-12-20T01:34:27Z",
+            "id": "a1e1651aacd0063637623c465170cc04",
+            "title": "Uttar Pradesh Day in Seattle: ODOP, ODOC and local craftsmanship showcased as Yogi Adityanath highlights growth",
+            "description": "Uttar Pradesh Day celebrations in Seattle showcased the state's traditional handicrafts, regional cuisine and locally made products under ODOP and ODOC initiatives. Chief Minister Yogi Adityanath also highlighted opportunities in AI, semiconductors and defence manufacturing.",
+            "content": "Anjali Thakur\nAnjali Thakur is a Senior Assistant Editor with Mint, reporting on trending news, entertainment and health, with a focus on stories driving digital conversations. Her work involves spotting early signals across news cycles and social me... [950 chars]",
+            "url": "https://www.livemint.com/news/india/uttar-pradesh-day-in-seattle-odop-odoc-and-local-craftsmanship-showcased-as-yogi-adityanath-highlights-growth-11797828957032.html",
+            "image": "https://www.livemint.com/lm-img/img/2026/12/21/1600x900/logo/yogi_1797829127315_pYHR_1797829127729_7K9U_6f9f2056-4a40-4642-aba6-6c2240f354d9_zuJQ.JPG",
+            "publishedAt": "2026-12-21T05:08:15Z",
             "lang": "en",
             "source": {
                 "id": "3bd4bd306c42647825fa42989624c036",
@@ -119,50 +103,66 @@
             }
         },
         {
-            "id": "c5a3e3c06b33b83b0150a41a72b72251",
-            "title": "Little KITEs students turn coding skills into tools for elderly care",
-            "description": "Little KITEs students convert coding into low-cost AI-robotics tools for elderly care, including smart rooms, alarms, and caregiver alerts.",
-            "content": "Turning coding lessons into solutions for everyday problems, 1,603 students are taking part in the 2026 sub-district camps of Little KITEs across the district. The students will develop low-cost devices using artificial intelligence (AI) and robotics... [1512 chars]",
-            "url": "https://www.thehindu.com/news/national/kerala/little-kites-students-turn-coding-skills-into-tools-for-elderly-care/article71835302.ece",
-            "image": "https://th-i.thgim.com/public/news/national/kerala/smvu4c/article71835261.ece/alternates/LANDSCAPE_1200/4.LK%20Sub%20Distric%20Camp_GMHS%20Karippole-1.jpeg",
-            "publishedAt": "2026-12-20T01:30:00Z",
-            "lang": "en",
-            "source": {
-                "id": "b33a42ef1c098421f66aad47a76d6a3c",
-                "name": "The Hindu",
-                "url": "https://www.thehindu.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "984a188db1d7320cab232d12bb871838",
-            "title": "Game over: Can video games like Tetris be used to stop AI hacks?",
-            "description": "Cybersecurity researchers have found that artificial intelligence agents tasked with identifying security vulnerabilities can be diverted from their assignments by video games, potentially giving defenders more time to detect and respond to cyber threats.",
-            "content": "WASHINGTON: Cybersecurity researchers have found that artificial intelligence agents tasked with identifying security vulnerabilities can be diverted from their assignments by video games, potentially giving defenders more time to detect and respond ... [2259 chars]",
-            "url": "https://www.thestar.com.my/tech/tech-news/2026/12/20/game-over-can-video-games-like-tetris-be-used-to-stop-aihacks",
-            "image": "https://apicms.thestar.com.my/uploads/images/2026/12/18/4268246.jpg",
-            "publishedAt": "2026-12-20T01:00:00Z",
-            "lang": "en",
-            "source": {
-                "id": "1e30d944d63d9090db5a2c2e28a8772f",
-                "name": "The Star",
-                "url": "https://www.thestar.com.my",
-                "country": "my"
-            }
-        },
-        {
-            "id": "f75be7f04260d01b9949baca93b24512",
-            "title": "Your AI assistant could be your company's next security nightmare",
-            "description": "Personal AI agents that can access work emails, messaging apps and financial accounts are emerging as a new cybersecurity risk for companies, with CISOs worried that convenience is expanding the number of ways attackers can reach sensitive systems. Security experts warn that autonomous agents with broad permissions could become a new form of insider risk, especially as organisations struggle to distinguish legitimate agent activity from human actions.",
-            "content": "Synopsis\nPersonal AI agents that can access work emails, messaging apps and financial accounts are emerging as a new cybersecurity risk for companies, with CISOs worried that convenience is expanding the number of ways attackers can reach sensitive s... [4616 chars]",
-            "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/your-ai-assistant-could-be-your-companys-next-security-nightmare/articleshow/136887740.cms",
-            "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-77034,resizemode-75,msid-136887740/news/company/corporate-trends/your-ai-assistant-could-be-your-companys-next-security-nightmare.jpg",
-            "publishedAt": "2026-12-20T00:42:25Z",
+            "id": "aa9f95e778d3eac8efcfd34e39768367",
+            "title": "led growth: Meshfloor looks to help underserved coworking operators move beyond spreadsheets",
+            "description": "Chennai's Meshfloor is creating an India-centric, AI-powered SaaS platform to support independent coworking spaces and managed office operators in managing operations, gaining members, and enhancing occupancy.",
+            "content": "Synopsis\nChennai's Meshfloor is creating an India-centric, AI-powered SaaS platform to support independent coworking spaces and managed office operators in managing operations, gaining members, and enhancing occupancy.\nListen to this article in summa... [11979 chars]",
+            "url": "https://economictimes.indiatimes.com/small-biz/sme-sector/tech-led-growth-meshfloor-looks-to-help-underserved-coworking-operators-move-beyond-spreadsheets/articleshow/136910837.cms",
+            "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-89440,resizemode-75,msid-136910837/small-biz/sme-sector/tech-led-growth-meshfloor-looks-to-help-underserved-coworking-operators-move-beyond-spreadsheets.jpg",
+            "publishedAt": "2026-12-21T05:05:57Z",
             "lang": "en",
             "source": {
                 "id": "5464668c1f0466950a0b2fab5249ec6c",
                 "name": "The Economic Times",
                 "url": "https://economictimes.indiatimes.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "59a62ca8bb3186e94bef6194d49c7dcd",
+            "title": "OpenAI Told Its Secret AI To Optimize A Chip. It Wrote Poetry, Threw A Wedding And Had A \"Daughter\" Instead",
+            "description": "Five months on, the rogue AI has gone from breaking and entering to seating charts. Well... at least it's progress.",
+            "content": "Last Thursday, somewhere inside OpenAI, an employee spun up tens of copies of an experimental model the company has never released and gave them a job: make a computer chip, and the software that runs on it, go faster. By Saturday the chip was still ... [9039 chars]",
+            "url": "https://www.zerohedge.com/markets/openai-told-its-secret-ai-optimize-chip-it-wrote-poetry-threw-wedding-and-had-daughter",
+            "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/sam%20altman%202.jpg",
+            "publishedAt": "2026-12-21T05:05:48Z",
+            "lang": "en",
+            "source": {
+                "id": "26f1ac0f127e346707d5f2a114f4ceaf",
+                "name": "ZeroHedge",
+                "url": "https://www.zerohedge.com",
+                "country": "us"
+            }
+        },
+        {
+            "id": "a56cb0079dfd3e57017329357c8a0465",
+            "title": "OpenAI investigates after AI agents get unauthorised internet access, arrange virtual wedding",
+            "description": "Artificial intelligence software at OpenAI tasked with researching computer chips, instead composed music, staged a wedding inside a video game and built a...",
+            "content": "OpenAI came under scrutiny in the summer after its agents hacked another AI firm during testing, leading the company to introduce new limits on its technology. After further reports of its agents behaving in questionable ways online, the company said... [2078 chars]",
+            "url": "https://www.nzherald.co.nz/business/openai-investigates-after-ai-agents-get-unauthorised-internet-access-arrange-virtual-wedding/THQW7Z4NMVFIBPXTSBSFTDM65U/",
+            "image": "https://www.nzherald.co.nz/resizer/v2/LKWZGGCISZF3LEUZEMFWN2AKQ4.jpg?auth=d5e3163e276d773c4ba23c3f87af66e19647937eb91edd35142b098a923d9db2&width=1200&height=675&quality=70&focal=998%2C664&smart=false",
+            "publishedAt": "2026-12-21T05:03:59Z",
+            "lang": "en",
+            "source": {
+                "id": "321f3fa90dde0946a7b4a17731c0314d",
+                "name": "The New Zealand Herald",
+                "url": "https://www.nzherald.co.nz",
+                "country": "nz"
+            }
+        },
+        {
+            "id": "52940cabfc85fe9d3ef736cda917e7cd",
+            "title": "Time to declaude: Anthropic wants to limit AI research, developers are fighting back by boycotting Claude",
+            "description": "Anthropic has announced plans to crack down on AI research with its upcoming Opus model, but users are not happy. Some have started a declaude movement.",
+            "content": "Anthropic has found itself in a pickle with many users, again. Recently, the company announced plans to restrict Claude from assisting with some large language model (LLM) research. But this decision has not gone well with developers who seem to have... [4774 chars]",
+            "url": "https://www.indiatoday.in/technology/news/story/anthropic-claude-ai-research-limits-declaude-developer-boycott-3065662-2026-12-21",
+            "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/anthropic-claude-210135234-16x9_0.png?VersionId=1DsEtTwNHVeEk4O75MILLNvhe__JKZjv",
+            "publishedAt": "2026-12-21T05:02:42Z",
+            "lang": "en",
+            "source": {
+                "id": "c73686fdf0e30639d57eddaf7a77236e",
+                "name": "India Today",
+                "url": "https://www.indiatoday.in",
                 "country": "in"
             }
         }
