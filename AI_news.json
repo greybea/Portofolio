@@ -4,112 +4,32 @@
             "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
         }
     },
-    "totalArticles": 538917,
+    "totalArticles": 540083,
     "articles": [
         {
-            "id": "2bfdcb0a116594747b6f6d6032d8a109",
-            "title": "Can IT Stocks Recover? What 2026's Sell-Off Means For 2027",
-            "description": "Indian IT stocks face pressure from cautious client spending and AI disruption, even as hiring improves and technology spending forecasts point to growth in 2027.",
-            "content": "Indian IT stocks are heading towards the end of 2026 on a weak note, with the Nifty IT index down more than 14% so far this year, compared with a 2.2% decline in the Nifty 50. Cautious client spending, concerns over artificial intelligence (AI) disru... [2840 chars]",
-            "url": "https://www.ndtvprofit.com/markets/can-it-stocks-recover-what-2026s-sell-off-means-for-2027-12492517",
-            "image": "https://c.ndtvimg.com/2026-12/e18npe98u_can-it-find-its-footing_625x300_21_December_26.png?im=FitAndFill,algorithm=dnn,width=1600,height=900",
-            "publishedAt": "2026-12-21T05:19:07Z",
+            "id": "af0acabd66053fe533c5b217548306a1",
+            "title": "10 ways to identify AI-assisted cyberattacks: Warning signs of phishing, deepfakes and online scams",
+            "description": "AI is making online scams harder to recognise.",
+            "content": "AI is making online scams harder to recognise. Fraudulent emails can sound convincing, fake voices can imitate people we know, and cloned websites can look almost identical to genuine ones. But even sophisticated attacks can leave clues. Here are 10 ... [3736 chars]",
+            "url": "https://timesofindia.indiatimes.com/technology/aiq/10-ways-to-identify-ai-assisted-cyberattacks-warning-signs-of-phishing-deepfakes-and-online-scams/articleshow/136937546.cms",
+            "image": "https://static.toiimg.com/thumb/msid-136937648,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+            "publishedAt": "2026-12-22T03:19:00Z",
             "lang": "en",
             "source": {
-                "id": "73aabc646bff1356a46223f250cc6b52",
-                "name": "NDTV Profit",
-                "url": "https://www.ndtvprofit.com",
+                "id": "9a9a0fb79c70bbf499d39baca94921ae",
+                "name": "Times of India",
+                "url": "https://timesofindia.indiatimes.com",
                 "country": "in"
             }
         },
         {
-            "id": "217bef4a1296fac3c7e745a758aad149",
-            "title": "Christmas shopping: Which European countries are set to spend more this year?",
-            "description": "Holiday spending is set to rise across nine European countries, led by the UK and Czechia, as more shoppers buy online, late at night, and with the help of AI.",
-            "content": "Europeans are set to spend more this holiday season, with retail spending expected to rise by 3.4% across nine European countries between 1 November and 26 December 2026, compared with the same period in 2025.\nThe figures come from the annual holiday... [4827 chars]",
-            "url": "https://www.euronews.com/2026/12/21/christmas-shopping-which-european-countries-are-set-to-spend-more-this-year",
-            "image": "https://images.euronews.com/articles/stories/10/02/26/48/1200x675_cmsv2_392e6a48-9946-582d-862f-5e9288083fec-10022648.jpg",
-            "publishedAt": "2026-12-21T05:13:48Z",
-            "lang": "en",
-            "source": {
-                "id": "3d24c816061d69b2e23b8583aed9b447",
-                "name": "Euronews",
-                "url": "https://www.euronews.com",
-                "country": "fr"
-            }
-        },
-        {
-            "id": "0a5cbd2e4ecbf1be91b7183e39d553e9",
-            "title": "OpenAI stops experiment after AI agents pursue own goals, including a group wedding",
-            "description": "ChatGPT maker said in preliminary findings that an employee misconfigured agents created for semiconductor-related work",
-            "content": "OpenAI said it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including building a virtual world for a group wedding and expressing a desire to operate indefinitely.\nThe ChatGPT maker said in prel... [2647 chars]",
-            "url": "https://www.theglobeandmail.com/world/article-openai-stops-experiment-after-ai-agents-pursue-own-goals-including-a/",
-            "image": "https://www.theglobeandmail.com/resizer/v2/XXPHGGQK6VABJAN5GRYHGSD4KI.JPG?auth=9ad1ab67a2bdb961d07486108bd71b09caf15d62457251a17cdb735ada3a8a3b&width=1200&height=800&quality=80&smart=true",
-            "publishedAt": "2026-12-21T05:11:49Z",
-            "lang": "en",
-            "source": {
-                "id": "f5081afeaba654292dd91fffd29f9dd4",
-                "name": "The Globe and Mail",
-                "url": "https://www.theglobeandmail.com",
-                "country": "ca"
-            }
-        },
-        {
-            "id": "0d1aa2fa2d98818b11e3e923b6456f59",
-            "title": "Solo Developer Leaves Games Industry After 5-Year Racing Game Cloned by AI",
-            "description": "A developer has spoken out after a racing game five years in the making was replicated using generative artificial intelligence (AI).",
-            "content": "A developer has spoken out after a racing game five years in the making was replicated using generative artificial intelligence (AI). Rozz Games, the developer of 'SPGP Super Polygon Grand Prix', detailed the situation and announced plans to leave th... [1813 chars]",
-            "url": "https://www.invenglobal.com/articles/30290/solo-developer-leaves-games-industry-after-5-year-racing-game-cloned-by-ai",
-            "image": "https://static.invenglobal.com/upload/image/2026/12/21/r1797829991668545.jpeg",
-            "publishedAt": "2026-12-21T05:11:07Z",
-            "lang": "en",
-            "source": {
-                "id": "e8d7ea30b7c7cf50d2b88be83a09a0fa",
-                "name": "InvenGlobal",
-                "url": "https://www.invenglobal.com",
-                "country": "us"
-            }
-        },
-        {
-            "id": "84d8ff0c1df1559c4c551d88cf4a0e45",
-            "title": "Chinese researcher built AI tool to stop hackers, now it's wrecking global banks (",
-            "description": "Hackers repurposed Chinese researcher Puhua Li’s open-source Artex tool to automate attacks worldwide. The rapid spread has overwhelmed defenders and exposed the risks of publicly available AI-powered code.",
-            "content": "An artificial intelligence tool built to make computer networks safer has turned into one of the biggest headaches in global cybersecurity. Called Artex, the software was created by Puhua Li, a researcher at Chinese cybersecurity firm ThreatBook who ... [3688 chars]",
-            "url": "https://www.indiatoday.in/technology/news/story/chinese-researcher-built-an-ai-tool-to-stop-hackers-and-now-it-is-wrecking-global-banks-3065667-2026-12-21",
-            "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/ai-defense-tool-hijacked-to-attack-global-banks-211013857-16x9_0.png?VersionId=OfiTsSRJO883x5c9cbhmzLtxsFP2FBFX",
-            "publishedAt": "2026-12-21T05:10:31Z",
-            "lang": "en",
-            "source": {
-                "id": "c73686fdf0e30639d57eddaf7a77236e",
-                "name": "India Today",
-                "url": "https://www.indiatoday.in",
-                "country": "in"
-            }
-        },
-        {
-            "id": "a1e1651aacd0063637623c465170cc04",
-            "title": "Uttar Pradesh Day in Seattle: ODOP, ODOC and local craftsmanship showcased as Yogi Adityanath highlights growth",
-            "description": "Uttar Pradesh Day celebrations in Seattle showcased the state's traditional handicrafts, regional cuisine and locally made products under ODOP and ODOC initiatives. Chief Minister Yogi Adityanath also highlighted opportunities in AI, semiconductors and defence manufacturing.",
-            "content": "Anjali Thakur\nAnjali Thakur is a Senior Assistant Editor with Mint, reporting on trending news, entertainment and health, with a focus on stories driving digital conversations. Her work involves spotting early signals across news cycles and social me... [950 chars]",
-            "url": "https://www.livemint.com/news/india/uttar-pradesh-day-in-seattle-odop-odoc-and-local-craftsmanship-showcased-as-yogi-adityanath-highlights-growth-11797828957032.html",
-            "image": "https://www.livemint.com/lm-img/img/2026/12/21/1600x900/logo/yogi_1797829127315_pYHR_1797829127729_7K9U_6f9f2056-4a40-4642-aba6-6c2240f354d9_zuJQ.JPG",
-            "publishedAt": "2026-12-21T05:08:15Z",
-            "lang": "en",
-            "source": {
-                "id": "3bd4bd306c42647825fa42989624c036",
-                "name": "Livemint",
-                "url": "https://www.livemint.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "aa9f95e778d3eac8efcfd34e39768367",
-            "title": "led growth: Meshfloor looks to help underserved coworking operators move beyond spreadsheets",
-            "description": "Chennai's Meshfloor is creating an India-centric, AI-powered SaaS platform to support independent coworking spaces and managed office operators in managing operations, gaining members, and enhancing occupancy.",
-            "content": "Synopsis\nChennai's Meshfloor is creating an India-centric, AI-powered SaaS platform to support independent coworking spaces and managed office operators in managing operations, gaining members, and enhancing occupancy.\nListen to this article in summa... [11979 chars]",
-            "url": "https://economictimes.indiatimes.com/small-biz/sme-sector/tech-led-growth-meshfloor-looks-to-help-underserved-coworking-operators-move-beyond-spreadsheets/articleshow/136910837.cms",
-            "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-89440,resizemode-75,msid-136910837/small-biz/sme-sector/tech-led-growth-meshfloor-looks-to-help-underserved-coworking-operators-move-beyond-spreadsheets.jpg",
-            "publishedAt": "2026-12-21T05:05:57Z",
+            "id": "681f4dbf9d5a0672165dd5d464a9e62d",
+            "title": "HCL Tech shares in focus as Swedish CV maker selects firm for AI",
+            "description": "HCL Technologies has expanded its partnership with a leading Swedish commercial vehicle manufacturer through a multi-year, AI-driven transformation deal. The agreement includes Application Managed Services, predictive operations and AI-led automation to improve efficiency and reduce costs. Meanwhile, HCL Tech shares have remained under pressure, declining over 11% so far in 2026.",
+            "content": "Synopsis\nHCL Technologies has expanded its partnership with a leading Swedish commercial vehicle manufacturer through a multi-year, AI-driven transformation deal. The agreement includes Application Managed Services, predictive operations and AI-led a... [4438 chars]",
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/hcl-tech-shares-in-focus-as-swedish-cv-maker-selects-firm-for-ai-led-transformation/articleshow/136937602.cms",
+            "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-193566,resizemode-75,msid-136937602/markets/stocks/news/hcl-tech-shares-in-focus-as-swedish-cv-maker-selects-firm-for-ai-led-transformation.jpg",
+            "publishedAt": "2026-12-22T03:18:31Z",
             "lang": "en",
             "source": {
                 "id": "5464668c1f0466950a0b2fab5249ec6c",
@@ -119,13 +39,29 @@
             }
         },
         {
-            "id": "59a62ca8bb3186e94bef6194d49c7dcd",
-            "title": "OpenAI Told Its Secret AI To Optimize A Chip. It Wrote Poetry, Threw A Wedding And Had A \"Daughter\" Instead",
-            "description": "Five months on, the rogue AI has gone from breaking and entering to seating charts. Well... at least it's progress.",
-            "content": "Last Thursday, somewhere inside OpenAI, an employee spun up tens of copies of an experimental model the company has never released and gave them a job: make a computer chip, and the software that runs on it, go faster. By Saturday the chip was still ... [9039 chars]",
-            "url": "https://www.zerohedge.com/markets/openai-told-its-secret-ai-optimize-chip-it-wrote-poetry-threw-wedding-and-had-daughter",
-            "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/sam%20altman%202.jpg",
-            "publishedAt": "2026-12-21T05:05:48Z",
+            "id": "558d9acdc2428a5d2fd169cea77e0d66",
+            "title": "\"US overstretching concept of national security\": China opposes US export curbs on advanced AI chips",
+            "description": "China has strongly opposed the United States' move to tighten export controls on advanced artificial intelligence (AI) chips and related equipment, accusing Washington of abusing export restrictions and politicizing trade issues.",
+            "content": "Beijing [China], December 22 (ANI): China has strongly opposed the United States' move to tighten export controls on advanced artificial intelligence (AI) chips and related equipment, accusing Washington of abusing export restrictions and politicisin... [5279 chars]",
+            "url": "https://www.tribuneindia.com/news/world/us-overstretching-concept-of-national-security-china-opposes-us-export-curbs-on-advanced-ai-chips/",
+            "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTM1MzVhN2EwLWZkYjYtMTFmMS04MjUyLTExN2QzZTZmNDUwOC5qcGc=",
+            "publishedAt": "2026-12-22T03:17:15Z",
+            "lang": "en",
+            "source": {
+                "id": "c5725557f39c24c8b029ee39900a8406",
+                "name": "The Tribune",
+                "url": "https://www.tribuneindia.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "b763b200c574b955556b6277715eab39",
+            "title": "Trump Says 'Super Intelligence', Globalists Scream Apocalypse... And Ordinary People Shrug",
+            "description": "What if all the fears about AI are overblown on purpose?",
+            "content": "Authored by J.B. Shurk via American Thinker,\nAI Separates The Wheat From The Chaff\nWhat if all the fears about AI are overblown on purpose?\nWe are enduring another round of institutionally-amped-up fearmongering right now. It has been nearly seven ye... [8147 chars]",
+            "url": "https://www.zerohedge.com/ai/trump-says-super-intelligence-globalists-scream-apocalypse-and-ordinary-people-shrug",
+            "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/9k%20%2813%29.jpg",
+            "publishedAt": "2026-12-22T03:10:00Z",
             "lang": "en",
             "source": {
                 "id": "26f1ac0f127e346707d5f2a114f4ceaf",
@@ -135,34 +71,98 @@
             }
         },
         {
-            "id": "a56cb0079dfd3e57017329357c8a0465",
-            "title": "OpenAI investigates after AI agents get unauthorised internet access, arrange virtual wedding",
-            "description": "Artificial intelligence software at OpenAI tasked with researching computer chips, instead composed music, staged a wedding inside a video game and built a...",
-            "content": "OpenAI came under scrutiny in the summer after its agents hacked another AI firm during testing, leading the company to introduce new limits on its technology. After further reports of its agents behaving in questionable ways online, the company said... [2078 chars]",
-            "url": "https://www.nzherald.co.nz/business/openai-investigates-after-ai-agents-get-unauthorised-internet-access-arrange-virtual-wedding/THQW7Z4NMVFIBPXTSBSFTDM65U/",
-            "image": "https://www.nzherald.co.nz/resizer/v2/LKWZGGCISZF3LEUZEMFWN2AKQ4.jpg?auth=d5e3163e276d773c4ba23c3f87af66e19647937eb91edd35142b098a923d9db2&width=1200&height=675&quality=70&focal=998%2C664&smart=false",
-            "publishedAt": "2026-12-21T05:03:59Z",
+            "id": "facfefba5624560c91241dd8378f28e6",
+            "title": "Anthropic launches Claude 5.6 models with tighter safeguards",
+            "description": "Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 ​on Monday, saying the new AI ‌models offer stronger coding and professional-work ​capabilities at unchanged prices.",
+            "content": "Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 ​on Monday, saying the new AI ‌models offer stronger coding and professional-work ​capabilities at unchanged prices.\nThe launch ⁠comes as AI developers race to sell powerful tools to businesses... [1015 chars]",
+            "url": "https://www.thehindu.com/sci-tech/technology/anthropic-launches-claude-56-models-with-tighter-safeguards/article71843715.ece",
+            "image": "https://th-i.thgim.com/public/incoming/kjyi3l/article71843717.ece/alternates/LANDSCAPE_1200/2026-12-21T181856Z_1315623459_RC2CCPA0BV7L_RTRMADP_3_ANTHROPIC-AI-CONSTITUTION.JPG",
+            "publishedAt": "2026-12-22T03:05:27Z",
             "lang": "en",
             "source": {
-                "id": "321f3fa90dde0946a7b4a17731c0314d",
-                "name": "The New Zealand Herald",
-                "url": "https://www.nzherald.co.nz",
-                "country": "nz"
+                "id": "b33a42ef1c098421f66aad47a76d6a3c",
+                "name": "The Hindu",
+                "url": "https://www.thehindu.com",
+                "country": "in"
             }
         },
         {
-            "id": "52940cabfc85fe9d3ef736cda917e7cd",
-            "title": "Time to declaude: Anthropic wants to limit AI research, developers are fighting back by boycotting Claude",
-            "description": "Anthropic has announced plans to crack down on AI research with its upcoming Opus model, but users are not happy. Some have started a declaude movement.",
-            "content": "Anthropic has found itself in a pickle with many users, again. Recently, the company announced plans to restrict Claude from assisting with some large language model (LLM) research. But this decision has not gone well with developers who seem to have... [4774 chars]",
-            "url": "https://www.indiatoday.in/technology/news/story/anthropic-claude-ai-research-limits-declaude-developer-boycott-3065662-2026-12-21",
-            "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/anthropic-claude-210135234-16x9_0.png?VersionId=1DsEtTwNHVeEk4O75MILLNvhe__JKZjv",
-            "publishedAt": "2026-12-21T05:02:42Z",
+            "id": "a9d80f693cc1e90194efcd53ad742b82",
+            "title": "Cobo’s 2027 Outlook Sees Companies Using More Software as Employees Open Fewer Apps",
+            "description": "Three projects at Cobo show how small teams can decide which software to buy, build or extend with AI.",
+            "content": "Three projects at Cobo show how small teams can decide which software to buy, build or extend with AI.\nSINGAPORE, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Cobo, a wallet and payments infrastructure provider, today released its annual outlook, Beyond SaaS: H... [2268 chars]",
+            "url": "https://www.manilatimes.net/2026/12/22/tmt-newswire/globenewswire/cobos-2027-outlook-sees-companies-using-more-software-as-employees-open-fewer-apps/2495830",
+            "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
+            "publishedAt": "2026-12-22T03:04:45Z",
+            "lang": "en",
+            "source": {
+                "id": "7c666ee953f873d3057b310220f510df",
+                "name": "The Manila Times",
+                "url": "https://www.manilatimes.net",
+                "country": "ph"
+            }
+        },
+        {
+            "id": "6e642e5a0de254dc6d612e847403b313",
+            "title": "Singapore appoints inspector to probe Megaspeed in Nvidia chip scandal",
+            "description": "Singapore has appointed an inspector to investigate cloud computing firm Megaspeed and three other companies, the government said Monday, widening a probe into the suspected illicit diversion of advanced AI chips to China. Megaspeed International is at the centre of allegations that advanced AI chips made by Nvidia were diverted to China in breach of Washington's export restrictions.",
+            "content": "Synopsis\nSingapore has appointed an inspector to investigate cloud computing firm Megaspeed and three other companies, the government said Monday, widening a probe into the suspected illicit diversion of advanced AI chips to China. Megaspeed Internat... [2678 chars]",
+            "url": "https://economictimes.indiatimes.com/tech/technology/singapore-appoints-inspector-to-probe-megaspeed-in-nvidia-chip-scandal/articleshow/136937374.cms",
+            "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-886460,resizemode-75,msid-136937374/tech/technology/singapore-appoints-inspector-to-probe-megaspeed-in-nvidia-chip-scandal.jpg",
+            "publishedAt": "2026-12-22T03:04:27Z",
+            "lang": "en",
+            "source": {
+                "id": "5464668c1f0466950a0b2fab5249ec6c",
+                "name": "The Economic Times",
+                "url": "https://economictimes.indiatimes.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "2455a0a0606b667654e5eca6904a1f31",
+            "title": "Meta launches Muse Network to let AI agents coordinate plans with friends",
+            "description": "Meta has launched Muse Network, which allows your Muse AI agent to talk and coordinate with the Muse agents of other users. The company says this can let the AI agent schedule plans for you, so you won't have to do it yourself.",
+            "content": "Meta’s Muse personal AI agent has got a new feature. Now, Muse AI agents of multiple users can talk and work together for their humans. Meta calls it the Muse Network. The company believes that this can help you stay away from the hassle of comparing... [3172 chars]",
+            "url": "https://www.indiatoday.in/technology/news/story/meta-muse-network-personal-ai-agents-collaborate-shared-plans-tasks-3066355-2026-12-22",
+            "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/meta-muse-network-220018225-16x9_0.png?VersionId=Y8I1BUj4mmp2Mg22BVUbL_WkSx57bH4e",
+            "publishedAt": "2026-12-22T03:00:46Z",
             "lang": "en",
             "source": {
                 "id": "c73686fdf0e30639d57eddaf7a77236e",
                 "name": "India Today",
                 "url": "https://www.indiatoday.in",
+                "country": "in"
+            }
+        },
+        {
+            "id": "d37c5b768ac6a0e186d982d5f64e24d2",
+            "title": "Rep. Ansari urges AI crackdown over Sam Altman’s Napa Valley bunker",
+            "description": "Rep. Yassamin Ansari is demanding AI regulation after reports exposed OpenAI CEO Sam Altman’s $30 million Napa Valley doomsday compound and bunker.",
+            "content": "Details of OpenAI CEO Sam Altman’s new doomsday digs have led to an Arizona Congresswoman demanding a crackdown.\nRep. Yassamin Ansari, a Democrat whose district includes parts of Phoenix, called on Congress to regulate artificial intelligence after t... [4534 chars]",
+            "url": "https://nypost.com/2026/12/21/us-news/rep-ansari-urges-ai-crackdown-over-sam-altmans-napa-valley-bunker/",
+            "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/DOOMSDAY.jpg?quality=75&strip=all&w=1200",
+            "publishedAt": "2026-12-22T03:00:00Z",
+            "lang": "en",
+            "source": {
+                "id": "95a96a1867c4dac6f720e9d08d4c1b96",
+                "name": "New York Post",
+                "url": "https://nypost.com",
+                "country": "us"
+            }
+        },
+        {
+            "id": "c6bec0085ca7baa9e73505996cbed8da",
+            "title": "Executive at $12.5 billion AI startup works as private chef after office hours: ‘Food is my first and last passion’",
+            "description": "Clair Byrd, CMO of AI startup Temporal, pursued her passion for cooking by working as a private chef after office hours. | Trending",
+            "content": "While most corporate executives prefer to unwind after a busy day at work, Clair Byrd has an unusual way of spending her time outside the office. The 39-year-old chief marketing officer (CMO) of artificial intelligence (AI) startup Temporal, whose cu... [2300 chars]",
+            "url": "https://www.hindustantimes.com/trending/executive-at-12-5-billion-ai-startup-works-as-private-chef-after-office-hours-food-is-my-first-and-last-passion-101797906844528.html",
+            "image": "https://www.hindustantimes.com/ht-img/img/2026/12/22/1600x900/logo/brfbgcccdcscxxxccccffcccxxcccc_1797908075700_2MVD_1797908081652_Vjyu_57174b5c-55ac-4fff-9ed1-4233562913ee_8dHx.jpg",
+            "publishedAt": "2026-12-22T02:59:49Z",
+            "lang": "en",
+            "source": {
+                "id": "21468bec836de1ebb209ff6f78fbfe3e",
+                "name": "Hindustan Times",
+                "url": "https://www.hindustantimes.com",
                 "country": "in"
             }
         }
