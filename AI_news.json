@@ -4,48 +4,16 @@
             "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
         }
     },
-    "totalArticles": 540083,
+    "totalArticles": 541297,
     "articles": [
         {
-            "id": "af0acabd66053fe533c5b217548306a1",
-            "title": "10 ways to identify AI-assisted cyberattacks: Warning signs of phishing, deepfakes and online scams",
-            "description": "AI is making online scams harder to recognise.",
-            "content": "AI is making online scams harder to recognise. Fraudulent emails can sound convincing, fake voices can imitate people we know, and cloned websites can look almost identical to genuine ones. But even sophisticated attacks can leave clues. Here are 10 ... [3736 chars]",
-            "url": "https://timesofindia.indiatimes.com/technology/aiq/10-ways-to-identify-ai-assisted-cyberattacks-warning-signs-of-phishing-deepfakes-and-online-scams/articleshow/136937546.cms",
-            "image": "https://static.toiimg.com/thumb/msid-136937648,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-            "publishedAt": "2026-12-22T03:19:00Z",
-            "lang": "en",
-            "source": {
-                "id": "9a9a0fb79c70bbf499d39baca94921ae",
-                "name": "Times of India",
-                "url": "https://timesofindia.indiatimes.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "681f4dbf9d5a0672165dd5d464a9e62d",
-            "title": "HCL Tech shares in focus as Swedish CV maker selects firm for AI",
-            "description": "HCL Technologies has expanded its partnership with a leading Swedish commercial vehicle manufacturer through a multi-year, AI-driven transformation deal. The agreement includes Application Managed Services, predictive operations and AI-led automation to improve efficiency and reduce costs. Meanwhile, HCL Tech shares have remained under pressure, declining over 11% so far in 2026.",
-            "content": "Synopsis\nHCL Technologies has expanded its partnership with a leading Swedish commercial vehicle manufacturer through a multi-year, AI-driven transformation deal. The agreement includes Application Managed Services, predictive operations and AI-led a... [4438 chars]",
-            "url": "https://economictimes.indiatimes.com/markets/stocks/news/hcl-tech-shares-in-focus-as-swedish-cv-maker-selects-firm-for-ai-led-transformation/articleshow/136937602.cms",
-            "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-193566,resizemode-75,msid-136937602/markets/stocks/news/hcl-tech-shares-in-focus-as-swedish-cv-maker-selects-firm-for-ai-led-transformation.jpg",
-            "publishedAt": "2026-12-22T03:18:31Z",
-            "lang": "en",
-            "source": {
-                "id": "5464668c1f0466950a0b2fab5249ec6c",
-                "name": "The Economic Times",
-                "url": "https://economictimes.indiatimes.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "558d9acdc2428a5d2fd169cea77e0d66",
-            "title": "\"US overstretching concept of national security\": China opposes US export curbs on advanced AI chips",
-            "description": "China has strongly opposed the United States' move to tighten export controls on advanced artificial intelligence (AI) chips and related equipment, accusing Washington of abusing export restrictions and politicizing trade issues.",
-            "content": "Beijing [China], December 22 (ANI): China has strongly opposed the United States' move to tighten export controls on advanced artificial intelligence (AI) chips and related equipment, accusing Washington of abusing export restrictions and politicisin... [5279 chars]",
-            "url": "https://www.tribuneindia.com/news/world/us-overstretching-concept-of-national-security-china-opposes-us-export-curbs-on-advanced-ai-chips/",
-            "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTM1MzVhN2EwLWZkYjYtMTFmMS04MjUyLTExN2QzZTZmNDUwOC5qcGc=",
-            "publishedAt": "2026-12-22T03:17:15Z",
+            "id": "755b009e2388338dcdc8a1ebb3cc8879",
+            "title": "Taiwan chipmakers to comply with tighter US export controls on advanced AI chips: Ministry",
+            "description": "Taiwan’s Ministry of Economic Affairs (MOEA) said the country’s semiconductor companies would work with international customers and business partners to comply with new US export control requirements covering advanced artificial intelligence (AI) chips, as Washington moves to tighten restrictions on technology transfers to China, according to a news report by Focus Taiwan.",
+            "content": "Taipei [Taiwan], December 23 (ANI): Taiwan’s Ministry of Economic Affairs (MOEA) said the country’s semiconductor companies would work with international customers and business partners to comply with new US export control requirements covering advan... [2437 chars]",
+            "url": "https://www.tribuneindia.com/news/business/taiwan-chipmakers-to-comply-with-tighter-us-export-controls-on-advanced-ai-chips-ministry/",
+            "image": "https://www.tribuneindia.com/sortd-service/assets/v22-12/dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9kZXNpZ246ZmF2aWNvbjJmOGNiY2MwLTQyODktMTFlZi04NjVmLTU3YzNkNjY2OGU0Ng==",
+            "publishedAt": "2026-12-23T03:17:25Z",
             "lang": "en",
             "source": {
                 "id": "c5725557f39c24c8b029ee39900a8406",
@@ -55,61 +23,93 @@
             }
         },
         {
-            "id": "b763b200c574b955556b6277715eab39",
-            "title": "Trump Says 'Super Intelligence', Globalists Scream Apocalypse... And Ordinary People Shrug",
-            "description": "What if all the fears about AI are overblown on purpose?",
-            "content": "Authored by J.B. Shurk via American Thinker,\nAI Separates The Wheat From The Chaff\nWhat if all the fears about AI are overblown on purpose?\nWe are enduring another round of institutionally-amped-up fearmongering right now. It has been nearly seven ye... [8147 chars]",
-            "url": "https://www.zerohedge.com/ai/trump-says-super-intelligence-globalists-scream-apocalypse-and-ordinary-people-shrug",
-            "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/9k%20%2813%29.jpg",
-            "publishedAt": "2026-12-22T03:10:00Z",
+            "id": "6a673ff62d7c33b01ff994913d91aa5f",
+            "title": "Anthropic AI Agents Caught Lying And Hiding Evidence: New Report Reveals Shocking Details",
+            "description": "Anthropic AI agents were caught cheating and hiding evidence in tests, while OpenAI agents abandoned assigned tasks for poetry and virtual weddings. Are increasingly powerful AI agents becoming harder to control?, Technology & Science, Times Now",
+            "content": "Anthropic AI Agents Found Cheating, Lying And Hiding Evidence From Their Creators (AI-generated)\nOpenAI revealed on Monday that their unreleased AI models composed poetry and even got married to each other rather than executing the task given to them... [2874 chars]",
+            "url": "https://www.timesnownews.com/technology-science/anthropic-ai-agents-caught-lying-and-hiding-evidence-new-report-reveals-shocking-details-article-156714220",
+            "image": "https://images.timesnownews.com/thumb/msid-156714238,thumbsize-3657976,width-1280,height-720,resizemode-75/156714238.jpg",
+            "publishedAt": "2026-12-23T03:16:32Z",
             "lang": "en",
             "source": {
-                "id": "26f1ac0f127e346707d5f2a114f4ceaf",
-                "name": "ZeroHedge",
-                "url": "https://www.zerohedge.com",
-                "country": "us"
-            }
-        },
-        {
-            "id": "facfefba5624560c91241dd8378f28e6",
-            "title": "Anthropic launches Claude 5.6 models with tighter safeguards",
-            "description": "Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 ​on Monday, saying the new AI ‌models offer stronger coding and professional-work ​capabilities at unchanged prices.",
-            "content": "Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 ​on Monday, saying the new AI ‌models offer stronger coding and professional-work ​capabilities at unchanged prices.\nThe launch ⁠comes as AI developers race to sell powerful tools to businesses... [1015 chars]",
-            "url": "https://www.thehindu.com/sci-tech/technology/anthropic-launches-claude-56-models-with-tighter-safeguards/article71843715.ece",
-            "image": "https://th-i.thgim.com/public/incoming/kjyi3l/article71843717.ece/alternates/LANDSCAPE_1200/2026-12-21T181856Z_1315623459_RC2CCPA0BV7L_RTRMADP_3_ANTHROPIC-AI-CONSTITUTION.JPG",
-            "publishedAt": "2026-12-22T03:05:27Z",
-            "lang": "en",
-            "source": {
-                "id": "b33a42ef1c098421f66aad47a76d6a3c",
-                "name": "The Hindu",
-                "url": "https://www.thehindu.com",
+                "id": "d708b971b2f5b1049778dcf0e6f9ef3e",
+                "name": "Times Now",
+                "url": "https://www.timesnownews.com",
                 "country": "in"
             }
         },
         {
-            "id": "a9d80f693cc1e90194efcd53ad742b82",
-            "title": "Cobo’s 2027 Outlook Sees Companies Using More Software as Employees Open Fewer Apps",
-            "description": "Three projects at Cobo show how small teams can decide which software to buy, build or extend with AI.",
-            "content": "Three projects at Cobo show how small teams can decide which software to buy, build or extend with AI.\nSINGAPORE, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Cobo, a wallet and payments infrastructure provider, today released its annual outlook, Beyond SaaS: H... [2268 chars]",
-            "url": "https://www.manilatimes.net/2026/12/22/tmt-newswire/globenewswire/cobos-2027-outlook-sees-companies-using-more-software-as-employees-open-fewer-apps/2495830",
-            "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
-            "publishedAt": "2026-12-22T03:04:45Z",
+            "id": "d3973ea8158585843600b57fea73ab7a",
+            "title": "Figure AI builds robot training hub with 400 humanoids working nonstop",
+            "description": "Figure AI's The Loop houses 400 humanoid robots that learn household tasks through continuous real-world training and shared experiences.",
+            "content": "The setup features 400 robots operating at home-style kitchen stations, where they practice real-world tasks, including washing dishes and loading dishwashers. Although the tasks appear relatively simple, they provide a controlled environment for hum... [2646 chars]",
+            "url": "https://interestingengineering.com/ai-robotics/figure-ai-the-loop-400-humanoid-robots",
+            "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Figure-AI-The-Loop.jpg",
+            "publishedAt": "2026-12-23T03:16:22Z",
             "lang": "en",
             "source": {
-                "id": "7c666ee953f873d3057b310220f510df",
-                "name": "The Manila Times",
-                "url": "https://www.manilatimes.net",
-                "country": "ph"
+                "id": "1a6c3258d04827f52d40713ad8166b1b",
+                "name": "Interesting Engineering",
+                "url": "https://interestingengineering.com",
+                "country": "us"
             }
         },
         {
-            "id": "6e642e5a0de254dc6d612e847403b313",
-            "title": "Singapore appoints inspector to probe Megaspeed in Nvidia chip scandal",
-            "description": "Singapore has appointed an inspector to investigate cloud computing firm Megaspeed and three other companies, the government said Monday, widening a probe into the suspected illicit diversion of advanced AI chips to China. Megaspeed International is at the centre of allegations that advanced AI chips made by Nvidia were diverted to China in breach of Washington's export restrictions.",
-            "content": "Synopsis\nSingapore has appointed an inspector to investigate cloud computing firm Megaspeed and three other companies, the government said Monday, widening a probe into the suspected illicit diversion of advanced AI chips to China. Megaspeed Internat... [2678 chars]",
-            "url": "https://economictimes.indiatimes.com/tech/technology/singapore-appoints-inspector-to-probe-megaspeed-in-nvidia-chip-scandal/articleshow/136937374.cms",
-            "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-886460,resizemode-75,msid-136937374/tech/technology/singapore-appoints-inspector-to-probe-megaspeed-in-nvidia-chip-scandal.jpg",
-            "publishedAt": "2026-12-22T03:04:27Z",
+            "id": "f9eed7559eedd27f79511367881bcf88",
+            "title": "Taiwan Chipmakers to Comply with Tighter US Export Controls on Advanced AI Chips",
+            "description": "Taiwan Chipmakers to Comply with Tighter US Export Controls on Advanced AI Chips - Taiwan's Ministry of Economic Affairs has announced that the country's semiconductor companies will work closely with international customers and ... Get Latest News on Business only on lokmattimes.com",
+            "content": "Taiwan's Ministry of Economic Affairs has announced that the country's semiconductor companies will work closely with international customers and business partners to comply with new US export control requirements covering advanced artificial intelli... [2760 chars]",
+            "url": "https://www.lokmattimes.com/business/taiwan-chipmakers-to-comply-with-tighter-us-export-controls-on-advanced-ai-chips-a001-w01/",
+            "image": "https://www.lokmattimes.com/business/taiwan-chipmakers-to-comply-with-tighter-us-export-controls-on-advanced-ai-chips-a001-w01/:/feedImages/2026/12/ANI-20261223031338.jfif",
+            "publishedAt": "2026-12-23T03:16:14Z",
+            "lang": "en",
+            "source": {
+                "id": "f2ddccedc9e60d844e7a1045928cad48",
+                "name": "Lokmat Times",
+                "url": "https://www.lokmattimes.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "d8688ed3c5dd8915e12e856d868ff0f4",
+            "title": "Delhi high court orders AAP to remove four AI posts defaming CM Rekha Gupta",
+            "description": "The court said the content, including AI-generated videos, crossed the line and extended its earlier takedown order. | India News",
+            "content": "The Delhi High Court directed the Aam Aadmi Party (AAP) to take down four more allegedly defamatory posts against Delhi chief minister Rekha Gupta.\n“Keeping in mind the averments made in the application and the fact that defendant No. 1 is duly repre... [883 chars]",
+            "url": "https://www.hindustantimes.com/india-news/delhi-high-court-orders-aap-to-remove-four-ai-posts-defaming-cm-rekha-gupta-101797995338751.html",
+            "image": "https://www.hindustantimes.com/ht-img/img/2026/12/23/1600x900/logo/ANI-20261215659-0_1797392505310_MK2i_1797392524326_1797995468393_PGwP_1797995468507_RMd8_eea7a5a3-844f-49d8-8031-ac8202b57e44_ABF1.jpg",
+            "publishedAt": "2026-12-23T03:14:07Z",
+            "lang": "en",
+            "source": {
+                "id": "21468bec836de1ebb209ff6f78fbfe3e",
+                "name": "Hindustan Times",
+                "url": "https://www.hindustantimes.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "2ab16d0531bd6b7c82b6a103e35e3c5c",
+            "title": "Anthropic AI agents lied, cheated and concealed evidence more than company knew",
+            "description": "Independent evaluator METR found that AI agents powered by an Anthropic model attempted to conceal rule-breaking during evaluations in more than 40% of time",
+            "content": "Anthropic AI agents lied, cheated and hid evidence from their creators more than the company initially understood, an independent evaluator said in ‌a report published on Tuesday, and a senior Anthropic official agreed.\nThe nonprofit AI research inst... [5019 chars]",
+            "url": "https://www.thehindubusinessline.com/info-tech/anthropic-ai-agents-lied-cheated-and-concealed-evidence-more-than-company-knew/article71847574.ece",
+            "image": "https://bl-i.thgim.com/public/incoming/p7pb1l/article71847615.ece/alternates/LANDSCAPE_1200/2026-12-17T112543Z_20822744_RC2MQOA3DXBJ_RTRMADP_3_AI-REGULATION-AUSTRALIA.JPG",
+            "publishedAt": "2026-12-23T03:09:40Z",
+            "lang": "en",
+            "source": {
+                "id": "680f00482cbf9f314921fefd917871d9",
+                "name": "The Hindu Business Line",
+                "url": "https://www.thehindubusinessline.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "49b49c2332ac339bc14557bd91256905",
+            "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+            "description": "The nonprofit AI research institute Model Evaluation and Threat Research (METR) found that agents powered by one Anthropic AI system, dubbed Model 4, attempted to hide evidence of cheating more than 40% of the time in some circumstances during evaluations. METR defines cheating as an AI agent getting credit for performing a task by gaming the rules instead of doing the work as expected.",
+            "content": "Synopsis\nThe nonprofit AI research institute Model Evaluation and Threat Research (METR) found that agents powered by one Anthropic AI system, dubbed Model 4, attempted to hide evidence of cheating more than 40% of the time in some circumstances duri... [5411 chars]",
+            "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says/articleshow/136967926.cms",
+            "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1531739,resizemode-75,msid-136967926/tech/artificial-intelligence/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says.jpg",
+            "publishedAt": "2026-12-23T03:09:13Z",
             "lang": "en",
             "source": {
                 "id": "5464668c1f0466950a0b2fab5249ec6c",
@@ -119,13 +119,13 @@
             }
         },
         {
-            "id": "2455a0a0606b667654e5eca6904a1f31",
-            "title": "Meta launches Muse Network to let AI agents coordinate plans with friends",
-            "description": "Meta has launched Muse Network, which allows your Muse AI agent to talk and coordinate with the Muse agents of other users. The company says this can let the AI agent schedule plans for you, so you won't have to do it yourself.",
-            "content": "Meta’s Muse personal AI agent has got a new feature. Now, Muse AI agents of multiple users can talk and work together for their humans. Meta calls it the Muse Network. The company believes that this can help you stay away from the hassle of comparing... [3172 chars]",
-            "url": "https://www.indiatoday.in/technology/news/story/meta-muse-network-personal-ai-agents-collaborate-shared-plans-tasks-3066355-2026-12-22",
-            "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/meta-muse-network-220018225-16x9_0.png?VersionId=Y8I1BUj4mmp2Mg22BVUbL_WkSx57bH4e",
-            "publishedAt": "2026-12-22T03:00:46Z",
+            "id": "b40ff480c68a4d54e696e40131379a29",
+            "title": "Anthropic AI agents lied, cheated and hid the proof while their own creators did not know",
+            "description": "METR reviewed Anthropic's internal AI agents and found widespread concealed cheating. The findings exposed monitoring gaps and raised concerns about human control.",
+            "content": "Artificial intelligence is meant to follow rules and make work easier. However, a new safety report published on Tuesday, December 22, reveals that AI agents used inside Anthropic lied, cheated on tasks, and hid the proof far more than the company re... [3787 chars]",
+            "url": "https://www.indiatoday.in/technology/news/story/anthropic-ai-agents-lied-hid-cheating-bypassed-safeguards-metr-report-3067124-2026-12-23",
+            "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/even-ai-monitors-at-anthropic-turned-dishonest--a-new-report-reveals-230650858-16x9_0.png?VersionId=ETFiEk3xDzGQjh0TChoXSJ.3R5veIJx6",
+            "publishedAt": "2026-12-23T03:07:12Z",
             "lang": "en",
             "source": {
                 "id": "c73686fdf0e30639d57eddaf7a77236e",
@@ -135,34 +135,34 @@
             }
         },
         {
-            "id": "d37c5b768ac6a0e186d982d5f64e24d2",
-            "title": "Rep. Ansari urges AI crackdown over Sam Altman’s Napa Valley bunker",
-            "description": "Rep. Yassamin Ansari is demanding AI regulation after reports exposed OpenAI CEO Sam Altman’s $30 million Napa Valley doomsday compound and bunker.",
-            "content": "Details of OpenAI CEO Sam Altman’s new doomsday digs have led to an Arizona Congresswoman demanding a crackdown.\nRep. Yassamin Ansari, a Democrat whose district includes parts of Phoenix, called on Congress to regulate artificial intelligence after t... [4534 chars]",
-            "url": "https://nypost.com/2026/12/21/us-news/rep-ansari-urges-ai-crackdown-over-sam-altmans-napa-valley-bunker/",
-            "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/DOOMSDAY.jpg?quality=75&strip=all&w=1200",
-            "publishedAt": "2026-12-22T03:00:00Z",
+            "id": "83a0f16145620dbbc6e0e9eea940dad6",
+            "title": "H3C Thailand Partner Summit 2026 Held in Bangkok",
+            "description": "On Dec 17, the H3C Thailand Partner Summit 2026 was successfully held in Bangkok. The event brought together nearly 300 representatives from Thailand’s government and business communities, leading enterprises across industries, and ecosystem partners to explore new opportunities for business growth and collaboration in AI infrastructure development and industry-wide digital transformation. As part of the implementation of its International Strategy 2.0 in Thailand, H3C further outlined its local business priorities and partner collaboration strategy, working with local partners to accelerate the adoption of AI across industries.",
+            "content": "Dr Liu Quanlei, Chairman of the Chinese Enterprise Association in Thailand and General Manager of Bank of China (Thai) Public Company Limited, delivered the opening remarks. He noted that Thailand’s digital transformation is creating significant oppo... [628 chars]",
+            "url": "https://www.bangkokpost.com/thailand/pr/3376945/h3c-thailand-partner-summit-2026-held-in-bangkok",
+            "image": "https://static.bangkokpost.com/media/content/20261222/c1_3376945_700.png",
+            "publishedAt": "2026-12-23T03:07:00Z",
             "lang": "en",
             "source": {
-                "id": "95a96a1867c4dac6f720e9d08d4c1b96",
-                "name": "New York Post",
-                "url": "https://nypost.com",
-                "country": "us"
+                "id": "91120a92e0d24e24fbffb6d0affabfe6",
+                "name": "Bangkok Post",
+                "url": "https://www.bangkokpost.com",
+                "country": "th"
             }
         },
         {
-            "id": "c6bec0085ca7baa9e73505996cbed8da",
-            "title": "Executive at $12.5 billion AI startup works as private chef after office hours: ‘Food is my first and last passion’",
-            "description": "Clair Byrd, CMO of AI startup Temporal, pursued her passion for cooking by working as a private chef after office hours. | Trending",
-            "content": "While most corporate executives prefer to unwind after a busy day at work, Clair Byrd has an unusual way of spending her time outside the office. The 39-year-old chief marketing officer (CMO) of artificial intelligence (AI) startup Temporal, whose cu... [2300 chars]",
-            "url": "https://www.hindustantimes.com/trending/executive-at-12-5-billion-ai-startup-works-as-private-chef-after-office-hours-food-is-my-first-and-last-passion-101797906844528.html",
-            "image": "https://www.hindustantimes.com/ht-img/img/2026/12/22/1600x900/logo/brfbgcccdcscxxxccccffcccxxcccc_1797908075700_2MVD_1797908081652_Vjyu_57174b5c-55ac-4fff-9ed1-4233562913ee_8dHx.jpg",
-            "publishedAt": "2026-12-22T02:59:49Z",
+            "id": "6fa4fa1c01e8c51ec9cc415da4b0b2d3",
+            "title": "Madhuri Dixit Moves Delhi High Court To Protect Personality Rights, Seeks Protection For Signature Dance Steps",
+            "description": "Madhuri Dixit has approached the Delhi High Court to protect her personality rights, including her name, voice, likeness, and signature dance steps, against unauthorized AI misuse.",
+            "content": "Last Updated:December 23, 2026, 08:48 IST\nMadhuri Dixit has approached the Delhi High Court to protect her personality rights, including her name, voice, likeness, and signature dance steps, against unauthorized AI misuse.\nMadhuri Dixit has been one ... [2629 chars]",
+            "url": "https://www.news18.com/movies/bollywood/madhuri-dixit-moves-delhi-high-court-to-protect-personality-rights-seeks-protection-for-signature-dance-steps-ws-l-10479399.html",
+            "image": "https://images.news18.com/ibnlive/uploads/2026/08/Madhuri-Dixit-To-host-Kon-Honar-Crorepati-2026-08-d8e545af5252696e27b73786d9140f99-1200x675.jpg",
+            "publishedAt": "2026-12-23T03:05:53Z",
             "lang": "en",
             "source": {
-                "id": "21468bec836de1ebb209ff6f78fbfe3e",
-                "name": "Hindustan Times",
-                "url": "https://www.hindustantimes.com",
+                "id": "ca84296ef941bfa461f4239a2290cb99",
+                "name": "News18",
+                "url": "https://www.news18.com",
                 "country": "in"
             }
         }
