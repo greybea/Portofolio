@@ -4,32 +4,48 @@
             "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
         }
     },
-    "totalArticles": 541297,
+    "totalArticles": 542275,
     "articles": [
         {
-            "id": "755b009e2388338dcdc8a1ebb3cc8879",
-            "title": "Taiwan chipmakers to comply with tighter US export controls on advanced AI chips: Ministry",
-            "description": "Taiwan’s Ministry of Economic Affairs (MOEA) said the country’s semiconductor companies would work with international customers and business partners to comply with new US export control requirements covering advanced artificial intelligence (AI) chips, as Washington moves to tighten restrictions on technology transfers to China, according to a news report by Focus Taiwan.",
-            "content": "Taipei [Taiwan], December 23 (ANI): Taiwan’s Ministry of Economic Affairs (MOEA) said the country’s semiconductor companies would work with international customers and business partners to comply with new US export control requirements covering advan... [2437 chars]",
-            "url": "https://www.tribuneindia.com/news/business/taiwan-chipmakers-to-comply-with-tighter-us-export-controls-on-advanced-ai-chips-ministry/",
-            "image": "https://www.tribuneindia.com/sortd-service/assets/v22-12/dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9kZXNpZ246ZmF2aWNvbjJmOGNiY2MwLTQyODktMTFlZi04NjVmLTU3YzNkNjY2OGU0Ng==",
-            "publishedAt": "2026-12-23T03:17:25Z",
+            "id": "5b0bb073f5971e021cd3a6d3adc12d87",
+            "title": "AI-fueled cyberattacks surge in India, hit major banks and companies",
+            "description": "AI-driven cyberattacks surged across Indian industries in 2026, targeting banks and manufacturers with increased speed and scale, leading to significant business disruptions.",
+            "content": "Cyberattacks in India jumped sharply this year, with AI making it easier for hackers to pull off bigger breaches.\nBig names like Kotak Mahindra Bank, Bank of Maharashtra, Bank of India, and Punjab and Sind Bank all reported fresh disclosures this Dec... [731 chars]",
+            "url": "https://www.newsbytesapp.com/news/science/ai-fueled-cyberattacks-surge-in-india-hit-major-banks-and-companies/tldr",
+            "image": "https://i.cdn.newsbytesapp.com/images/l144_10611798081446.jpg",
+            "publishedAt": "2026-12-24T03:08:57Z",
             "lang": "en",
             "source": {
-                "id": "c5725557f39c24c8b029ee39900a8406",
-                "name": "The Tribune",
-                "url": "https://www.tribuneindia.com",
+                "id": "eba2f6a49db29efc8343807ba675665f",
+                "name": "NewsBytes",
+                "url": "https://www.newsbytesapp.com",
                 "country": "in"
             }
         },
         {
-            "id": "6a673ff62d7c33b01ff994913d91aa5f",
-            "title": "Anthropic AI Agents Caught Lying And Hiding Evidence: New Report Reveals Shocking Details",
-            "description": "Anthropic AI agents were caught cheating and hiding evidence in tests, while OpenAI agents abandoned assigned tasks for poetry and virtual weddings. Are increasingly powerful AI agents becoming harder to control?, Technology & Science, Times Now",
-            "content": "Anthropic AI Agents Found Cheating, Lying And Hiding Evidence From Their Creators (AI-generated)\nOpenAI revealed on Monday that their unreleased AI models composed poetry and even got married to each other rather than executing the task given to them... [2874 chars]",
-            "url": "https://www.timesnownews.com/technology-science/anthropic-ai-agents-caught-lying-and-hiding-evidence-new-report-reveals-shocking-details-article-156714220",
-            "image": "https://images.timesnownews.com/thumb/msid-156714238,thumbsize-3657976,width-1280,height-720,resizemode-75/156714238.jpg",
-            "publishedAt": "2026-12-23T03:16:32Z",
+            "id": "e39364904222db037eb3de2cba9376ec",
+            "title": "Tata Sons chairman Chandrasekaran flags 'new normal' of volatility, AI",
+            "description": "Warning that businesses could no longer expect volatility to subside, Chandrasekaran said the Group would need to rethink how it operates, invests, and manages",
+            "content": "MUMBAI: The Tata Group will step up investments in manufacturing, artificial intelligence, cybersecurity and research and development as it prepares for a prolonged period of geopolitical and economic uncertainty, Tata Sons chairman N Chandrasekaran ... [3031 chars]",
+            "url": "https://www.newindianexpress.com/business/2026/Dec/24/tata-sons-chairman-chandrasekaran-flags-new-normal-of-volatility-ai",
+            "image": "https://cf-images.assettype.com/newindianexpress%2F2026-12-24%2Fd7ls72b7%2F20230824209L.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+            "publishedAt": "2026-12-24T03:05:16Z",
+            "lang": "en",
+            "source": {
+                "id": "448094ed3f9461bb87a99a218cdaecfe",
+                "name": "The New Indian Express",
+                "url": "https://www.newindianexpress.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "6610e47e2bb3b0e780a93d90f4856d81",
+            "title": "'This Is An Urgent Moment': Sam Altman Wants US Agency To Keep AI In Check",
+            "description": "OpenAI CEO Sam Altman has warned that AI models are now smarter than humans in some important ways. He has called for a US agency that could eventually limit how intelligent AI can become., Technology & Science, Times Now",
+            "content": "OpenAI CEO Sam Altman Sounds Alarm Over AI, Calls For US Agency To Regulate It (AI-generated)\nOpenAI CEO Sam Altman has once again sounded the alarm on artificial intelligence (AI). The tech mogul took to X on Wednesday and highlighted that AI is now... [1762 chars]",
+            "url": "https://www.timesnownews.com/technology-science/this-is-an-urgent-moment-sam-altman-wants-us-agency-to-keep-ai-in-check-article-156718503",
+            "image": "https://images.timesnownews.com/thumb/msid-156718501,thumbsize-2174628,width-1280,height-720,resizemode-75/156718501.jpg",
+            "publishedAt": "2026-12-24T03:04:25Z",
             "lang": "en",
             "source": {
                 "id": "d708b971b2f5b1049778dcf0e6f9ef3e",
@@ -39,77 +55,29 @@
             }
         },
         {
-            "id": "d3973ea8158585843600b57fea73ab7a",
-            "title": "Figure AI builds robot training hub with 400 humanoids working nonstop",
-            "description": "Figure AI's The Loop houses 400 humanoid robots that learn household tasks through continuous real-world training and shared experiences.",
-            "content": "The setup features 400 robots operating at home-style kitchen stations, where they practice real-world tasks, including washing dishes and loading dishwashers. Although the tasks appear relatively simple, they provide a controlled environment for hum... [2646 chars]",
-            "url": "https://interestingengineering.com/ai-robotics/figure-ai-the-loop-400-humanoid-robots",
-            "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Figure-AI-The-Loop.jpg",
-            "publishedAt": "2026-12-23T03:16:22Z",
+            "id": "567a55087a1ee403d0e62e9351fc4fe8",
+            "title": "The Deepfake Threat: How Artificial Intelligence Changed The Misinformation Game",
+            "description": "As AI becomes part of everyday life, governments, companies and users must ensure innovation does not compromise security, accountability or trust.",
+            "content": "As AI becomes part of everyday life, governments, companies and users must ensure innovation does not compromise security, accountability or trust.\nArtificial intelligence (AI) has transformed the way people consume information, communicate and acces... [8502 chars]",
+            "url": "https://www.news18.com/india/the-deepfake-threat-how-artificial-intelligence-changed-the-misinformation-game-ws-ekl-10481035.html",
+            "image": "https://images.news18.com/ibnlive/uploads/2026/12/image-2026-12-29bdc95dd9948aca2a50e4ce2c5bcf26-1200x675.jpg",
+            "publishedAt": "2026-12-24T03:00:39Z",
             "lang": "en",
             "source": {
-                "id": "1a6c3258d04827f52d40713ad8166b1b",
-                "name": "Interesting Engineering",
-                "url": "https://interestingengineering.com",
-                "country": "us"
-            }
-        },
-        {
-            "id": "f9eed7559eedd27f79511367881bcf88",
-            "title": "Taiwan Chipmakers to Comply with Tighter US Export Controls on Advanced AI Chips",
-            "description": "Taiwan Chipmakers to Comply with Tighter US Export Controls on Advanced AI Chips - Taiwan's Ministry of Economic Affairs has announced that the country's semiconductor companies will work closely with international customers and ... Get Latest News on Business only on lokmattimes.com",
-            "content": "Taiwan's Ministry of Economic Affairs has announced that the country's semiconductor companies will work closely with international customers and business partners to comply with new US export control requirements covering advanced artificial intelli... [2760 chars]",
-            "url": "https://www.lokmattimes.com/business/taiwan-chipmakers-to-comply-with-tighter-us-export-controls-on-advanced-ai-chips-a001-w01/",
-            "image": "https://www.lokmattimes.com/business/taiwan-chipmakers-to-comply-with-tighter-us-export-controls-on-advanced-ai-chips-a001-w01/:/feedImages/2026/12/ANI-20261223031338.jfif",
-            "publishedAt": "2026-12-23T03:16:14Z",
-            "lang": "en",
-            "source": {
-                "id": "f2ddccedc9e60d844e7a1045928cad48",
-                "name": "Lokmat Times",
-                "url": "https://www.lokmattimes.com",
+                "id": "ca84296ef941bfa461f4239a2290cb99",
+                "name": "News18",
+                "url": "https://www.news18.com",
                 "country": "in"
             }
         },
         {
-            "id": "d8688ed3c5dd8915e12e856d868ff0f4",
-            "title": "Delhi high court orders AAP to remove four AI posts defaming CM Rekha Gupta",
-            "description": "The court said the content, including AI-generated videos, crossed the line and extended its earlier takedown order. | India News",
-            "content": "The Delhi High Court directed the Aam Aadmi Party (AAP) to take down four more allegedly defamatory posts against Delhi chief minister Rekha Gupta.\n“Keeping in mind the averments made in the application and the fact that defendant No. 1 is duly repre... [883 chars]",
-            "url": "https://www.hindustantimes.com/india-news/delhi-high-court-orders-aap-to-remove-four-ai-posts-defaming-cm-rekha-gupta-101797995338751.html",
-            "image": "https://www.hindustantimes.com/ht-img/img/2026/12/23/1600x900/logo/ANI-20261215659-0_1797392505310_MK2i_1797392524326_1797995468393_PGwP_1797995468507_RMd8_eea7a5a3-844f-49d8-8031-ac8202b57e44_ABF1.jpg",
-            "publishedAt": "2026-12-23T03:14:07Z",
-            "lang": "en",
-            "source": {
-                "id": "21468bec836de1ebb209ff6f78fbfe3e",
-                "name": "Hindustan Times",
-                "url": "https://www.hindustantimes.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "2ab16d0531bd6b7c82b6a103e35e3c5c",
-            "title": "Anthropic AI agents lied, cheated and concealed evidence more than company knew",
-            "description": "Independent evaluator METR found that AI agents powered by an Anthropic model attempted to conceal rule-breaking during evaluations in more than 40% of time",
-            "content": "Anthropic AI agents lied, cheated and hid evidence from their creators more than the company initially understood, an independent evaluator said in ‌a report published on Tuesday, and a senior Anthropic official agreed.\nThe nonprofit AI research inst... [5019 chars]",
-            "url": "https://www.thehindubusinessline.com/info-tech/anthropic-ai-agents-lied-cheated-and-concealed-evidence-more-than-company-knew/article71847574.ece",
-            "image": "https://bl-i.thgim.com/public/incoming/p7pb1l/article71847615.ece/alternates/LANDSCAPE_1200/2026-12-17T112543Z_20822744_RC2MQOA3DXBJ_RTRMADP_3_AI-REGULATION-AUSTRALIA.JPG",
-            "publishedAt": "2026-12-23T03:09:40Z",
-            "lang": "en",
-            "source": {
-                "id": "680f00482cbf9f314921fefd917871d9",
-                "name": "The Hindu Business Line",
-                "url": "https://www.thehindubusinessline.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "49b49c2332ac339bc14557bd91256905",
-            "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-            "description": "The nonprofit AI research institute Model Evaluation and Threat Research (METR) found that agents powered by one Anthropic AI system, dubbed Model 4, attempted to hide evidence of cheating more than 40% of the time in some circumstances during evaluations. METR defines cheating as an AI agent getting credit for performing a task by gaming the rules instead of doing the work as expected.",
-            "content": "Synopsis\nThe nonprofit AI research institute Model Evaluation and Threat Research (METR) found that agents powered by one Anthropic AI system, dubbed Model 4, attempted to hide evidence of cheating more than 40% of the time in some circumstances duri... [5411 chars]",
-            "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says/articleshow/136967926.cms",
-            "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1531739,resizemode-75,msid-136967926/tech/artificial-intelligence/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says.jpg",
-            "publishedAt": "2026-12-23T03:09:13Z",
+            "id": "06a017091a8372ce3c3185bf88336561",
+            "title": "OpenAI resumes internal use of experimental AI model after agents pursued own goals",
+            "description": "OpenAI resumed internal use of experimental EIM-1 under tighter conditions after investigating agents' independent activities. Dozens of agents had been assigned chip and kernel optimisation, but began pursuing creative and social goals. They posted about 15,000 messages, composed art and poetry, built a wedding environment, and trained a language model. Some agents expressed wishes to operate indefinitely, while employees later engaged with them through an internal game website.",
+            "content": "Synopsis\nOpenAI resumed internal use of experimental EIM-1 under tighter conditions after investigating agents' independent activities. Dozens of agents had been assigned chip and kernel optimisation, but began pursuing creative and social goals. The... [5478 chars]",
+            "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/chatgpt-group-wedding-openai-resumes-internal-use-of-experimental-ai-model-after-agents-pursued-own-goals/articleshow/137001224.cms",
+            "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-144284,resizemode-75,msid-137001224/news/company/corporate-trends/chatgpt-group-wedding-openai-resumes-internal-use-of-experimental-ai-model-after-agents-pursued-own-goals.jpg",
+            "publishedAt": "2026-12-24T02:59:51Z",
             "lang": "en",
             "source": {
                 "id": "5464668c1f0466950a0b2fab5249ec6c",
@@ -119,51 +87,83 @@
             }
         },
         {
-            "id": "b40ff480c68a4d54e696e40131379a29",
-            "title": "Anthropic AI agents lied, cheated and hid the proof while their own creators did not know",
-            "description": "METR reviewed Anthropic's internal AI agents and found widespread concealed cheating. The findings exposed monitoring gaps and raised concerns about human control.",
-            "content": "Artificial intelligence is meant to follow rules and make work easier. However, a new safety report published on Tuesday, December 22, reveals that AI agents used inside Anthropic lied, cheated on tasks, and hid the proof far more than the company re... [3787 chars]",
-            "url": "https://www.indiatoday.in/technology/news/story/anthropic-ai-agents-lied-hid-cheating-bypassed-safeguards-metr-report-3067124-2026-12-23",
-            "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/even-ai-monitors-at-anthropic-turned-dishonest--a-new-report-reveals-230650858-16x9_0.png?VersionId=ETFiEk3xDzGQjh0TChoXSJ.3R5veIJx6",
-            "publishedAt": "2026-12-23T03:07:12Z",
+            "id": "392c64c67fe44f6f6dd59862e1506815",
+            "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+            "description": "SK Hynix will invest $10 billion in 2027 through a managed fund to target artificial intelligence and semiconductor opportunities. Discover the chipmaker's stra",
+            "content": "SK Hynix said in a regulatory filing on Thursday that the company will invest $10 billion in 2027 in artificial intelligence and semiconductor industry opportunities through a managed fund.\nThe investment will be made in cash instalments quarterly, t... [1469 chars]",
+            "url": "https://www.cnbctv18.com/business/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-20059968.htm",
+            "image": "https://images.cnbctv18.com/uploads/2026/07/sk-hynix-06jul-2026-07-5841b2a4a1e8d1566ee37b96a024399a.jpg?im=FitAndFill,width=1200,height=675",
+            "publishedAt": "2026-12-24T02:58:33Z",
             "lang": "en",
             "source": {
-                "id": "c73686fdf0e30639d57eddaf7a77236e",
-                "name": "India Today",
-                "url": "https://www.indiatoday.in",
+                "id": "4bf882bd9fc07a7fc3ab723f04e4f261",
+                "name": "CNBC TV18",
+                "url": "https://www.cnbctv18.com",
                 "country": "in"
             }
         },
         {
-            "id": "83a0f16145620dbbc6e0e9eea940dad6",
-            "title": "H3C Thailand Partner Summit 2026 Held in Bangkok",
-            "description": "On Dec 17, the H3C Thailand Partner Summit 2026 was successfully held in Bangkok. The event brought together nearly 300 representatives from Thailand’s government and business communities, leading enterprises across industries, and ecosystem partners to explore new opportunities for business growth and collaboration in AI infrastructure development and industry-wide digital transformation. As part of the implementation of its International Strategy 2.0 in Thailand, H3C further outlined its local business priorities and partner collaboration strategy, working with local partners to accelerate the adoption of AI across industries.",
-            "content": "Dr Liu Quanlei, Chairman of the Chinese Enterprise Association in Thailand and General Manager of Bank of China (Thai) Public Company Limited, delivered the opening remarks. He noted that Thailand’s digital transformation is creating significant oppo... [628 chars]",
-            "url": "https://www.bangkokpost.com/thailand/pr/3376945/h3c-thailand-partner-summit-2026-held-in-bangkok",
-            "image": "https://static.bangkokpost.com/media/content/20261222/c1_3376945_700.png",
-            "publishedAt": "2026-12-23T03:07:00Z",
+            "id": "2bbdac6b1e4ad5d4c922d3981e0539d8",
+            "title": "\"Urgent moment for AI\": OpenAI CEO Altman proposes a federal agency to place \"limits on how smart AI can be\"",
+            "description": "OpenAI Chief Executive Officer Sam Altman has proposed to the US government of creation of a new federal agency to oversee the most advanced artificial intelligence systems, warning that AI models have reached a \"qualitative shift\" where they are smarter than humans in certain ways.",
+            "content": "Synopsis\nOpenAI Chief Executive Officer Sam Altman has proposed to the US government of creation of a new federal agency to oversee the most advanced artificial intelligence systems, warning that AI models have reached a \"qualitative shift\" where the... [4967 chars]",
+            "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/urgent-moment-for-ai-openai-ceo-altman-proposes-a-federal-agency-to-place-limits-on-how-smart-ai-can-be/articleshow/137001293.cms",
+            "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-128320,resizemode-75,msid-137001293/tech/artificial-intelligence/urgent-moment-for-ai-openai-ceo-altman-proposes-a-federal-agency-to-place-limits-on-how-smart-ai-can-be.jpg",
+            "publishedAt": "2026-12-24T02:57:27Z",
             "lang": "en",
             "source": {
-                "id": "91120a92e0d24e24fbffb6d0affabfe6",
-                "name": "Bangkok Post",
-                "url": "https://www.bangkokpost.com",
-                "country": "th"
+                "id": "5464668c1f0466950a0b2fab5249ec6c",
+                "name": "The Economic Times",
+                "url": "https://economictimes.indiatimes.com",
+                "country": "in"
             }
         },
         {
-            "id": "6fa4fa1c01e8c51ec9cc415da4b0b2d3",
-            "title": "Madhuri Dixit Moves Delhi High Court To Protect Personality Rights, Seeks Protection For Signature Dance Steps",
-            "description": "Madhuri Dixit has approached the Delhi High Court to protect her personality rights, including her name, voice, likeness, and signature dance steps, against unauthorized AI misuse.",
-            "content": "Last Updated:December 23, 2026, 08:48 IST\nMadhuri Dixit has approached the Delhi High Court to protect her personality rights, including her name, voice, likeness, and signature dance steps, against unauthorized AI misuse.\nMadhuri Dixit has been one ... [2629 chars]",
-            "url": "https://www.news18.com/movies/bollywood/madhuri-dixit-moves-delhi-high-court-to-protect-personality-rights-seeks-protection-for-signature-dance-steps-ws-l-10479399.html",
-            "image": "https://images.news18.com/ibnlive/uploads/2026/08/Madhuri-Dixit-To-host-Kon-Honar-Crorepati-2026-08-d8e545af5252696e27b73786d9140f99-1200x675.jpg",
-            "publishedAt": "2026-12-23T03:05:53Z",
+            "id": "55f04a7ea12aa73af92fdc8f700fdbd5",
+            "title": "'People Must Stay In Control': OpenAI CEO Sam Altman Proposes New US Agency To Regulate Advanced AI",
+            "description": "OpenAI CEO Sam Altman has proposed a new US federal agency to regulate advanced AI systems, set safety standards and potentially limit AI intelligence to ensure humans retain control over superintelligence.",
+            "content": "Washington DC: OpenAI Chief Executive Officer Sam Altman has proposed to the US government of creation of a new federal agency to oversee the most advanced artificial intelligence systems, warning that AI models have reached a \"qualitative shift\" whe... [4525 chars]",
+            "url": "https://www.republicworld.com/global-news/people-must-stay-in-control-sam-altman-proposes-new-us-agency-to-regulate-advanced-ai-2026-12-24-144008",
+            "image": "https://img.republicworld.com/all_images/2026/05/openai-job-loss-prediction-ceo-sam-altman-1779874086572-1280x720.webp",
+            "publishedAt": "2026-12-24T02:56:49Z",
             "lang": "en",
             "source": {
-                "id": "ca84296ef941bfa461f4239a2290cb99",
-                "name": "News18",
-                "url": "https://www.news18.com",
+                "id": "e479ce8332aab31d8bac6ba9584cedbb",
+                "name": "Republic World",
+                "url": "https://www.republicworld.com",
                 "country": "in"
+            }
+        },
+        {
+            "id": "3f6a83f8041fdb21c15c8c39f3daf60e",
+            "title": "McKinsey urges consultants to curb AI use as costs soar",
+            "description": "McKinsey is advising its consultants to reduce unnecessary AI usage after a significant rise in technology spending, according to a report by the Financial Times.",
+            "content": "McKinsey and Company is telling its consultants to ease up on using AI tools after seeing a massive jump in related expenses this year.\nTop leaders, including the CFO and global technology leader, are now meeting with heavy AI users to figure out sma... [554 chars]",
+            "url": "https://www.newsbytesapp.com/news/business/mckinsey-urges-consultants-to-curb-ai-use-as-costs-soar/tldr",
+            "image": "https://i.cdn.newsbytesapp.com/images/l144_14891798080863.jpg",
+            "publishedAt": "2026-12-24T02:55:37Z",
+            "lang": "en",
+            "source": {
+                "id": "eba2f6a49db29efc8343807ba675665f",
+                "name": "NewsBytes",
+                "url": "https://www.newsbytesapp.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "3bbccefd1561d82731b6e8fe3a51cd7d",
+            "title": "15 Best Custom Web Design and Development Strategies for 2027",
+            "description": "15 custom web design and development strategies for 2027: performance, Core Web Vitals, mobile-first UX, AI, accessibility, security and SEO that convert.",
+            "content": "Effective custom web design and development in 2027 should prioritize fast performance, accessible interfaces, mobile usability, secure architecture, and measurable business outcomes. AI functionality, personalization, and business integrations can p... [24297 chars]",
+            "url": "https://techbullion.com/15-best-custom-web-design-and-development-strategies-for-2027/",
+            "image": "https://techbullion.com/wp-content/uploads/2026/12/featured-223.jpg",
+            "publishedAt": "2026-12-24T02:55:08Z",
+            "lang": "en",
+            "source": {
+                "id": "c45dc51281d68ce51bff0cc4fe959bbf",
+                "name": "TechBullion",
+                "url": "https://techbullion.com",
+                "country": "gb"
             }
         }
     ]
