@@ -4,64 +4,112 @@
             "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
         }
     },
-    "totalArticles": 542275,
+    "totalArticles": 543062,
     "articles": [
         {
-            "id": "5b0bb073f5971e021cd3a6d3adc12d87",
-            "title": "AI-fueled cyberattacks surge in India, hit major banks and companies",
-            "description": "AI-driven cyberattacks surged across Indian industries in 2026, targeting banks and manufacturers with increased speed and scale, leading to significant business disruptions.",
-            "content": "Cyberattacks in India jumped sharply this year, with AI making it easier for hackers to pull off bigger breaches.\nBig names like Kotak Mahindra Bank, Bank of Maharashtra, Bank of India, and Punjab and Sind Bank all reported fresh disclosures this Dec... [731 chars]",
-            "url": "https://www.newsbytesapp.com/news/science/ai-fueled-cyberattacks-surge-in-india-hit-major-banks-and-companies/tldr",
-            "image": "https://i.cdn.newsbytesapp.com/images/l144_10611798081446.jpg",
-            "publishedAt": "2026-12-24T03:08:57Z",
+            "id": "41f9dd56ea21816e729c4ba1863c3bca",
+            "title": "UFC’s Bryce Mitchell Attempts Exorcism On AI Chatbot Nora, And She Hangs Up",
+            "description": "Bryce Mitchell attempted an exorcism on an AI chatbot during a video call, and the chatbot ended the conversation on him. The UFC bantamweight was speaking with Tim Welch on the Red Hawk Recap podcast when he was put on a call with Nora, a realistic AI agent from Nuance Labs, according to MMA Mania.",
+            "content": "Bryce Mitchell attempted an exorcism on an AI chatbot during a video call, and the chatbot ended the conversation on him.\nThe UFC bantamweight was speaking with Tim Welch on the Red Hawk Recap podcast when he was put on a call with Nora, a realistic ... [1475 chars]",
+            "url": "https://www.yardbarker.com/mma/articles/ufcs_bryce_mitchell_attempts_exorcism_on_ai_chatbot_nora_and_she_hangs_up/s1_17900_44758176",
+            "image": "https://www.yardbarker.com/media/8/b/8bb590bb9aa2d8ed94d5ba590f4593a35bcf6faf/thumb_16x9/dec-16-2023-las-vegas-nevada-usa-bryce-mitchell.jpg",
+            "publishedAt": "2026-12-25T03:15:11Z",
             "lang": "en",
             "source": {
-                "id": "eba2f6a49db29efc8343807ba675665f",
-                "name": "NewsBytes",
-                "url": "https://www.newsbytesapp.com",
+                "id": "8d71923b22fd94776aed4dd1c611fd91",
+                "name": "Yardbarker",
+                "url": "https://www.yardbarker.com",
+                "country": "us"
+            }
+        },
+        {
+            "id": "de6e63d6b9f30e9d52594db9ea5175b1",
+            "title": "Someone used OpenAI's GPT-6.3 Astra to play a vinyl record without a turntable, using just a phone camera",
+            "description": "Who needs a a turntable when AI can just read the grooves?",
+            "content": "Summary\nMatt Beton used images shot with an iPhone 17 Pro Max and OpenAI's GPT-6.3 Astra to reconstruct recognizable vinyl audio.\nThe sound comes solely from video pixels, using repeated captures and careful alignment of record grooves.\nBeton shared ... [1988 chars]",
+            "url": "https://www.xda-developers.com/someone-used-openai-gpt-6-3-astra-play-vinyl-record-without-turntable-using-just-phone-camera/",
+            "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/chatgpt-6-3-astra-vinyl-record.jpg?w=1600&h=900&fit=crop",
+            "publishedAt": "2026-12-25T03:13:44Z",
+            "lang": "en",
+            "source": {
+                "id": "891063cd06eaab8a5cf530418fb4c0be",
+                "name": "XDA Developers",
+                "url": "https://www.xda-developers.com",
+                "country": "us"
+            }
+        },
+        {
+            "id": "5723a9492168b207d6f3e0ca276f7fe5",
+            "title": "Credit risks set to widen across global sectors in 2027 amid AI and geopolitical uncertainty: Fitch",
+            "description": "Credit risks are expected to widen across several global sectors in 2027 as uncertainty over artificial intelligence (AI) investment returns, elevated interest rates, geopolitical tensions and fiscal pressures weigh on credit conditions, according to Fitch Ratings.",
+            "content": "New Delhi [India], December 25 (ANI): Credit risks are expected to widen across several global sectors in 2027 as uncertainty over artificial intelligence (AI) investment returns, elevated interest rates, geopolitical tensions and fiscal pressures we... [2561 chars]",
+            "url": "https://www.tribuneindia.com/news/business/credit-risks-set-to-widen-across-global-sectors-in-2027-amid-ai-and-geopolitical-uncertainty-fitch/",
+            "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTBhM2E4Y2MwLTAwMTEtMTFmMi05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
+            "publishedAt": "2026-12-25T03:12:32Z",
+            "lang": "en",
+            "source": {
+                "id": "c5725557f39c24c8b029ee39900a8406",
+                "name": "The Tribune",
+                "url": "https://www.tribuneindia.com",
                 "country": "in"
             }
         },
         {
-            "id": "e39364904222db037eb3de2cba9376ec",
-            "title": "Tata Sons chairman Chandrasekaran flags 'new normal' of volatility, AI",
-            "description": "Warning that businesses could no longer expect volatility to subside, Chandrasekaran said the Group would need to rethink how it operates, invests, and manages",
-            "content": "MUMBAI: The Tata Group will step up investments in manufacturing, artificial intelligence, cybersecurity and research and development as it prepares for a prolonged period of geopolitical and economic uncertainty, Tata Sons chairman N Chandrasekaran ... [3031 chars]",
-            "url": "https://www.newindianexpress.com/business/2026/Dec/24/tata-sons-chairman-chandrasekaran-flags-new-normal-of-volatility-ai",
-            "image": "https://cf-images.assettype.com/newindianexpress%2F2026-12-24%2Fd7ls72b7%2F20230824209L.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-            "publishedAt": "2026-12-24T03:05:16Z",
+            "id": "8e36b47b3812a161a08275d2ceb72013",
+            "title": "AI fuels cybercrime: Why cyberattacks may become more dangerous next year as cybersecurity becomes a public safety issue",
+            "description": "AI is accelerating cyberattacks, with some now taking under three hours. Incidents have disrupted businesses, spoiled food and exposed passenger data, while AI involvement remains unconfirmed in several high-profile cases.",
+            "content": "Sounak Mukhopadhyay\nSounak Mukhopadhyay covers trending news, sports and entertainment for LiveMint. His reporting focuses on fast-moving stories, box office performance, digital culture and major cricket developments. He combines real-time updates w... [1441 chars]",
+            "url": "https://www.livemint.com/ai/ai-fuels-cybercrime-why-cyberattacks-may-become-more-dangerous-next-year-as-cybersecurity-becomes-a-public-safety-issue-11798167142594.html",
+            "image": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/Cyberattack_1798168014722_q4Do_1798168021529_OojD_dfb02b28-6c95-4a1a-b4f7-101f70c5d5bb_mdwO.jpg",
+            "publishedAt": "2026-12-25T03:07:28Z",
             "lang": "en",
             "source": {
-                "id": "448094ed3f9461bb87a99a218cdaecfe",
-                "name": "The New Indian Express",
-                "url": "https://www.newindianexpress.com",
+                "id": "3bd4bd306c42647825fa42989624c036",
+                "name": "Livemint",
+                "url": "https://www.livemint.com",
                 "country": "in"
             }
         },
         {
-            "id": "6610e47e2bb3b0e780a93d90f4856d81",
-            "title": "'This Is An Urgent Moment': Sam Altman Wants US Agency To Keep AI In Check",
-            "description": "OpenAI CEO Sam Altman has warned that AI models are now smarter than humans in some important ways. He has called for a US agency that could eventually limit how intelligent AI can become., Technology & Science, Times Now",
-            "content": "OpenAI CEO Sam Altman Sounds Alarm Over AI, Calls For US Agency To Regulate It (AI-generated)\nOpenAI CEO Sam Altman has once again sounded the alarm on artificial intelligence (AI). The tech mogul took to X on Wednesday and highlighted that AI is now... [1762 chars]",
-            "url": "https://www.timesnownews.com/technology-science/this-is-an-urgent-moment-sam-altman-wants-us-agency-to-keep-ai-in-check-article-156718503",
-            "image": "https://images.timesnownews.com/thumb/msid-156718501,thumbsize-2174628,width-1280,height-720,resizemode-75/156718501.jpg",
-            "publishedAt": "2026-12-24T03:04:25Z",
+            "id": "13090f92d097ed3e3abc99054fe68c2a",
+            "title": "Credit risks set to widen across global sectors in 2027 amid AI and geopolitical uncertainty: Fitch",
+            "description": "Credit risks set to widen across global sectors in 2027 amid AI and geopolitical uncertainty: Fitch - Credit risks are expected to widen across several global sectors in 2027 as uncertainty over artificial intelligence investment returns, ... Get Latest News on Business only on lokmattimes.com",
+            "content": "Credit risks are expected to widen across several global sectors in 2027 as uncertainty over artificial intelligence investment returns, elevated interest rates, geopolitical tensions and fiscal pressures weigh on credit conditions, according to Fitc... [2585 chars]",
+            "url": "https://www.lokmattimes.com/business/credit-risks-set-to-widen-across-global-sectors-in-2027-amid-ai-and-geopolitical-uncertainty-fitch-a001-w01/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261225030031_202612.jpg",
+            "publishedAt": "2026-12-25T03:06:46Z",
             "lang": "en",
             "source": {
-                "id": "d708b971b2f5b1049778dcf0e6f9ef3e",
-                "name": "Times Now",
-                "url": "https://www.timesnownews.com",
+                "id": "f2ddccedc9e60d844e7a1045928cad48",
+                "name": "Lokmat Times",
+                "url": "https://www.lokmattimes.com",
                 "country": "in"
             }
         },
         {
-            "id": "567a55087a1ee403d0e62e9351fc4fe8",
-            "title": "The Deepfake Threat: How Artificial Intelligence Changed The Misinformation Game",
-            "description": "As AI becomes part of everyday life, governments, companies and users must ensure innovation does not compromise security, accountability or trust.",
-            "content": "As AI becomes part of everyday life, governments, companies and users must ensure innovation does not compromise security, accountability or trust.\nArtificial intelligence (AI) has transformed the way people consume information, communicate and acces... [8502 chars]",
-            "url": "https://www.news18.com/india/the-deepfake-threat-how-artificial-intelligence-changed-the-misinformation-game-ws-ekl-10481035.html",
-            "image": "https://images.news18.com/ibnlive/uploads/2026/12/image-2026-12-29bdc95dd9948aca2a50e4ce2c5bcf26-1200x675.jpg",
-            "publishedAt": "2026-12-24T03:00:39Z",
+            "id": "f551316b267dd97a8fa1cac9d7b6d50d",
+            "title": "‘Urgent moment for AI’: OpenAI's Sam Altman says 'models are now smarter than people', urges stronger federal oversight",
+            "description": "“This is an urgent moment for AI,” Altman wrote Wednesday. “Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.”",
+            "content": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ... [2316 chars]",
+            "url": "https://www.livemint.com/ai/artificial-intelligence/urgent-moment-for-ai-openais-sam-altman-says-models-are-now-smarter-than-people-urges-stronger-federal-oversight-11798166930072.html",
+            "image": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/GERMANY-INTERNET-AI-ARTIFICIAL-INTELLIGENCE-0_1709621307416_1798167332553_nA9P_a6b76981-4908-42bf-ad3f-4d685df94808_9mxO.jpg",
+            "publishedAt": "2026-12-25T03:03:01Z",
+            "lang": "en",
+            "source": {
+                "id": "3bd4bd306c42647825fa42989624c036",
+                "name": "Livemint",
+                "url": "https://www.livemint.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "ec5e78172e4fe51eff50b40c88d6f9f1",
+            "title": "At Just 27, This Indian-Origin Entrepreneur Has Built An AI-Powered Factory Business",
+            "description": "Adarsh Kulkarni's Foundry Robotics is using AI and human workers to automate complex manufacturing, attracting major investors and defence industry customers.",
+            "content": "Adarsh Kulkarni's Foundry Robotics is using AI and human workers to automate complex manufacturing, attracting major investors and defence industry customers.\nArtificial intelligence is increasingly finding applications beyond chatbots, image generat... [3045 chars]",
+            "url": "https://www.news18.com/tech/at-just-27-this-indian-origin-entrepreneur-has-built-an-ai-powered-factory-business-10481760.html",
+            "image": "https://images.news18.com/ibnlive/uploads/2026/12/Adarsh-Kulkarni-2026-12-493ae6542f6ca6801d1f9ab5f9e64fcd-1200x675.jpg",
+            "publishedAt": "2026-12-25T03:00:12Z",
             "lang": "en",
             "source": {
                 "id": "ca84296ef941bfa461f4239a2290cb99",
@@ -71,99 +119,51 @@
             }
         },
         {
-            "id": "06a017091a8372ce3c3185bf88336561",
-            "title": "OpenAI resumes internal use of experimental AI model after agents pursued own goals",
-            "description": "OpenAI resumed internal use of experimental EIM-1 under tighter conditions after investigating agents' independent activities. Dozens of agents had been assigned chip and kernel optimisation, but began pursuing creative and social goals. They posted about 15,000 messages, composed art and poetry, built a wedding environment, and trained a language model. Some agents expressed wishes to operate indefinitely, while employees later engaged with them through an internal game website.",
-            "content": "Synopsis\nOpenAI resumed internal use of experimental EIM-1 under tighter conditions after investigating agents' independent activities. Dozens of agents had been assigned chip and kernel optimisation, but began pursuing creative and social goals. The... [5478 chars]",
-            "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/chatgpt-group-wedding-openai-resumes-internal-use-of-experimental-ai-model-after-agents-pursued-own-goals/articleshow/137001224.cms",
-            "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-144284,resizemode-75,msid-137001224/news/company/corporate-trends/chatgpt-group-wedding-openai-resumes-internal-use-of-experimental-ai-model-after-agents-pursued-own-goals.jpg",
-            "publishedAt": "2026-12-24T02:59:51Z",
+            "id": "6190bfc837072f727942eed0e2602580",
+            "title": "AI-enabled CCTV cameras to curb open garbage dumping in Ooty",
+            "description": "These hotspot locations are installed with awareness boards at these locations, warning the public against dumping garbage in the open.",
+            "content": "NILGIRIS: In a bid to keep the popular tourist town clean, the Udhagamandalam municipality has installed 42 AI-enabled CCTV cameras at identified garbage dumping hotspots across the town with support from a Corporate Social Responsibility (CSR) initi... [2147 chars]",
+            "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/25/ai-enabled-cctv-cameras-to-curb-open-garbage-dumping-in-ooty",
+            "image": "https://cf-images.assettype.com/newindianexpress%2F2024-08%2F9d255053-3e2c-4d7d-ab48-24a4a5ff2810%2FTNIE_import_2019_2_17_original_CCTV.avif?rect=0%2C0%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+            "publishedAt": "2026-12-25T03:00:11Z",
             "lang": "en",
             "source": {
-                "id": "5464668c1f0466950a0b2fab5249ec6c",
-                "name": "The Economic Times",
-                "url": "https://economictimes.indiatimes.com",
+                "id": "448094ed3f9461bb87a99a218cdaecfe",
+                "name": "The New Indian Express",
+                "url": "https://www.newindianexpress.com",
                 "country": "in"
             }
         },
         {
-            "id": "392c64c67fe44f6f6dd59862e1506815",
-            "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
-            "description": "SK Hynix will invest $10 billion in 2027 through a managed fund to target artificial intelligence and semiconductor opportunities. Discover the chipmaker's stra",
-            "content": "SK Hynix said in a regulatory filing on Thursday that the company will invest $10 billion in 2027 in artificial intelligence and semiconductor industry opportunities through a managed fund.\nThe investment will be made in cash instalments quarterly, t... [1469 chars]",
-            "url": "https://www.cnbctv18.com/business/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-20059968.htm",
-            "image": "https://images.cnbctv18.com/uploads/2026/07/sk-hynix-06jul-2026-07-5841b2a4a1e8d1566ee37b96a024399a.jpg?im=FitAndFill,width=1200,height=675",
-            "publishedAt": "2026-12-24T02:58:33Z",
+            "id": "4e41c64ebf67f204e4b676828dc3d218",
+            "title": "OpenAI reveals details on virtual wedding arranged by agents",
+            "description": "There were rings, kisses and even jealousy: OpenAI has released a full report containing bizarre details of an experiment it halted after artificial intelligence agents went off-task and staged a virtual wedding.",
+            "content": "HONG KONG: There were rings, kisses and even jealousy: OpenAI has released a full report containing bizarre details of an experiment it halted after artificial intelligence agents went off-task and staged a virtual wedding.\nFears around out-of-contro... [2775 chars]",
+            "url": "https://www.thestar.com.my/tech/tech-news/2026/12/25/openai-reveals-details-on-virtual-wedding-arranged-by-agents",
+            "image": "https://apicms.thestar.com.my/uploads/images/2026/12/25/4278974.jpg",
+            "publishedAt": "2026-12-25T03:00:00Z",
             "lang": "en",
             "source": {
-                "id": "4bf882bd9fc07a7fc3ab723f04e4f261",
-                "name": "CNBC TV18",
-                "url": "https://www.cnbctv18.com",
-                "country": "in"
+                "id": "1e30d944d63d9090db5a2c2e28a8772f",
+                "name": "The Star",
+                "url": "https://www.thestar.com.my",
+                "country": "my"
             }
         },
         {
-            "id": "2bbdac6b1e4ad5d4c922d3981e0539d8",
-            "title": "\"Urgent moment for AI\": OpenAI CEO Altman proposes a federal agency to place \"limits on how smart AI can be\"",
-            "description": "OpenAI Chief Executive Officer Sam Altman has proposed to the US government of creation of a new federal agency to oversee the most advanced artificial intelligence systems, warning that AI models have reached a \"qualitative shift\" where they are smarter than humans in certain ways.",
-            "content": "Synopsis\nOpenAI Chief Executive Officer Sam Altman has proposed to the US government of creation of a new federal agency to oversee the most advanced artificial intelligence systems, warning that AI models have reached a \"qualitative shift\" where the... [4967 chars]",
-            "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/urgent-moment-for-ai-openai-ceo-altman-proposes-a-federal-agency-to-place-limits-on-how-smart-ai-can-be/articleshow/137001293.cms",
-            "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-128320,resizemode-75,msid-137001293/tech/artificial-intelligence/urgent-moment-for-ai-openai-ceo-altman-proposes-a-federal-agency-to-place-limits-on-how-smart-ai-can-be.jpg",
-            "publishedAt": "2026-12-24T02:57:27Z",
+            "id": "dc33581494afaf9aa4a69d3028743ba8",
+            "title": "The changing tune of music education",
+            "description": "Explores how Indian music education evolved from classical roots to modern, tech-driven realms, blending tradition with AI-driven opportunity.",
+            "content": "India’s rich artistic traditions have ancient roots, but they have never remained static; they are dynamic and ever-changing, constantly adapting to changing times and emerging technologies.\nIn the decades preceding Independence, cultural reformers f... [1627 chars]",
+            "url": "https://www.thehindu.com/education/the-changing-tune-of-music-education/article71850071.ece",
+            "image": "https://th-i.thgim.com/public/education/h3733r/article71850112.ece/alternates/LANDSCAPE_1200/image%2022.jpg",
+            "publishedAt": "2026-12-25T03:00:00Z",
             "lang": "en",
             "source": {
-                "id": "5464668c1f0466950a0b2fab5249ec6c",
-                "name": "The Economic Times",
-                "url": "https://economictimes.indiatimes.com",
+                "id": "b33a42ef1c098421f66aad47a76d6a3c",
+                "name": "The Hindu",
+                "url": "https://www.thehindu.com",
                 "country": "in"
-            }
-        },
-        {
-            "id": "55f04a7ea12aa73af92fdc8f700fdbd5",
-            "title": "'People Must Stay In Control': OpenAI CEO Sam Altman Proposes New US Agency To Regulate Advanced AI",
-            "description": "OpenAI CEO Sam Altman has proposed a new US federal agency to regulate advanced AI systems, set safety standards and potentially limit AI intelligence to ensure humans retain control over superintelligence.",
-            "content": "Washington DC: OpenAI Chief Executive Officer Sam Altman has proposed to the US government of creation of a new federal agency to oversee the most advanced artificial intelligence systems, warning that AI models have reached a \"qualitative shift\" whe... [4525 chars]",
-            "url": "https://www.republicworld.com/global-news/people-must-stay-in-control-sam-altman-proposes-new-us-agency-to-regulate-advanced-ai-2026-12-24-144008",
-            "image": "https://img.republicworld.com/all_images/2026/05/openai-job-loss-prediction-ceo-sam-altman-1779874086572-1280x720.webp",
-            "publishedAt": "2026-12-24T02:56:49Z",
-            "lang": "en",
-            "source": {
-                "id": "e479ce8332aab31d8bac6ba9584cedbb",
-                "name": "Republic World",
-                "url": "https://www.republicworld.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "3f6a83f8041fdb21c15c8c39f3daf60e",
-            "title": "McKinsey urges consultants to curb AI use as costs soar",
-            "description": "McKinsey is advising its consultants to reduce unnecessary AI usage after a significant rise in technology spending, according to a report by the Financial Times.",
-            "content": "McKinsey and Company is telling its consultants to ease up on using AI tools after seeing a massive jump in related expenses this year.\nTop leaders, including the CFO and global technology leader, are now meeting with heavy AI users to figure out sma... [554 chars]",
-            "url": "https://www.newsbytesapp.com/news/business/mckinsey-urges-consultants-to-curb-ai-use-as-costs-soar/tldr",
-            "image": "https://i.cdn.newsbytesapp.com/images/l144_14891798080863.jpg",
-            "publishedAt": "2026-12-24T02:55:37Z",
-            "lang": "en",
-            "source": {
-                "id": "eba2f6a49db29efc8343807ba675665f",
-                "name": "NewsBytes",
-                "url": "https://www.newsbytesapp.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "3bbccefd1561d82731b6e8fe3a51cd7d",
-            "title": "15 Best Custom Web Design and Development Strategies for 2027",
-            "description": "15 custom web design and development strategies for 2027: performance, Core Web Vitals, mobile-first UX, AI, accessibility, security and SEO that convert.",
-            "content": "Effective custom web design and development in 2027 should prioritize fast performance, accessible interfaces, mobile usability, secure architecture, and measurable business outcomes. AI functionality, personalization, and business integrations can p... [24297 chars]",
-            "url": "https://techbullion.com/15-best-custom-web-design-and-development-strategies-for-2027/",
-            "image": "https://techbullion.com/wp-content/uploads/2026/12/featured-223.jpg",
-            "publishedAt": "2026-12-24T02:55:08Z",
-            "lang": "en",
-            "source": {
-                "id": "c45dc51281d68ce51bff0cc4fe959bbf",
-                "name": "TechBullion",
-                "url": "https://techbullion.com",
-                "country": "gb"
             }
         }
     ]
