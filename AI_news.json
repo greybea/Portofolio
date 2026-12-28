@@ -4,166 +4,166 @@
             "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
         }
     },
-    "totalArticles": 543981,
+    "totalArticles": 544563,
     "articles": [
         {
-            "id": "6371087bcf08f9f8681e57995a4b0f4d",
-            "title": "Recent data breaches involved use of AI agentic offensive frameworks such as Artex: Police, CSA",
-            "description": "Police said they have identified overseas individuals tied to select attacks. Read more at straitstimes.com.",
-            "content": "SINGAPORE – The recent spate of data breaches against organisations in Singapore involved the use of AI-enabled tools, including agentic offensive frameworks (AOFs), said the police and the Cyber Security Agency of Singapore (CSA) in a joint statemen... [3845 chars]",
-            "url": "https://www.straitstimes.com/singapore/recent-data-breaches-involved-use-of-ai-agentic-offensive-frameworks-such-as-artex-police-csa",
-            "image": "https://cassette.sphdigital.com.sg/image/straitstimes/e7e56c1796e7665cb87475f7c0b0b8be97438df8c367f326e2f043b283fbee88?t=og",
-            "publishedAt": "2026-12-27T02:54:05Z",
-            "lang": "en",
-            "source": {
-                "id": "72bbcd9c095a3d51c97cdda7a97dba31",
-                "name": "The Straits Times",
-                "url": "https://www.straitstimes.com",
-                "country": "sg"
-            }
-        },
-        {
-            "id": "08dfdc53f30e7a5c3bc799ace6659e88",
-            "title": "Nvidia supplier SK Hynix starts production of next-gen HBM4E chips as Samsung closes in",
-            "description": "SK Hynix says its new eight-layer HBM4E chips offer improved performance and power efficiency, as Samsung narrows the gap in the AI memory market.",
-            "content": "South Korea's SK Hynix said on Sunday it had started production of its next-generation eight-layer HBM4E chips, as the Nvidia supplier seeks to fend off growing competition from rival Samsung Electronics in supplying critical components for AI data c... [1358 chars]",
-            "url": "https://www.moneycontrol.com/news/business/nvidia-supplier-sk-hynix-starts-production-of-next-gen-hbm4e-chips-as-samsung-closes-in-14111769.html",
-            "image": "https://images.moneycontrol.com/static-mcnews/2026/08/20260820033225_Hynix.jpg",
-            "publishedAt": "2026-12-27T02:45:18Z",
-            "lang": "en",
-            "source": {
-                "id": "fd3677545b80d5db7541de8e111d27ba",
-                "name": "Moneycontrol",
-                "url": "https://www.moneycontrol.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "30081d8b04b597a30b45196b0904249b",
-            "title": "Artificial intelligence and human intelligence",
-            "description": "In this world, it’s almost irrelevant whether an outage is triggered intentionally by a rogue AI agent or accidentally by a glitch in an impossibly complex digital environment",
-            "content": "The feeling that we are living through a once-in-an-epoch remaking of our world was heightened in November by an AI-assisted proof of the Riemann Hypothesis, a proof that had eluded mathematicians since the middle of the nineteenth century. I was abo... [7570 chars]",
-            "url": "https://www.telegraphindia.com/opinion/rogue-divinity-humanising-ai-bots-will-not-conceal-their-darker-side-prnt/cid/2196300",
-            "image": "https://assets.telegraphindia.com/telegraph/2026/Dec/27/1798339282_new-project-5.jpg",
-            "publishedAt": "2026-12-27T02:43:45Z",
-            "lang": "en",
-            "source": {
-                "id": "93a4f054e09bde095cda5265e575a952",
-                "name": "Telegraph India",
-                "url": "https://www.telegraphindia.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "bb9686802ae92424383502bacaaf4a02",
-            "title": "Biggest AI photo trends 2026: From Ghibli portraits to 3D figurines, the AI crazes that took over your feed",
-            "description": "AI tools took the ordinary selfie, the pet photo, the random creative idea and turned it into a viral digital identity, a nostalgic memory or a fun video by 2026.",
-            "content": "It started with people getting interested in photo manipulation, but that quickly broadened into something wider. People were taking photos of their everyday lives and using AI to turn them into something completely different. ChatGPT, Google Gemini ... [3121 chars]",
-            "url": "https://www.businesstoday.in/technology/news/story/biggest-ai-photo-trends-2026-from-ghibli-portraits-to-3d-figurines-the-ai-crazes-that-took-over-your-feed-575766-2026-12-26",
-            "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b2ffcd6b3c9c-viral-ai-trends-that-changed-social-media-in-2026-264349361-16x9.png",
-            "publishedAt": "2026-12-27T02:30:12Z",
-            "lang": "en",
-            "source": {
-                "id": "76a2f820b104591b97fed1b0932cec38",
-                "name": "Business Today",
-                "url": "https://www.businesstoday.in",
-                "country": "in"
-            }
-        },
-        {
-            "id": "1ea9f8128612cf2e6d0b1c99461a79e0",
-            "title": "Science Snapshots: December 27, 2026",
-            "description": "Three notable science updates: practical rare-earth recovery from red mud, a potential stomach cancer vaccine, and AI-generated fake citations in 2025 research literature.",
-            "content": "Practical way devised to pull rare-earths from red mud\nResearchers have found a practical way to recover critical minerals from red mud, a byproduct of producing alumina. They found that Bayer refining accumulates nearly 99% of the rare-earth element... [1456 chars]",
-            "url": "https://www.thehindu.com/sci-tech/science/science-snapshots-december-27-2026/article71846325.ece",
-            "image": "https://th-i.thgim.com/public/sci-tech/science/dv54w2/article71846322.ece/alternates/LANDSCAPE_1200/Bu%CC%88tzflethermoor_Rotschlammdeponie_Luftaufnahmen_2012-05-by-RaBoe-478-1.jpg",
-            "publishedAt": "2026-12-27T02:30:00Z",
-            "lang": "en",
-            "source": {
-                "id": "b33a42ef1c098421f66aad47a76d6a3c",
-                "name": "The Hindu",
-                "url": "https://www.thehindu.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "8f017dd70dfc3e6e8fda860da210f910",
-            "title": "How spotting mistakes in an AI answer could be a new study habit for students",
-            "description": "How spotting mistakes in an AI answer could be a new study habit for students",
-            "content": "For generations, students were taught to ask: Is this answer correct? In the AI age, they need to ask a more important question: How do I know it is correct? Generative AI’s fluency is impressive, but fluency is not the same as accuracy. An AI system... [4163 chars]",
-            "url": "https://www.thehindu.com/education/how-spotting-mistakes-in-an-ai-answer-could-be-a-new-study-habit-for-students/article71848057.ece",
-            "image": "https://th-i.thgim.com/public/incoming/gfixb1/article71848225.ece/alternates/LANDSCAPE_1200/AI.jpg",
-            "publishedAt": "2026-12-27T02:30:00Z",
-            "lang": "en",
-            "source": {
-                "id": "b33a42ef1c098421f66aad47a76d6a3c",
-                "name": "The Hindu",
-                "url": "https://www.thehindu.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "1a7ea4464c7b33745951c81a08bd06b1",
-            "title": "Bengaluru Class 9 student breaks piggy bank, helps transform traffic-hit Medahalli underbridge",
-            "description": "Mallesh said Dhravanth was the one who chose the design and colour to paint the underbridge using an AI tool.",
-            "content": "BENGALURU: Getting stuck in Bengaluru traffic on the way to school is routine for many children and it was no different for Dhravanth Raghav, a resident of Medahalli and a Grade 9 student of Bengaluru International School. Every day, he was getting s... [3922 chars]",
-            "url": "https://www.newindianexpress.com/states/karnataka/2026/Dec/27/bengaluru-class-9-student-breaks-piggy-bank-helps-transform-traffic-hit-medahalli-underbridge",
-            "image": "https://cf-images.assettype.com/newindianexpress%2F2026-12-26%2F80610hja%2FRiding-on-piggy.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-            "publishedAt": "2026-12-27T02:25:54Z",
-            "lang": "en",
-            "source": {
-                "id": "448094ed3f9461bb87a99a218cdaecfe",
-                "name": "The New Indian Express",
-                "url": "https://www.newindianexpress.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "b263e1f09e1075528496743b56b2f5ce",
-            "title": "A wave of local moratoriums is testing Ontario's AI data centre push",
-            "description": "Nick Tsergas came home with his asthma flaring, took off the N95 face mask he’d worn against the wildfire smoke turning Hamilton’s sky orange and opened his inbox.",
-            "content": "HAMILTON — Nick Tsergas came home with his asthma flaring, took off the N95 face mask he’d worn against the wildfire smoke turning Hamilton’s sky orange and opened his inbox.\nEarlier that day in July, city council voted down what would have been Cana... [10597 chars]",
-            "url": "https://www.cp24.com/local/hamilton/2026/12/27/a-wave-of-local-moratoriums-is-testing-ontarios-ai-data-centre-push/",
-            "image": "https://www.cp24.com/resizer/v2/GMJZIRGI2L2VKFUKQPTQ4R7QUM.jpg?smart=true&auth=1ee46d5cd5707cd038a81dbc7e48c43fb184df4bbf52ad2e1433b3e64ae7d76c&width=1200&height=630",
-            "publishedAt": "2026-12-27T02:25:44Z",
-            "lang": "en",
-            "source": {
-                "id": "85e5403407038478a5e7d8d100ff8e8f",
-                "name": "CP24 Toronto",
-                "url": "https://www.cp24.com",
-                "country": "ca"
-            }
-        },
-        {
-            "id": "f5b50ff2bce46d68615cf288399f4762",
-            "title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
-            "description": "SK Hynix Inc. has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as competition with Samsung Electronics Co. intensifies in the race to supply makers of artificial intelligence accelerators.",
-            "content": "SK Hynix Inc. has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as competition with Samsung Electronics Co. intensifies in the race to supply makers of artificial intelligence accelerators.\nThe South Korean ch... [276 chars]",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
-            "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i.U384cVZhmc/v0/1200x800.jpg",
-            "publishedAt": "2026-12-27T02:16:55Z",
-            "lang": "en",
-            "source": {
-                "id": "7006f2c40c7cc01195608dbfd60259b3",
-                "name": "Bloomberg",
-                "url": "https://www.bloomberg.com",
-                "country": "us"
-            }
-        },
-        {
-            "id": "30b011ab4c3bc5b6052f92458a6f3d55",
-            "title": "Know when to say no to your AI agent",
-            "description": "AI agents could make 2027 the year everyone gets a personal assistant like Jeeves from PG Wodehouse. Unlike chatbots that answer questions, these AI-powered assistants can manage tasks, remember context, monitor emails, book appointments and act independently across apps. But as people entrust them with more control, concerns over privacy, security and dependence on artificial intelligence are growing.",
-            "content": "Many of us in India grew up with PG Wodehouse, Bertie Wooster and Jeeves, the last, arguably our favourite character there. Not only was he supremely helpful, always “endeavouring to give satisfaction”, he almost divined what his master, the bumbling... [5824 chars]",
-            "url": "https://economictimes.indiatimes.com/ai/ai-insights/know-when-to-say-no-to-your-ai-agent-artificial-intelligence-in-2027-ai-personal-assistants-and-privacy-risks-jaspreet-bindra-aibeyond/articleshow/137073717.cms",
-            "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-51570,resizemode-75,msid-137073717/ai/ai-insights/know-when-to-say-no-to-your-ai-agent-artificial-intelligence-in-2027-ai-personal-assistants-and-privacy-risks-jaspreet-bindra-aibeyond.jpg",
-            "publishedAt": "2026-12-27T02:15:46Z",
+            "id": "e9d305510a593730f03add4e0891bd06",
+            "title": "A wunderkind's crash, a 1,000% coup and 10 other wild trades of 2026",
+            "description": "Global markets witnessed extraordinary trades in 2026 amid geopolitical conflicts, inflation and the AI boom. From oil and cryptocurrency volatility to prediction-market controversies, speculative bets created massive fortunes and losses. High-profile episodes involving Wall Street, Silicon Valley and government interventions highlighted unprecedented risks, market manipulation and shifting investment dynamics worldwide.",
+            "content": "Synopsis\nGlobal markets witnessed extraordinary trades in 2026 amid geopolitical conflicts, inflation and the AI boom. From oil and cryptocurrency volatility to prediction-market controversies, speculative bets created massive fortunes and losses. Hi... [24651 chars]",
+            "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/a-wunderkinds-crash-a-1000-coup-and-10-other-wild-trades-of-2026/articleshow/137098814.cms",
+            "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-327258,resizemode-75,msid-137098814/markets/us-stocks/news/a-wunderkinds-crash-a-1000-coup-and-10-other-wild-trades-of-2026.jpg",
+            "publishedAt": "2026-12-28T06:09:04Z",
             "lang": "en",
             "source": {
                 "id": "5464668c1f0466950a0b2fab5249ec6c",
                 "name": "The Economic Times",
                 "url": "https://economictimes.indiatimes.com",
                 "country": "in"
+            }
+        },
+        {
+            "id": "6542e7fa111baf6440130cb29cfde754",
+            "title": "Singapore charges Megaspeed with financial crimes",
+            "description": "SINGAPORE — Singapore prosecutors filed charges related to financial crimes on Monday against Megaspeed International, which is being investigated over claims that it diverted Nvidia AI chips to China in breach of US export controls.",
+            "content": "SINGAPORE — Singapore prosecutors filed charges related to financial crimes on Monday against Megaspeed International, which is being investigated over claims that it diverted Nvidia AI chips to China in breach of US export controls.\nTech giant Nvidi... [4383 chars]",
+            "url": "https://www.manilatimes.net/2026/12/28/business/foreign-business/singapore-charges-megaspeed-with-financial-crimes/2498025",
+            "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/28/1408443.jpg",
+            "publishedAt": "2026-12-28T06:09:00Z",
+            "lang": "en",
+            "source": {
+                "id": "7c666ee953f873d3057b310220f510df",
+                "name": "The Manila Times",
+                "url": "https://www.manilatimes.net",
+                "country": "ph"
+            }
+        },
+        {
+            "id": "0207a8fad8de2e6700afc18d1570dd2f",
+            "title": "Trump will not sign China AI chip bill but will let it become law",
+            "description": "US PRESIDENT Donald Trump said on Sunday he would allow a bill meant to curb China's access to advanced AI chips to become law without his signature, reversing his position from three days earlier that he would sign it, and warned that it would harm relations with Beijing.",
+            "content": "US PRESIDENT Donald Trump said on Sunday he would allow a bill meant to curb China's access to advanced AI chips to become law without his signature, reversing his position from three days earlier that he would sign it, and warned that it would harm ... [4747 chars]",
+            "url": "https://www.thestar.com.my/business/business-news/2026/12/28/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law",
+            "image": "https://apicms.thestar.com.my/uploads/images/2026/12/28/4281812.jpg",
+            "publishedAt": "2026-12-28T06:04:00Z",
+            "lang": "en",
+            "source": {
+                "id": "1e30d944d63d9090db5a2c2e28a8772f",
+                "name": "The Star",
+                "url": "https://www.thestar.com.my",
+                "country": "my"
+            }
+        },
+        {
+            "id": "340f16f23c504f0686786c38a2b2d75c",
+            "title": "Bonds, stocks, interest rates, AI trade: Foreign brokerage's 2027 playbook",
+            "description": "2027 Market Playbook: As investors navigate an increasingly complex global economic and market environment, 2027, analysts believe, could bring fresh opportunities as well as significant challenges across asset classes.",
+            "content": "As investors navigate an increasingly complex global economic and market environment, 2027, analysts believe, could bring fresh opportunities as well as significant challenges across asset classes.\nIllustration: Binay Sinha\nPuneet Wadhwa New Delhi\nLi... [5045 chars]",
+            "url": "https://www.business-standard.com/markets/news/bonds-stocks-interest-rates-ai-trade-foreign-brokerage-s-2027-playbook-126122800280_1.html",
+            "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2021-06/24/thumb/fitandfill/1200X628/1624474284-5502.jpg",
+            "publishedAt": "2026-12-28T06:03:23Z",
+            "lang": "en",
+            "source": {
+                "id": "44d394a4e765f82b49b452e4302a72b0",
+                "name": "Business Standard",
+                "url": "https://www.business-standard.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "a9211e7d2e266411acfc0dda52a620a6",
+            "title": "Adhoc: Centiel SA: Centiel removes European AI data center order from order backlog; 2027 guidance unchanged",
+            "description": "Centiel SA / Key word(s): Statement Centiel removes European AI data center order from order backlog; 2027 guidance unchanged 28-Dec-2026 / 07:00 CET/CEST Release of an ad hoc announcement",
+            "content": "Centiel SA / Key word(s): Statement\nCentiel removes European AI data center order from order backlog; 2027 guidance unchanged\n28-Dec-2026 / 07:00 CET/CEST\nRelease of an ad hoc announcement pursuant to Art. 53 LR\nThe issuer is solely responsible for t... [1898 chars]",
+            "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70473621-adhoc-centiel-sa-centiel-removes-european-ai-data-center-order-from-order-backlog-2027-guidance-unchanged-023.htm",
+            "image": "https://www.finanznachrichten.de/content/g/fb.png",
+            "publishedAt": "2026-12-28T06:03:00Z",
+            "lang": "en",
+            "source": {
+                "id": "757fbdd82c8f9334e4004c82ac6fb28a",
+                "name": "FinanzNachrichten",
+                "url": "https://www.finanznachrichten.de",
+                "country": "de"
+            }
+        },
+        {
+            "id": "936168eeabd044f806960e9b1f055a11",
+            "title": "AI's Golden Age Or Humanity's Darkest Hour? Satya Nadella Questions Tech Boom",
+            "description": "Microsoft CEO Satya Nadella questions whether the AI boom is truly improving people's lives. He shares five lessons from the Renaissance to ensure AI benefits humanity, keeps humans in control and shapes a better future., Technology & Science, Times Now",
+            "content": "Building Smarter AI Isn't Enough! Satya Nadella Says People Must Benefit From The Boom (AI-generated)\nMicrosoft CEO Satya Nadella has once again sounded the alarm on artificial intelligence. In his latest essay, titled ‘A Golden Age for the Living’, ... [2454 chars]",
+            "url": "https://www.timesnownews.com/technology-science/ais-golden-age-or-humanitys-darkest-hour-microsoft-ceo-satya-nadella-questions-tech-boom-article-156732457",
+            "image": "https://images.timesnownews.com/thumb/msid-156732476,thumbsize-2122383,width-1280,height-720,resizemode-75/156732476.jpg",
+            "publishedAt": "2026-12-28T06:01:59Z",
+            "lang": "en",
+            "source": {
+                "id": "d708b971b2f5b1049778dcf0e6f9ef3e",
+                "name": "Times Now",
+                "url": "https://www.timesnownews.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "e3b8348b6a3e70aaf2bc88c1fb6be779",
+            "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+            "description": "Megaspeed scrutinised after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Alice Huang",
+            "content": "Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping smuggle advanced Nvidia AI chips to China.\nThe spotlight has turned on Megaspeed after revelations former executive Alice Huang – who i... [1841 chars]",
+            "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+            "image": "https://i.guim.co.uk/img/media/c0617e3a04f0554259687e37ed2a80796ad3a623/169_0_3750_3000/master/3750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4e38e92d67d50170e18c4690aab78ac4",
+            "publishedAt": "2026-12-28T06:00:34Z",
+            "lang": "en",
+            "source": {
+                "id": "01558c024928d45cf320f6f75eede787",
+                "name": "The Guardian",
+                "url": "https://www.theguardian.com",
+                "country": "gb"
+            }
+        },
+        {
+            "id": "6f72939140e30032278f247971477ec9",
+            "title": "Where billionaires and family offices plan to invest in 2027",
+            "description": "The world’s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion.",
+            "content": "The world's wealthiest investors are heading into 2027 looking for ways to maintain exposure to the artificial intelligence boom — without letting it dominate their portfolios.\nSome are cooling off on AI stocks and buyout-backed software companies, e... [5864 chars]",
+            "url": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
+            "image": "https://image.cnbcfm.com/api/v1/image/107407507-1714396613622-gettyimages-1193063371-gusf02721.jpeg?v=1716232597&w=1920&h=1080",
+            "publishedAt": "2026-12-28T06:00:01Z",
+            "lang": "en",
+            "source": {
+                "id": "29e94cdd2d4f6a3ca7108bb0293087c6",
+                "name": "CNBC",
+                "url": "https://www.cnbc.com",
+                "country": "us"
+            }
+        },
+        {
+            "id": "4f5b8184cdfb4adb7ae9d938a1830122",
+            "title": "Harvard Dataverse And Nature.Com Go Dark As AI Uncovers Potential Research Fraud",
+            "description": "\"A cover-up in real time. These are the people who demand we worship them and that they rule over us. Somalis with PHDs.\"",
+            "content": "If America's left-wing academic elite thought the Trump administration's dismantling of DEI was the greatest threat facing Ivy League institutions, the emergence of smart and smarter AI models may prove far more significant, leveling the playing fiel... [2344 chars]",
+            "url": "https://www.zerohedge.com/political/harvard-dataverse-and-naturecom-go-dark-ai-uncovers-potential-research-fraud",
+            "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/2026-12-27_08-04-08.jpg",
+            "publishedAt": "2026-12-28T06:00:00Z",
+            "lang": "en",
+            "source": {
+                "id": "26f1ac0f127e346707d5f2a114f4ceaf",
+                "name": "ZeroHedge",
+                "url": "https://www.zerohedge.com",
+                "country": "us"
+            }
+        },
+        {
+            "id": "f6b2ecc1e44db47a8daebf868fd54101",
+            "title": "The unspoken curfew: How dark winter evenings limit women’s freedom",
+            "description": "At 5pm, the sun is gone. For millions of women, so is the freedom to simply step outside. Urban geographer Dr Leslie Kern, author of Feminist City, explained that modern cities were constructed around men's routines, imposing a \"psychological burden\" of continuous vigilance on women after dark. Investigating the causes behind this reality, Annabel Bate spoke to those taking action – including a startup founder who says she has created a wearable device which uses AI to detect signs of danger after she was attacked while walking home from a dinner, and a women-only run club leader turning dark evenings into a supportive community. But should women need to take these extra steps to feel safe in their own cities? Produced by Camille Chorley. Presented by Annabel Bate. Edited by Camille Chorley and Annabel Bate.",
+            "content": "At 5pm, the sun is gone. For millions of women, so is the freedom to simply step outside.\nUrban geographer Dr Leslie Kern, author of Feminist City, explained that modern cities were constructed around men's routines, imposing a \"psychological burden\"... [569 chars]",
+            "url": "https://www.independent.co.uk/tv/news/ai-women-safety-winter-running-b3105343.html",
+            "image": "https://cdn.ex.co/video-uploads/production/0010J000028qYZgQAM/a5cf291c-6195-4280-9e52-34732163103c-thumbnail.jpeg?cb=1798299727381",
+            "publishedAt": "2026-12-28T06:00:00Z",
+            "lang": "en",
+            "source": {
+                "id": "97497c18f5cb431f5f324b3d8643c24f",
+                "name": "The Independent",
+                "url": "https://www.independent.co.uk",
+                "country": "gb"
             }
         }
     ]
