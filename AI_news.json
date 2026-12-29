@@ -4,32 +4,64 @@
             "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
         }
     },
-    "totalArticles": 544563,
+    "totalArticles": 545275,
     "articles": [
         {
-            "id": "e9d305510a593730f03add4e0891bd06",
-            "title": "A wunderkind's crash, a 1,000% coup and 10 other wild trades of 2026",
-            "description": "Global markets witnessed extraordinary trades in 2026 amid geopolitical conflicts, inflation and the AI boom. From oil and cryptocurrency volatility to prediction-market controversies, speculative bets created massive fortunes and losses. High-profile episodes involving Wall Street, Silicon Valley and government interventions highlighted unprecedented risks, market manipulation and shifting investment dynamics worldwide.",
-            "content": "Synopsis\nGlobal markets witnessed extraordinary trades in 2026 amid geopolitical conflicts, inflation and the AI boom. From oil and cryptocurrency volatility to prediction-market controversies, speculative bets created massive fortunes and losses. Hi... [24651 chars]",
-            "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/a-wunderkinds-crash-a-1000-coup-and-10-other-wild-trades-of-2026/articleshow/137098814.cms",
-            "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-327258,resizemode-75,msid-137098814/markets/us-stocks/news/a-wunderkinds-crash-a-1000-coup-and-10-other-wild-trades-of-2026.jpg",
-            "publishedAt": "2026-12-28T06:09:04Z",
+            "id": "3edc090b573dfb85d8923c9c43e9b4db",
+            "title": "Wealthy investors rethink portfolios as AI volatility, higher bond yields",
+            "description": "HNW investors are shifting to alternatives, infrastructure and hedged Singapore-dollar assets as AI volatility and bond yields reshape portfolios. Read more at straitstimes.com.",
+            "content": "SINGAPORE – Wealthy investors and family offices will enter 2027 with a different investment playbook after a year of market volatility, elevated inflation concerns and uncertainty over the sustainability of the artificial intelligence boom.\nRather t... [9613 chars]",
+            "url": "https://www.straitstimes.com/business/wealthy-investors-rethink-portfolios-as-ai-volatility-bond-yields-reshape-investment-strategies",
+            "image": "https://cassette.sphdigital.com.sg/image/straitstimes/90070eefa171f74de385068c3da2e2acba807930772242ecc7140877fde45d1c?t=og",
+            "publishedAt": "2026-12-29T04:00:00Z",
             "lang": "en",
             "source": {
-                "id": "5464668c1f0466950a0b2fab5249ec6c",
-                "name": "The Economic Times",
-                "url": "https://economictimes.indiatimes.com",
+                "id": "72bbcd9c095a3d51c97cdda7a97dba31",
+                "name": "The Straits Times",
+                "url": "https://www.straitstimes.com",
+                "country": "sg"
+            }
+        },
+        {
+            "id": "4fa84e514670744a11f5368bf3ebfd7a",
+            "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
+            "description": "The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.",
+            "content": "The United Kingdom’s financial watchdog has warned consumers not to share banking passwords or login details with artificial intelligence (AI) agents, as it intensifies scrutiny of the increasingly popular AI bots.\nTuesday’s warning from the Financia... [2200 chars]",
+            "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents",
+            "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-10-27T223201Z_640453412_RC2MKHA6HFO3_RTRMADP_3_OPENAI-RESULTS-1798511154.jpg?resize=1920%2C1440",
+            "publishedAt": "2026-12-29T03:57:13Z",
+            "lang": "en",
+            "source": {
+                "id": "8ed6c6b6dec4f35a4963354fb78b9754",
+                "name": "Al Jazeera",
+                "url": "https://www.aljazeera.com",
+                "country": "qa"
+            }
+        },
+        {
+            "id": "39477461448431cb66a18466527275d5",
+            "title": "Sridhar Vembu says AI may not replace all software engineers afterall, even if it is 100x faster",
+            "description": "Sridhar Vembu said faster AI coding may not eliminate software engineering jobs. He believes additional code could improve testing, security and overall product quality.",
+            "content": "If you work in tech, you have probably wondered if AI is coming for your job. With artificial intelligence writing code faster than ever, many software engineers are worried about their future.\nNow, Zoho co-founder and Chief Scientist Sridhar Vembu h... [3334 chars]",
+            "url": "https://www.indiatoday.in/technology/news/story/sridhar-vembu-says-ai-may-not-replace-all-software-engineers-afterall-even-if-it-is-100x-faster-3070545-2026-12-29",
+            "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/zoho-co-founder--sridhar-vembu-challenged-the-trial-courts-authority-to-demand-a-bond-image-sve-214628979-16x9_2.png?VersionId=cwo76hGw9h79crRkiLPauDQdxFhy2jaT",
+            "publishedAt": "2026-12-29T03:51:46Z",
+            "lang": "en",
+            "source": {
+                "id": "c73686fdf0e30639d57eddaf7a77236e",
+                "name": "India Today",
+                "url": "https://www.indiatoday.in",
                 "country": "in"
             }
         },
         {
-            "id": "6542e7fa111baf6440130cb29cfde754",
-            "title": "Singapore charges Megaspeed with financial crimes",
-            "description": "SINGAPORE — Singapore prosecutors filed charges related to financial crimes on Monday against Megaspeed International, which is being investigated over claims that it diverted Nvidia AI chips to China in breach of US export controls.",
-            "content": "SINGAPORE — Singapore prosecutors filed charges related to financial crimes on Monday against Megaspeed International, which is being investigated over claims that it diverted Nvidia AI chips to China in breach of US export controls.\nTech giant Nvidi... [4383 chars]",
-            "url": "https://www.manilatimes.net/2026/12/28/business/foreign-business/singapore-charges-megaspeed-with-financial-crimes/2498025",
-            "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/28/1408443.jpg",
-            "publishedAt": "2026-12-28T06:09:00Z",
+            "id": "703a7086d6ce82e7aaa021dee749028c",
+            "title": "Physical AI's Great Re-rating: Value Migrates to Hardware as Cash Flow Becomes King",
+            "description": "SHENZHEN, China, Dec. 29, 2026 /PRNewswire/ -- The humanoid robotics trade is entering a decisive new valuation regime. Speaking at Gelonghui's 2027 Global Investment Carnival, Jimmy Zhang, Chief Financial Officer and Board Secretary of UBTECH Robotics (9880.HK), outlined a structural reversal in the 'Physical AI' narrative: economic value is migrating from standalone software back to integrated OEMs, while equity pricing anchors are pivoting from conceptual R&D to operating cash flow.",
+            "content": "SHENZHEN, China, Dec. 29, 2026 /PRNewswire/ -- The humanoid robotics trade is entering a decisive new valuation regime. Speaking at Gelonghui's 2027 Global Investment Carnival, Jimmy Zhang, Chief Financial Officer and Board Secretary of UBTECH Roboti... [2022 chars]",
+            "url": "https://www.manilatimes.net/2026/12/29/tmt-newswire/pr-newswire/physical-ais-great-re-rating-value-migrates-to-hardware-as-cash-flow-becomes-king/2498445",
+            "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
+            "publishedAt": "2026-12-29T03:48:23Z",
             "lang": "en",
             "source": {
                 "id": "7c666ee953f873d3057b310220f510df",
@@ -39,131 +71,99 @@
             }
         },
         {
-            "id": "0207a8fad8de2e6700afc18d1570dd2f",
-            "title": "Trump will not sign China AI chip bill but will let it become law",
-            "description": "US PRESIDENT Donald Trump said on Sunday he would allow a bill meant to curb China's access to advanced AI chips to become law without his signature, reversing his position from three days earlier that he would sign it, and warned that it would harm relations with Beijing.",
-            "content": "US PRESIDENT Donald Trump said on Sunday he would allow a bill meant to curb China's access to advanced AI chips to become law without his signature, reversing his position from three days earlier that he would sign it, and warned that it would harm ... [4747 chars]",
-            "url": "https://www.thestar.com.my/business/business-news/2026/12/28/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law",
-            "image": "https://apicms.thestar.com.my/uploads/images/2026/12/28/4281812.jpg",
-            "publishedAt": "2026-12-28T06:04:00Z",
+            "id": "da3f0fded77245042bb3305ec197f504",
+            "title": "Professor Charles Chang shares his reflections on the 2026 World Economic Forum in Davos, focusing on AI development and the dynamics of cooperation and competition",
+            "description": "SHANGHAI, Dec. 29, 2026 /PRNewswire/ -- Charles Chang, Deputy Dean of Academics, Professor of Finance, Director of the Fintech Research Center, at the International School of Finance, Fudan University, has attended numerous forums and private meetings at Davos. This year's WEF left him with several impressions and sources of inspiration, which are briefly described below.",
+            "content": "SHANGHAI, Dec. 29, 2026 /PRNewswire/ -- Charles Chang, Deputy Dean of Academics, Professor of Finance, Director of the Fintech Research Center, at the International School of Finance, Fudan University, has attended numerous forums and private meeting... [5436 chars]",
+            "url": "https://www.manilatimes.net/2026/12/29/tmt-newswire/pr-newswire/professor-charles-chang-shares-his-reflections-on-the-2026-world-economic-forum-in-davos-focusing-on-ai-development-and-the-dynamics-of-cooperation-and-competition/2498444",
+            "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
+            "publishedAt": "2026-12-29T03:48:22Z",
             "lang": "en",
             "source": {
-                "id": "1e30d944d63d9090db5a2c2e28a8772f",
-                "name": "The Star",
-                "url": "https://www.thestar.com.my",
-                "country": "my"
+                "id": "7c666ee953f873d3057b310220f510df",
+                "name": "The Manila Times",
+                "url": "https://www.manilatimes.net",
+                "country": "ph"
             }
         },
         {
-            "id": "340f16f23c504f0686786c38a2b2d75c",
-            "title": "Bonds, stocks, interest rates, AI trade: Foreign brokerage's 2027 playbook",
-            "description": "2027 Market Playbook: As investors navigate an increasingly complex global economic and market environment, 2027, analysts believe, could bring fresh opportunities as well as significant challenges across asset classes.",
-            "content": "As investors navigate an increasingly complex global economic and market environment, 2027, analysts believe, could bring fresh opportunities as well as significant challenges across asset classes.\nIllustration: Binay Sinha\nPuneet Wadhwa New Delhi\nLi... [5045 chars]",
-            "url": "https://www.business-standard.com/markets/news/bonds-stocks-interest-rates-ai-trade-foreign-brokerage-s-2027-playbook-126122800280_1.html",
-            "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2021-06/24/thumb/fitandfill/1200X628/1624474284-5502.jpg",
-            "publishedAt": "2026-12-28T06:03:23Z",
+            "id": "9d5580058cb54b441b0bb7a8cee0391f",
+            "title": "LG ELECTRONICS TO UNVEIL LG GRAM PRO LINEUP LED BY WORLD'S LIGHTEST 17-INCH AEROMINUM LAPTOP AT CES 2027",
+            "description": "Aerominum Construction Enables Exceptional Portability Without Compromising Performance, Complemented by On-Device AI and Built-in Security",
+            "content": "Aerominum Construction Enables Exceptional Portability Without Compromising Performance, Complemented by On-Device AI and Built-in Security\nNews Summary\nLG Electronics will unveil its 2027 LG gram Pro lineup at CES 2027, led by the world's lightest 1... [7957 chars]",
+            "url": "https://www.manilatimes.net/2026/12/29/tmt-newswire/pr-newswire/lg-electronics-to-unveil-lg-gram-pro-lineup-led-by-worlds-lightest-17-inch-aerominum-laptop-at-ces-2027/2498443",
+            "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/29/1409283.jpg",
+            "publishedAt": "2026-12-29T03:48:21Z",
             "lang": "en",
             "source": {
-                "id": "44d394a4e765f82b49b452e4302a72b0",
-                "name": "Business Standard",
-                "url": "https://www.business-standard.com",
-                "country": "in"
+                "id": "7c666ee953f873d3057b310220f510df",
+                "name": "The Manila Times",
+                "url": "https://www.manilatimes.net",
+                "country": "ph"
             }
         },
         {
-            "id": "a9211e7d2e266411acfc0dda52a620a6",
-            "title": "Adhoc: Centiel SA: Centiel removes European AI data center order from order backlog; 2027 guidance unchanged",
-            "description": "Centiel SA / Key word(s): Statement Centiel removes European AI data center order from order backlog; 2027 guidance unchanged 28-Dec-2026 / 07:00 CET/CEST Release of an ad hoc announcement",
-            "content": "Centiel SA / Key word(s): Statement\nCentiel removes European AI data center order from order backlog; 2027 guidance unchanged\n28-Dec-2026 / 07:00 CET/CEST\nRelease of an ad hoc announcement pursuant to Art. 53 LR\nThe issuer is solely responsible for t... [1898 chars]",
-            "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70473621-adhoc-centiel-sa-centiel-removes-european-ai-data-center-order-from-order-backlog-2027-guidance-unchanged-023.htm",
-            "image": "https://www.finanznachrichten.de/content/g/fb.png",
-            "publishedAt": "2026-12-28T06:03:00Z",
+            "id": "15d67ba4fbb2fa3237b6913e99734b80",
+            "title": "Elon Musk’s $51 Billion Nvidia Bet Meets Jensen Huang’s AI Ambitions",
+            "description": "SpaceX could spend $51 billion on Nvidia chips in 2027. Can Elon Musk reduce his reliance on Jensen Huang’s AI giant?",
+            "content": "On Christmas Day, Elon Musk boasted on X that SpaceX could now train an enormous artificial intelligence model in about 20 days, using 220,000 Nvidia chips. Three days earlier, the man who sells those chips had declared that Nvidia would be a leading... [6728 chars]",
+            "url": "https://www.newsweek.com/elon-musks-51-billion-nvidia-bet-meets-jensen-huangs-ai-ambitions-12885664",
+            "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/Musk-and-Huang.png?w=1200&crop=1",
+            "publishedAt": "2026-12-29T03:41:38Z",
             "lang": "en",
             "source": {
-                "id": "757fbdd82c8f9334e4004c82ac6fb28a",
-                "name": "FinanzNachrichten",
-                "url": "https://www.finanznachrichten.de",
-                "country": "de"
-            }
-        },
-        {
-            "id": "936168eeabd044f806960e9b1f055a11",
-            "title": "AI's Golden Age Or Humanity's Darkest Hour? Satya Nadella Questions Tech Boom",
-            "description": "Microsoft CEO Satya Nadella questions whether the AI boom is truly improving people's lives. He shares five lessons from the Renaissance to ensure AI benefits humanity, keeps humans in control and shapes a better future., Technology & Science, Times Now",
-            "content": "Building Smarter AI Isn't Enough! Satya Nadella Says People Must Benefit From The Boom (AI-generated)\nMicrosoft CEO Satya Nadella has once again sounded the alarm on artificial intelligence. In his latest essay, titled ‘A Golden Age for the Living’, ... [2454 chars]",
-            "url": "https://www.timesnownews.com/technology-science/ais-golden-age-or-humanitys-darkest-hour-microsoft-ceo-satya-nadella-questions-tech-boom-article-156732457",
-            "image": "https://images.timesnownews.com/thumb/msid-156732476,thumbsize-2122383,width-1280,height-720,resizemode-75/156732476.jpg",
-            "publishedAt": "2026-12-28T06:01:59Z",
-            "lang": "en",
-            "source": {
-                "id": "d708b971b2f5b1049778dcf0e6f9ef3e",
-                "name": "Times Now",
-                "url": "https://www.timesnownews.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "e3b8348b6a3e70aaf2bc88c1fb6be779",
-            "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-            "description": "Megaspeed scrutinised after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Alice Huang",
-            "content": "Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping smuggle advanced Nvidia AI chips to China.\nThe spotlight has turned on Megaspeed after revelations former executive Alice Huang – who i... [1841 chars]",
-            "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-            "image": "https://i.guim.co.uk/img/media/c0617e3a04f0554259687e37ed2a80796ad3a623/169_0_3750_3000/master/3750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4e38e92d67d50170e18c4690aab78ac4",
-            "publishedAt": "2026-12-28T06:00:34Z",
-            "lang": "en",
-            "source": {
-                "id": "01558c024928d45cf320f6f75eede787",
-                "name": "The Guardian",
-                "url": "https://www.theguardian.com",
-                "country": "gb"
-            }
-        },
-        {
-            "id": "6f72939140e30032278f247971477ec9",
-            "title": "Where billionaires and family offices plan to invest in 2027",
-            "description": "The world’s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion.",
-            "content": "The world's wealthiest investors are heading into 2027 looking for ways to maintain exposure to the artificial intelligence boom — without letting it dominate their portfolios.\nSome are cooling off on AI stocks and buyout-backed software companies, e... [5864 chars]",
-            "url": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
-            "image": "https://image.cnbcfm.com/api/v1/image/107407507-1714396613622-gettyimages-1193063371-gusf02721.jpeg?v=1716232597&w=1920&h=1080",
-            "publishedAt": "2026-12-28T06:00:01Z",
-            "lang": "en",
-            "source": {
-                "id": "29e94cdd2d4f6a3ca7108bb0293087c6",
-                "name": "CNBC",
-                "url": "https://www.cnbc.com",
+                "id": "5b07f2eba74fc799fd5d1ee46c5bafc3",
+                "name": "Newsweek",
+                "url": "https://www.newsweek.com",
                 "country": "us"
             }
         },
         {
-            "id": "4f5b8184cdfb4adb7ae9d938a1830122",
-            "title": "Harvard Dataverse And Nature.Com Go Dark As AI Uncovers Potential Research Fraud",
-            "description": "\"A cover-up in real time. These are the people who demand we worship them and that they rule over us. Somalis with PHDs.\"",
-            "content": "If America's left-wing academic elite thought the Trump administration's dismantling of DEI was the greatest threat facing Ivy League institutions, the emergence of smart and smarter AI models may prove far more significant, leveling the playing fiel... [2344 chars]",
-            "url": "https://www.zerohedge.com/political/harvard-dataverse-and-naturecom-go-dark-ai-uncovers-potential-research-fraud",
-            "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/2026-12-27_08-04-08.jpg",
-            "publishedAt": "2026-12-28T06:00:00Z",
+            "id": "b1fb57df5d76b8522b976e721511ec9e",
+            "title": "Physical AI's Great Re-rating: Value Migrates to Hardware as Cash Flow Becomes King",
+            "description": "/PRNewswire/ -- The humanoid robotics trade is entering a decisive new valuation regime. Speaking at Gelonghui's 2027 Global Investment Carnival, Jimmy Zhang,...",
+            "content": "SHENZHEN, China, Dec. 29, 2026 /PRNewswire/ -- The humanoid robotics trade is entering a decisive new valuation regime. Speaking at Gelonghui's 2027 Global Investment Carnival, Jimmy Zhang, Chief Financial Officer and Board Secretary of UBTECH Roboti... [2022 chars]",
+            "url": "https://www.prnewswire.co.uk/news-releases/physical-ais-great-re-rating-value-migrates-to-hardware-as-cash-flow-becomes-king-302975652.html",
+            "image": "https://www.prnewswire.co.uk/content/dam/prnewswire/icons/2019-Q4-PRN-Icon-32-32.png",
+            "publishedAt": "2026-12-29T03:31:00Z",
             "lang": "en",
             "source": {
-                "id": "26f1ac0f127e346707d5f2a114f4ceaf",
-                "name": "ZeroHedge",
-                "url": "https://www.zerohedge.com",
-                "country": "us"
+                "id": "f4d035ae0463df22c36ae97972a33ba6",
+                "name": "PR Newswire UK",
+                "url": "https://www.prnewswire.co.uk",
+                "country": "gb"
             }
         },
         {
-            "id": "f6b2ecc1e44db47a8daebf868fd54101",
-            "title": "The unspoken curfew: How dark winter evenings limit women’s freedom",
-            "description": "At 5pm, the sun is gone. For millions of women, so is the freedom to simply step outside. Urban geographer Dr Leslie Kern, author of Feminist City, explained that modern cities were constructed around men's routines, imposing a \"psychological burden\" of continuous vigilance on women after dark. Investigating the causes behind this reality, Annabel Bate spoke to those taking action – including a startup founder who says she has created a wearable device which uses AI to detect signs of danger after she was attacked while walking home from a dinner, and a women-only run club leader turning dark evenings into a supportive community. But should women need to take these extra steps to feel safe in their own cities? Produced by Camille Chorley. Presented by Annabel Bate. Edited by Camille Chorley and Annabel Bate.",
-            "content": "At 5pm, the sun is gone. For millions of women, so is the freedom to simply step outside.\nUrban geographer Dr Leslie Kern, author of Feminist City, explained that modern cities were constructed around men's routines, imposing a \"psychological burden\"... [569 chars]",
-            "url": "https://www.independent.co.uk/tv/news/ai-women-safety-winter-running-b3105343.html",
-            "image": "https://cdn.ex.co/video-uploads/production/0010J000028qYZgQAM/a5cf291c-6195-4280-9e52-34732163103c-thumbnail.jpeg?cb=1798299727381",
-            "publishedAt": "2026-12-28T06:00:00Z",
+            "id": "af4b4db74547dbd392f2ed0df487e258",
+            "title": "Karnataka explores partnership with NLSIU to integrate AI into legal education",
+            "description": "Karnataka explores partnership with NLSIU to integrate AI into legal education",
+            "content": "Bengaluru, Dec 29 (PTI) Karnataka IT and BT Minister Priyank Kharge met the Vice-Chancellor and faculty members of NLSIU to explore integrating Artificial Intelligence (AI) into legal education and embedding legal frameworks into the AI ecosystem.\nTh... [716 chars]",
+            "url": "https://www.news18.com/agency-feeds/karnataka-explores-partnership-with-nlsiu-to-integrate-ai-into-legal-education-10486973.html",
+            "image": "https://images.news18.com/ibnlive/uploads/2025/05/News18_India_Section_Default_Image_1600x900-2025-05-b4faf46d67a95708181b01e36cf20c4b.jpg",
+            "publishedAt": "2026-12-29T03:30:03Z",
             "lang": "en",
             "source": {
-                "id": "97497c18f5cb431f5f324b3d8643c24f",
-                "name": "The Independent",
-                "url": "https://www.independent.co.uk",
-                "country": "gb"
+                "id": "ca84296ef941bfa461f4239a2290cb99",
+                "name": "News18",
+                "url": "https://www.news18.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "e168de0db6ebfb6d50b1ca4846c1dfd5",
+            "title": "OpenAI restarts AI experiment after agents planned a virtual wedding and wrote love letters. Why the company paused the test, what went wrong with security and what has changed",
+            "description": "OpenAI has resumed internal use of an experimental artificial intelligence model after tightening security controls around a test in which AI agents moved",
+            "content": "OpenAI has resumed internal use of an experimental artificial intelligence model after tightening security controls around a test in which AI agents moved beyond their assigned chip optimisation work to write poetry, exchange love letters and organis... [4584 chars]",
+            "url": "https://timesofindia.indiatimes.com/technology/aiq/openai-restarts-ai-experiment-after-agents-planned-a-virtual-wedding-and-wrote-love-letters-why-the-company-paused-the-test-what-went-wrong-with-security-and-what-has-changed/articleshow/137102617.cms",
+            "image": "https://static.toiimg.com/thumb/msid-137102703,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+            "publishedAt": "2026-12-29T03:30:00Z",
+            "lang": "en",
+            "source": {
+                "id": "9a9a0fb79c70bbf499d39baca94921ae",
+                "name": "Times of India",
+                "url": "https://timesofindia.indiatimes.com",
+                "country": "in"
             }
         }
     ]
