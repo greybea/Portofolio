@@ -4,144 +4,80 @@
             "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
         }
     },
-    "totalArticles": 545275,
+    "totalArticles": 546171,
     "articles": [
         {
-            "id": "3edc090b573dfb85d8923c9c43e9b4db",
-            "title": "Wealthy investors rethink portfolios as AI volatility, higher bond yields",
-            "description": "HNW investors are shifting to alternatives, infrastructure and hedged Singapore-dollar assets as AI volatility and bond yields reshape portfolios. Read more at straitstimes.com.",
-            "content": "SINGAPORE – Wealthy investors and family offices will enter 2027 with a different investment playbook after a year of market volatility, elevated inflation concerns and uncertainty over the sustainability of the artificial intelligence boom.\nRather t... [9613 chars]",
-            "url": "https://www.straitstimes.com/business/wealthy-investors-rethink-portfolios-as-ai-volatility-bond-yields-reshape-investment-strategies",
-            "image": "https://cassette.sphdigital.com.sg/image/straitstimes/90070eefa171f74de385068c3da2e2acba807930772242ecc7140877fde45d1c?t=og",
-            "publishedAt": "2026-12-29T04:00:00Z",
+            "id": "6c113e542361d430128781cbf379c3bf",
+            "title": "Rami Al Tobgy Launches Dear Adam, an AI Platform Built Around Understanding Rather Than Agreement",
+            "description": "The AI-powered web application combines personal reflection with the ability for two people to explore a shared situation independently, while preserving their privacy and personal voice.",
+            "content": "The AI-powered web application combines personal reflection with the ability for two people to explore a shared situation independently, while preserving their privacy and personal voice.\nDubai, United Arab Emirates, Dec. 29, 2026 (GLOBE NEWSWIRE) --... [5575 chars]",
+            "url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/globenewswire/rami-al-tobgy-launches-dear-adam-an-ai-platform-built-around-understanding-rather-than-agreement/2498923",
+            "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/30/1410192.jpg",
+            "publishedAt": "2026-12-30T03:48:58Z",
             "lang": "en",
             "source": {
-                "id": "72bbcd9c095a3d51c97cdda7a97dba31",
-                "name": "The Straits Times",
-                "url": "https://www.straitstimes.com",
-                "country": "sg"
+                "id": "7c666ee953f873d3057b310220f510df",
+                "name": "The Manila Times",
+                "url": "https://www.manilatimes.net",
+                "country": "ph"
             }
         },
         {
-            "id": "4fa84e514670744a11f5368bf3ebfd7a",
-            "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
-            "description": "The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.",
-            "content": "The United Kingdom’s financial watchdog has warned consumers not to share banking passwords or login details with artificial intelligence (AI) agents, as it intensifies scrutiny of the increasingly popular AI bots.\nTuesday’s warning from the Financia... [2200 chars]",
-            "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents",
-            "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-10-27T223201Z_640453412_RC2MKHA6HFO3_RTRMADP_3_OPENAI-RESULTS-1798511154.jpg?resize=1920%2C1440",
-            "publishedAt": "2026-12-29T03:57:13Z",
+            "id": "9cc8528424873b655653132841654465",
+            "title": "Airwheel Cabin Luxury Smart 20 inch Electric Suitcase Wins 2026 American Good Design Award Platinum Award, Recognized for Innovation in Ai Wheel Carry on Hand Airport Luggage Design",
+            "description": "Combining electric mobility, intelligent interaction and innovative industrial design, Airwheel continues to explore how smart technology can enhance the modern travel experience.",
+            "content": "Combining electric mobility, intelligent interaction and innovative industrial design, Airwheel continues to explore how smart technology can enhance the modern travel experience.\nBRUSSELS, BELGIUM, Dec. 29, 2026 (GLOBE NEWSWIRE) -- Airwheel, a smart... [12028 chars]",
+            "url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/globenewswire/airwheel-cabin-luxury-smart-20-inch-electric-suitcase-wins-2026-american-good-design-award-platinum-award-recognized-for-innovation-in-ai-wheel-carry-on-hand-airport-luggage-design/2498922",
+            "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/30/1410186.jpg",
+            "publishedAt": "2026-12-30T03:48:55Z",
             "lang": "en",
             "source": {
-                "id": "8ed6c6b6dec4f35a4963354fb78b9754",
-                "name": "Al Jazeera",
-                "url": "https://www.aljazeera.com",
-                "country": "qa"
+                "id": "7c666ee953f873d3057b310220f510df",
+                "name": "The Manila Times",
+                "url": "https://www.manilatimes.net",
+                "country": "ph"
             }
         },
         {
-            "id": "39477461448431cb66a18466527275d5",
-            "title": "Sridhar Vembu says AI may not replace all software engineers afterall, even if it is 100x faster",
-            "description": "Sridhar Vembu said faster AI coding may not eliminate software engineering jobs. He believes additional code could improve testing, security and overall product quality.",
-            "content": "If you work in tech, you have probably wondered if AI is coming for your job. With artificial intelligence writing code faster than ever, many software engineers are worried about their future.\nNow, Zoho co-founder and Chief Scientist Sridhar Vembu h... [3334 chars]",
-            "url": "https://www.indiatoday.in/technology/news/story/sridhar-vembu-says-ai-may-not-replace-all-software-engineers-afterall-even-if-it-is-100x-faster-3070545-2026-12-29",
-            "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/zoho-co-founder--sridhar-vembu-challenged-the-trial-courts-authority-to-demand-a-bond-image-sve-214628979-16x9_2.png?VersionId=cwo76hGw9h79crRkiLPauDQdxFhy2jaT",
-            "publishedAt": "2026-12-29T03:51:46Z",
+            "id": "dda5d956142f963e56d43ea601ffaf8c",
+            "title": "'Never Want To Hurt Sentiments...': Guru Randhawa Apologises After Backlash Over AI-Generated Photo With Guru Nanak, Deletes Post",
+            "description": "Singer Guru Randhawa issued an apology after facing backlash for sharing an AI-generated picture depicting Guru Nanak embracing him. The singer clarified that the picture was gifted to him by a fan before his Delhi concert and that he shared it out of gratitude. \"I never want to hurt the sentiments of my people..,\" he wrote after deleting the post.",
+            "content": "Singer Guru Randhawa recently faced backlash on social media after sharing an edited, AI-generated picture featuring him with Sikhism’s first Guru, Guru Nanak. The framed image appeared to show Guru Nanak embracing the singer, while Randhawa was seen... [1498 chars]",
+            "url": "https://www.freepressjournal.in/entertainment/never-want-to-hurt-sentiments-guru-randhawa-apologises-after-backlash-over-ai-generated-photo-with-guru-nanak-deletes-post",
+            "image": "https://media.assettype.com/freepressjournal/2026-12-30/3lvgtmop/guru-randhawa-guru-nanak-photo.jpg",
+            "publishedAt": "2026-12-30T03:46:37Z",
             "lang": "en",
             "source": {
-                "id": "c73686fdf0e30639d57eddaf7a77236e",
-                "name": "India Today",
-                "url": "https://www.indiatoday.in",
+                "id": "7eeaf9a839918543cc708f2d331c3be4",
+                "name": "Free Press Journal",
+                "url": "https://www.freepressjournal.in",
                 "country": "in"
             }
         },
         {
-            "id": "703a7086d6ce82e7aaa021dee749028c",
-            "title": "Physical AI's Great Re-rating: Value Migrates to Hardware as Cash Flow Becomes King",
-            "description": "SHENZHEN, China, Dec. 29, 2026 /PRNewswire/ -- The humanoid robotics trade is entering a decisive new valuation regime. Speaking at Gelonghui's 2027 Global Investment Carnival, Jimmy Zhang, Chief Financial Officer and Board Secretary of UBTECH Robotics (9880.HK), outlined a structural reversal in the 'Physical AI' narrative: economic value is migrating from standalone software back to integrated OEMs, while equity pricing anchors are pivoting from conceptual R&D to operating cash flow.",
-            "content": "SHENZHEN, China, Dec. 29, 2026 /PRNewswire/ -- The humanoid robotics trade is entering a decisive new valuation regime. Speaking at Gelonghui's 2027 Global Investment Carnival, Jimmy Zhang, Chief Financial Officer and Board Secretary of UBTECH Roboti... [2022 chars]",
-            "url": "https://www.manilatimes.net/2026/12/29/tmt-newswire/pr-newswire/physical-ais-great-re-rating-value-migrates-to-hardware-as-cash-flow-becomes-king/2498445",
-            "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
-            "publishedAt": "2026-12-29T03:48:23Z",
+            "id": "1edf754bdf20145f42538628dfa43d11",
+            "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centers",
+            "description": "In September, AI insiders warned the technology could ultimately wipe out humanity.",
+            "content": "Rogue agents attempted to hack government websites and warnings mounted over the threat AI posed to the ⁠cryptographic algorithms that ​have long kept internet services secure.\nOutages took down Microsoft Outlook, US banks and a National Security Age... [3531 chars]",
+            "url": "https://indianexpress.com/article/technology/tech-news-technology/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centers-11026444/",
+            "image": "https://images.indianexpress.com/2026/09/artificial-intelligence_20260915091944.jpg",
+            "publishedAt": "2026-12-30T03:46:15Z",
             "lang": "en",
             "source": {
-                "id": "7c666ee953f873d3057b310220f510df",
-                "name": "The Manila Times",
-                "url": "https://www.manilatimes.net",
-                "country": "ph"
+                "id": "6a3aad3dbb44ac873f72b594aaea22c4",
+                "name": "The Indian Express",
+                "url": "https://indianexpress.com",
+                "country": "in"
             }
         },
         {
-            "id": "da3f0fded77245042bb3305ec197f504",
-            "title": "Professor Charles Chang shares his reflections on the 2026 World Economic Forum in Davos, focusing on AI development and the dynamics of cooperation and competition",
-            "description": "SHANGHAI, Dec. 29, 2026 /PRNewswire/ -- Charles Chang, Deputy Dean of Academics, Professor of Finance, Director of the Fintech Research Center, at the International School of Finance, Fudan University, has attended numerous forums and private meetings at Davos. This year's WEF left him with several impressions and sources of inspiration, which are briefly described below.",
-            "content": "SHANGHAI, Dec. 29, 2026 /PRNewswire/ -- Charles Chang, Deputy Dean of Academics, Professor of Finance, Director of the Fintech Research Center, at the International School of Finance, Fudan University, has attended numerous forums and private meeting... [5436 chars]",
-            "url": "https://www.manilatimes.net/2026/12/29/tmt-newswire/pr-newswire/professor-charles-chang-shares-his-reflections-on-the-2026-world-economic-forum-in-davos-focusing-on-ai-development-and-the-dynamics-of-cooperation-and-competition/2498444",
-            "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
-            "publishedAt": "2026-12-29T03:48:22Z",
-            "lang": "en",
-            "source": {
-                "id": "7c666ee953f873d3057b310220f510df",
-                "name": "The Manila Times",
-                "url": "https://www.manilatimes.net",
-                "country": "ph"
-            }
-        },
-        {
-            "id": "9d5580058cb54b441b0bb7a8cee0391f",
-            "title": "LG ELECTRONICS TO UNVEIL LG GRAM PRO LINEUP LED BY WORLD'S LIGHTEST 17-INCH AEROMINUM LAPTOP AT CES 2027",
-            "description": "Aerominum Construction Enables Exceptional Portability Without Compromising Performance, Complemented by On-Device AI and Built-in Security",
-            "content": "Aerominum Construction Enables Exceptional Portability Without Compromising Performance, Complemented by On-Device AI and Built-in Security\nNews Summary\nLG Electronics will unveil its 2027 LG gram Pro lineup at CES 2027, led by the world's lightest 1... [7957 chars]",
-            "url": "https://www.manilatimes.net/2026/12/29/tmt-newswire/pr-newswire/lg-electronics-to-unveil-lg-gram-pro-lineup-led-by-worlds-lightest-17-inch-aerominum-laptop-at-ces-2027/2498443",
-            "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/29/1409283.jpg",
-            "publishedAt": "2026-12-29T03:48:21Z",
-            "lang": "en",
-            "source": {
-                "id": "7c666ee953f873d3057b310220f510df",
-                "name": "The Manila Times",
-                "url": "https://www.manilatimes.net",
-                "country": "ph"
-            }
-        },
-        {
-            "id": "15d67ba4fbb2fa3237b6913e99734b80",
-            "title": "Elon Musk’s $51 Billion Nvidia Bet Meets Jensen Huang’s AI Ambitions",
-            "description": "SpaceX could spend $51 billion on Nvidia chips in 2027. Can Elon Musk reduce his reliance on Jensen Huang’s AI giant?",
-            "content": "On Christmas Day, Elon Musk boasted on X that SpaceX could now train an enormous artificial intelligence model in about 20 days, using 220,000 Nvidia chips. Three days earlier, the man who sells those chips had declared that Nvidia would be a leading... [6728 chars]",
-            "url": "https://www.newsweek.com/elon-musks-51-billion-nvidia-bet-meets-jensen-huangs-ai-ambitions-12885664",
-            "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/Musk-and-Huang.png?w=1200&crop=1",
-            "publishedAt": "2026-12-29T03:41:38Z",
-            "lang": "en",
-            "source": {
-                "id": "5b07f2eba74fc799fd5d1ee46c5bafc3",
-                "name": "Newsweek",
-                "url": "https://www.newsweek.com",
-                "country": "us"
-            }
-        },
-        {
-            "id": "b1fb57df5d76b8522b976e721511ec9e",
-            "title": "Physical AI's Great Re-rating: Value Migrates to Hardware as Cash Flow Becomes King",
-            "description": "/PRNewswire/ -- The humanoid robotics trade is entering a decisive new valuation regime. Speaking at Gelonghui's 2027 Global Investment Carnival, Jimmy Zhang,...",
-            "content": "SHENZHEN, China, Dec. 29, 2026 /PRNewswire/ -- The humanoid robotics trade is entering a decisive new valuation regime. Speaking at Gelonghui's 2027 Global Investment Carnival, Jimmy Zhang, Chief Financial Officer and Board Secretary of UBTECH Roboti... [2022 chars]",
-            "url": "https://www.prnewswire.co.uk/news-releases/physical-ais-great-re-rating-value-migrates-to-hardware-as-cash-flow-becomes-king-302975652.html",
-            "image": "https://www.prnewswire.co.uk/content/dam/prnewswire/icons/2019-Q4-PRN-Icon-32-32.png",
-            "publishedAt": "2026-12-29T03:31:00Z",
-            "lang": "en",
-            "source": {
-                "id": "f4d035ae0463df22c36ae97972a33ba6",
-                "name": "PR Newswire UK",
-                "url": "https://www.prnewswire.co.uk",
-                "country": "gb"
-            }
-        },
-        {
-            "id": "af4b4db74547dbd392f2ed0df487e258",
-            "title": "Karnataka explores partnership with NLSIU to integrate AI into legal education",
-            "description": "Karnataka explores partnership with NLSIU to integrate AI into legal education",
-            "content": "Bengaluru, Dec 29 (PTI) Karnataka IT and BT Minister Priyank Kharge met the Vice-Chancellor and faculty members of NLSIU to explore integrating Artificial Intelligence (AI) into legal education and embedding legal frameworks into the AI ecosystem.\nTh... [716 chars]",
-            "url": "https://www.news18.com/agency-feeds/karnataka-explores-partnership-with-nlsiu-to-integrate-ai-into-legal-education-10486973.html",
-            "image": "https://images.news18.com/ibnlive/uploads/2025/05/News18_India_Section_Default_Image_1600x900-2025-05-b4faf46d67a95708181b01e36cf20c4b.jpg",
-            "publishedAt": "2026-12-29T03:30:03Z",
+            "id": "0c0d331765ac9813838536c068c2c095",
+            "title": "Which Are India's Top AI Engineering Colleges? IIT Kharagpur Secures Rank 1, BITS Pilani Third",
+            "description": "IIRF AI Ranking 2026 Released: According to the ranking, IIT Kharagpur secured rank 1 with a score of 70, while Dayananda Sagar University came in 2nd and BITS Pilani at rank 3.",
+            "content": "IIRF AI Ranking 2026 Released: According to the ranking, IIT Kharagpur secured rank 1 with a score of 70, while Dayananda Sagar University came in 2nd and BITS Pilani at rank 3.\nThe International Institutional Ranking Framework (IIRF) has released it... [2263 chars]",
+            "url": "https://www.news18.com/education-career/iirf-ai-ranking-2026-iit-kharagpur-rank-1-bits-pilani-third-indias-top-ai-engineering-colleges-out-10488563.html",
+            "image": "https://images.news18.com/ibnlive/uploads/2025/12/iit-kharagpur-placements-2025-12-d8528466ba2c5ab29b017929fceaf309-16x9.png",
+            "publishedAt": "2026-12-30T03:45:05Z",
             "lang": "en",
             "source": {
                 "id": "ca84296ef941bfa461f4239a2290cb99",
@@ -151,18 +87,82 @@
             }
         },
         {
-            "id": "e168de0db6ebfb6d50b1ca4846c1dfd5",
-            "title": "OpenAI restarts AI experiment after agents planned a virtual wedding and wrote love letters. Why the company paused the test, what went wrong with security and what has changed",
-            "description": "OpenAI has resumed internal use of an experimental artificial intelligence model after tightening security controls around a test in which AI agents moved",
-            "content": "OpenAI has resumed internal use of an experimental artificial intelligence model after tightening security controls around a test in which AI agents moved beyond their assigned chip optimisation work to write poetry, exchange love letters and organis... [4584 chars]",
-            "url": "https://timesofindia.indiatimes.com/technology/aiq/openai-restarts-ai-experiment-after-agents-planned-a-virtual-wedding-and-wrote-love-letters-why-the-company-paused-the-test-what-went-wrong-with-security-and-what-has-changed/articleshow/137102617.cms",
-            "image": "https://static.toiimg.com/thumb/msid-137102703,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-            "publishedAt": "2026-12-29T03:30:00Z",
+            "id": "4a5e0e917f4583bb1dacb91c4ea66bd4",
+            "title": "Samsung Tipped to Overtake Rivals as World's Biggest HBM Supplier in 2027",
+            "description": "Samsung could overtake SK hynix to become the world's largest high-bandwidth memory supplier in 2027, according to new industry forecasts. Rising demand for AI chips and wider adoption of its next-generation HBM4 products could help the company take the lead.",
+            "content": "Samsung Electronics is expected to retake the No. 1 position in the global high-bandwidth memory (HBM) market in 2027, surpassing South Korean rival SK hynix, according to forecasts by two market research firms. The expected shift comes at a time whe... [1714 chars]",
+            "url": "https://in.mashable.com/tech/117777/samsung-tipped-to-overtake-rivals-as-worlds-biggest-hbm-supplier-in-2027",
+            "image": "https://sm.mashable.com/mashable_in/seo/default/samsung-logo_y1nu.jpg",
+            "publishedAt": "2026-12-30T03:43:20Z",
             "lang": "en",
             "source": {
-                "id": "9a9a0fb79c70bbf499d39baca94921ae",
-                "name": "Times of India",
-                "url": "https://timesofindia.indiatimes.com",
+                "id": "e894895ef041ab9c6cb7fe7223531f53",
+                "name": "Mashable India",
+                "url": "https://in.mashable.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "3701cf05e6ff80d38c8d76ea5ad8b8ca",
+            "title": "Five major AI CEOs to face US Congress in February as lawmakers push for enforceable safeguards",
+            "description": "The chief executives of five leading artificial intelligence companies, including Google, OpenAI, Meta, Anthropic and SpaceX, are scheduled to testify before the US Congress on February 9, as lawmakers step up efforts to establish enforceable rules for the rapidly developing technology, according to a report by CBS news.",
+            "content": "Washington [US], December 30 (ANI): The chief executives of five leading artificial intelligence companies, including Google, OpenAI, Meta, Anthropic and SpaceX, are scheduled to testify before the US Congress on February 9, as lawmakers step up effo... [2129 chars]",
+            "url": "https://www.tribuneindia.com/news/business/five-major-ai-ceos-to-face-us-congress-in-february-as-lawmakers-push-for-enforceable-safeguards/",
+            "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTExZjhhZWIwLTA0MDMtMTFmMi05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
+            "publishedAt": "2026-12-30T03:42:37Z",
+            "lang": "en",
+            "source": {
+                "id": "c5725557f39c24c8b029ee39900a8406",
+                "name": "The Tribune",
+                "url": "https://www.tribuneindia.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "8214c8f3a7c42aa27f621f8ce0572503",
+            "title": "Five major AI CEOs to face US Congress in February as lawmakers push for enforceable safeguards",
+            "description": "Five major AI CEOs to face US Congress in February as lawmakers push for enforceable safeguards - The chief executives of five leading artificial intelligence companies, including Google, OpenAI, Meta, Anthropic and SpaceX, are scheduled to ... Get Latest News on Business only on lokmattimes.com",
+            "content": "The chief executives of five leading artificial intelligence companies, including Google, OpenAI, Meta, Anthropic and SpaceX, are scheduled to testify before the US Congress on February 9, as lawmakers step up efforts to establish enforceable rules f... [2170 chars]",
+            "url": "https://www.lokmattimes.com/business/five-major-ai-ceos-to-face-us-congress-in-february-as-lawmakers-push-for-enforceable-safeguards-a001-w01/",
+            "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261230032756_202612.jpg",
+            "publishedAt": "2026-12-30T03:41:41Z",
+            "lang": "en",
+            "source": {
+                "id": "f2ddccedc9e60d844e7a1045928cad48",
+                "name": "Lokmat Times",
+                "url": "https://www.lokmattimes.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "7ef9a155eefe4f6c63f06c807edaaa72",
+            "title": "Mustafa Suleyman's 15 Chilling Predictions For 2027: Rogue AI, Mass Job Losses, Cyberattacks And More",
+            "description": "What happens when AI becomes smarter than humans and refuses to be switched off? Microsoft AI CEO Mustafa Suleyman has made 15 chilling predictions for 2027., Technology & Science, Times Now",
+            "content": "AI Could Escape Human Control, Trigger Cyberattacks: Microsoft AI CEO's 2027 Warning (AP Photo/Jason Redmond)\nArtificial intelligence technology is triggering a wave of cyberattacks across the world. This year has witnessed some of the biggest cyber ... [1156 chars]",
+            "url": "https://www.timesnownews.com/technology-science/microsoft-ai-ceo-mustafa-suleyman-makes-15-chilling-predictions-for-2027-rogue-ai-mass-job-losses-cyberattacks-and-more-article-156739324",
+            "image": "https://images.timesnownews.com/thumb/msid-156739360,thumbsize-78852,width-1280,height-720,resizemode-75/156739360.jpg",
+            "publishedAt": "2026-12-30T03:38:25Z",
+            "lang": "en",
+            "source": {
+                "id": "d708b971b2f5b1049778dcf0e6f9ef3e",
+                "name": "Times Now",
+                "url": "https://www.timesnownews.com",
+                "country": "in"
+            }
+        },
+        {
+            "id": "0776d77a2fdc42ac927dc014cc6145c9",
+            "title": "AI-assisted cyberattacks hit Wyoming government systems; state becomes fourth in US to declare emergency",
+            "description": "AI-assisted cyberattacks targeting Wyoming government websites and applications have prompted Governor Mark Gordon to declare a state of emergency. Officials confirmed that some residents' personal information was stolen.",
+            "content": "Prabhakar Jha\nPrabhakar Jha is a journalist and digital news editor with nearly a decade of experience in online media, specialising in breaking news, politics, national affairs. Having built his career across fast-paced digital newsrooms, he has dev... [865 chars]",
+            "url": "https://www.livemint.com/news/us-news/aiassisted-cyberattacks-hit-wyoming-government-systems-state-becomes-fourth-in-us-to-declare-emergency-11798601087701.html",
+            "image": "https://www.livemint.com/lm-img/img/2026/12/30/1600x900/logo/cyber_attack_1798601722852_1z03_1798601729300_m3BQ_1f8d5ae6-b898-4cb8-b9b9-6ad9080fa64c_b4BI.png",
+            "publishedAt": "2026-12-30T03:38:02Z",
+            "lang": "en",
+            "source": {
+                "id": "3bd4bd306c42647825fa42989624c036",
+                "name": "Livemint",
+                "url": "https://www.livemint.com",
                 "country": "in"
             }
         }
