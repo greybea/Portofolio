@@ -4,112 +4,144 @@
             "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
         }
     },
-    "totalArticles": 547256,
+    "totalArticles": 547934,
     "articles": [
         {
-            "id": "9d971fe15b736d81f6c3a13a21be063b",
-            "title": "Nvidia worker ‘paid off’ to allow chips worth $2.5 billion to be smuggled into China, lawsuit claims",
-            "description": "The co-founder of Super Micro Computer was criminally charged with smuggling billions of dollars worth of Nvidia's advanced AI chips to China.",
-            "content": "An Nvidia employee was “paid off” to ignore evidence that chips were being smuggled into China, as per a lawsuit reported on by CBS News. The scheme reportedly ran to the tune of $2.5 billion.\nThe worker was asked to turn a blind eye during inspectio... [2594 chars]",
-            "url": "https://www.hindustantimes.com/world-news/us-news/nvidia-worker-paid-off-to-allow-chips-worth-2-5-billion-to-be-smuggled-into-china-lawsuit-claims-101798684645424.html",
-            "image": "https://www.hindustantimes.com/ht-img/img/2026/12/31/1600x900/logo/FILES-US-TECHNOLOGY-AI-NVIDIA-1_1798688777708_5czw_1798688797484_1xEv_8441df01-5450-4b18-be0d-a6d8eb0794e6_Kje1.jpg",
-            "publishedAt": "2026-12-31T03:51:04Z",
+            "id": "acc8672792a8e4ae2396bf819b39754d",
+            "title": "India could be in a better position in 2027 as AI trade fades, earnings improve: Helios' Samir Arora",
+            "description": "The domestic market is expected to stabilise after two years of geopolitical shocks, supported by a potential $30 billion in foreign inflows and a shift towards micro-level stock selection.",
+            "content": "Question\nThe last time we spoke, you were getting convinced that India's phase of underperformance was coming to an end and that we were moving into a better phase. So, what's your sense now as we get into the new year?\nAnswer:\nSo, if you look at the... [3059 chars]",
+            "url": "https://www.cnbctv18.com/market/india-may-outperform-2027-ai-trade-fades-earnings-improve-samir-arora-helios-capital-emerging-markets-alpha-article-20063853.htm",
+            "image": "https://images.cnbctv18.com/uploads/2026/11/1796013013_DZILo0HdPH-stocks-markets-sensex-nifty-may21jpg-qWyv92FvAv.jpg?im=FitAndFill,width=1200,height=675",
+            "publishedAt": "2027-01-01T04:07:46Z",
             "lang": "en",
             "source": {
-                "id": "21468bec836de1ebb209ff6f78fbfe3e",
-                "name": "Hindustan Times",
-                "url": "https://www.hindustantimes.com",
+                "id": "4bf882bd9fc07a7fc3ab723f04e4f261",
+                "name": "CNBC TV18",
+                "url": "https://www.cnbctv18.com",
                 "country": "in"
             }
         },
         {
-            "id": "a7601d76470badc14fee8a4b9f236e48",
-            "title": "Ro Khanna urges ban on frontier AI development and removal of Meta AI chief",
-            "description": "Ro Khanna urges ban on frontier AI development and removal of Meta AI chief - Washington, Dec 31 Indian-American Congressman Ro Khanna has called on Meta CEO Mark Zuckerberg to remove the company's ... Get Latest News on International only on lokmattimes.com",
-            "content": "Washington, Dec 31 Indian-American Congressman Ro Khanna has called on Meta CEO Mark Zuckerberg to remove the company's artificial intelligence chief, Alexandr Wang, and demanded a ban on the development of frontier AI, the most advanced generation o... [3382 chars]",
-            "url": "https://www.lokmattimes.com/international/ro-khanna-urges-ban-on-frontier-ai-development-and-removal-of-meta-ai-chief-a001-w02/",
-            "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/202612314067403_202612.jpg",
-            "publishedAt": "2026-12-31T03:49:27Z",
+            "id": "32963ba306b5a96245d7f99b8abb0d99",
+            "title": "Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI",
+            "description": "Andy Cohen had Anderson Cooper laughing on CNN's New Year’s Eve Live 2027 when he suggested sparring with AI.",
+            "content": "It may be a new year, but it’s Anderson Cooper‘s same giggles on CNN‘s holiday special, New Year’s Eve Live 2027.\nWith Cooper and Andy Cohen back for their 10th consecutive year co-hosting the program, it didn’t take long for the Watch What Happens L... [1069 chars]",
+            "url": "https://www.hollywoodreporter.com/tv/tv-news/anderson-cooper-laughs-andy-cohen-suggests-sparring-ai-nye-1236788424/",
+            "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Anderson-Cooper-Andy-Cohen-getty-H-2026.png?w=1296&h=730&crop=1",
+            "publishedAt": "2027-01-01T04:05:55Z",
             "lang": "en",
             "source": {
-                "id": "f2ddccedc9e60d844e7a1045928cad48",
-                "name": "Lokmat Times",
-                "url": "https://www.lokmattimes.com",
+                "id": "e83df266d4bbd78d7528c3ee4fc0fc5f",
+                "name": "The Hollywood Reporter",
+                "url": "https://www.hollywoodreporter.com",
+                "country": "us"
+            }
+        },
+        {
+            "id": "695117e9c7256d86a2ea2295c5c9038f",
+            "title": "Predictiv AI Provides 2026 Operational Year-End Review and 2027 Strategic Outlook",
+            "description": "Toronto, Ontario--(Newsfile Corp. - December 31, 2026) - Predictiv AI Inc. (CSE: PAI) (FSE: 7IT) (\"Predictiv AI\" or the \"Company\") provides its 2026",
+            "content": "Toronto, Ontario–(Newsfile Corp. – December 31, 2026) – Predictiv AI Inc. (CSE: PAI) (FSE: 7IT) (“Predictiv AI” or the “Company”) provides its 2026 year-end review and strategic priorities for 2027.\nIn its first full calendar year following its rever... [11011 chars]",
+            "url": "https://www.brantfordexpositor.ca/press-releases/newsfile/predictiv-ai-provides-2026-operational-year-end-review-and-2027-strategic-outlook/",
+            "image": "https://www.brantfordexpositor.ca/wp-content/uploads/sites/20/2026/09/316359.jpg?resize=1200,900",
+            "publishedAt": "2027-01-01T04:02:10Z",
+            "lang": "en",
+            "source": {
+                "id": "1a3615c1358e4d862525999bb4b2aa01",
+                "name": "The Expositor",
+                "url": "https://www.brantfordexpositor.ca",
+                "country": "ca"
+            }
+        },
+        {
+            "id": "c71f5f4182491ec657e1700395a6a342",
+            "title": "Predictiv AI Provides 2026 Operational Year-End Review and 2027 Strategic Outlook",
+            "description": "Toronto, Ontario--(Newsfile Corp. - December 31, 2026) - Predictiv AI Inc. (CSE: PAI) (FSE: 7IT) (\"Predictiv AI\" or the \"Company\") provides its 2026",
+            "content": "Toronto, Ontario–(Newsfile Corp. – December 31, 2026) – Predictiv AI Inc. (CSE: PAI) (FSE: 7IT) (“Predictiv AI” or the “Company”) provides its 2026 year-end review and strategic priorities for 2027.\nIn its first full calendar year following its rever... [11011 chars]",
+            "url": "https://www.nugget.ca/press-releases/newsfile/predictiv-ai-provides-2026-operational-year-end-review-and-2027-strategic-outlook/",
+            "image": "https://www.nugget.ca/wp-content/uploads/sites/14/2026/09/316359.jpg?resize=1200,900",
+            "publishedAt": "2027-01-01T04:01:53Z",
+            "lang": "en",
+            "source": {
+                "id": "74373d37da4d4a3faf05b8b7af0eafd7",
+                "name": "The North Bay Nugget",
+                "url": "https://www.nugget.ca",
+                "country": "ca"
+            }
+        },
+        {
+            "id": "c34dfeb8925f45633644e505611a6dda",
+            "title": "Predictiv AI Provides 2026 Operational Year-End Review and 2027 Strategic Outlook",
+            "description": "Toronto, Ontario--(Newsfile Corp. - December 31, 2026) - Predictiv AI Inc. (CSE: PAI) (FSE: 7IT) (\"Predictiv AI\" or the \"Company\") provides its 2026",
+            "content": "Toronto, Ontario–(Newsfile Corp. – December 31, 2026) – Predictiv AI Inc. (CSE: PAI) (FSE: 7IT) (“Predictiv AI” or the “Company”) provides its 2026 year-end review and strategic priorities for 2027.\nIn its first full calendar year following its rever... [11011 chars]",
+            "url": "https://lfpress.com/press-releases/newsfile/predictiv-ai-provides-2026-operational-year-end-review-and-2027-strategic-outlook/",
+            "image": "https://lfpress.com/wp-content/uploads/sites/9/2026/09/315654.jpg?resize=1200,900",
+            "publishedAt": "2027-01-01T04:01:39Z",
+            "lang": "en",
+            "source": {
+                "id": "8c6e9834b8fccfc4c516038dbb543005",
+                "name": "The London Free Press",
+                "url": "https://lfpress.com",
+                "country": "gb"
+            }
+        },
+        {
+            "id": "5d87d609bc112af04e28eb4532f88cd6",
+            "title": "Predictiv AI Provides 2026 Operational Year-End Review and 2027 Strategic Outlook",
+            "description": "Toronto, Ontario--(Newsfile Corp. - December 31, 2026) - Predictiv AI Inc. (CSE: PAI) (FSE: 7IT) (\"Predictiv AI\" or the \"Company\") provides its 2026",
+            "content": "Toronto, Ontario–(Newsfile Corp. – December 31, 2026) – Predictiv AI Inc. (CSE: PAI) (FSE: 7IT) (“Predictiv AI” or the “Company”) provides its 2026 year-end review and strategic priorities for 2027.\nIn its first full calendar year following its rever... [11011 chars]",
+            "url": "https://www.thewhig.com/press-releases/newsfile/predictiv-ai-provides-2026-operational-year-end-review-and-2027-strategic-outlook/",
+            "image": "https://www.thewhig.com/wp-content/uploads/sites/5/2026/09/315654.jpg?resize=1200,900",
+            "publishedAt": "2027-01-01T04:01:30Z",
+            "lang": "en",
+            "source": {
+                "id": "e2b598a29c7ee64ba90dd28fd6eb5df2",
+                "name": "The Kingston Whig-Standard",
+                "url": "https://www.thewhig.com",
+                "country": "ca"
+            }
+        },
+        {
+            "id": "b47fc4a6f97313359db40a4442b129f3",
+            "title": "2027, make it the year of AI 'valuation'",
+            "description": "AI’s growing capabilities may reshape economies and politics, while raising concerns about labour, taxation and democratic accountability. The article says fragmented national rules make global safeguards difficult, especially if systems gain independent access to resources. It calls for bans on severe uses, liability rules, independent audits and controls on data-centre capacity. It also urges slowing recursive improvement until alignment measures exist, alongside international agreements and infrastructure protection.",
+            "content": "Synopsis\nAI’s growing capabilities may reshape economies and politics, while raising concerns about labour, taxation and democratic accountability. The article says fragmented national rules make global safeguards difficult, especially if systems gai... [2442 chars]",
+            "url": "https://economictimes.indiatimes.com/opinion/et-editorial/ai-regulation-in-2027-why-the-world-must-act-on-superintelligent-ai-risks-now/articleshow/137215245.cms",
+            "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-61752,resizemode-75,msid-137215245/opinion/et-editorial/ai-regulation-in-2027-why-the-world-must-act-on-superintelligent-ai-risks-now.jpg",
+            "publishedAt": "2027-01-01T04:00:21Z",
+            "lang": "en",
+            "source": {
+                "id": "5464668c1f0466950a0b2fab5249ec6c",
+                "name": "The Economic Times",
+                "url": "https://economictimes.indiatimes.com",
                 "country": "in"
             }
         },
         {
-            "id": "0ae8a39e96a404ddc56d37c68dbfcb86",
-            "title": "How Elon Musk’s SpaceXAI copied Anthropic’s AI and got caught",
-            "description": "AI companies can spot distillation efforts by looking for unusual traffic patterns, such as large volumes of near-identical prompts, and can trace them through clues like IP addresses.",
-            "content": "When senior leaders at Anthropic learned the extent of what SpaceX engineers were doing, they complained to SpaceX’s leaders, three people with knowledge of the conversations said. That was when SpaceX shut off access to its employees and Tesla emplo... [7549 chars]",
-            "url": "https://indianexpress.com/article/technology/artificial-intelligence/how-elon-musks-spacexai-copied-anthropics-ai-and-got-caught-11027800/",
-            "image": "https://images.indianexpress.com/2026/08/Tech-featured-image329.jpg",
-            "publishedAt": "2026-12-31T03:44:12Z",
+            "id": "84dc0a0cd15f0e5e67c367e4ead9ae02",
+            "title": "2027, make it the year of AI 'valuation'",
+            "description": "AI’s growing capabilities may reshape economies and politics, while raising concerns about labour, taxation and democratic accountability. The article says fragmented national rules make global safeguards difficult, especially if systems gain independent access to resources. It calls for bans on severe uses, liability rules, independent audits and controls on data-centre capacity. It also urges slowing recursive improvement until alignment measures exist, alongside international agreements and infrastructure protection.",
+            "content": "Synopsis\nAI’s growing capabilities may reshape economies and politics, while raising concerns about labour, taxation and democratic accountability. The article says fragmented national rules make global safeguards difficult, especially if systems gai... [2442 chars]",
+            "url": "https://economictimes.indiatimes.com/ai/ai-insights/ai-regulation-in-2027-why-the-world-must-act-on-superintelligent-ai-risks-now/articleshow/137215245.cms",
+            "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-61752,resizemode-75,msid-137215245/opinion/et-editorial/ai-regulation-in-2027-why-the-world-must-act-on-superintelligent-ai-risks-now.jpg",
+            "publishedAt": "2027-01-01T04:00:21Z",
             "lang": "en",
             "source": {
-                "id": "6a3aad3dbb44ac873f72b594aaea22c4",
-                "name": "The Indian Express",
-                "url": "https://indianexpress.com",
+                "id": "5464668c1f0466950a0b2fab5249ec6c",
+                "name": "The Economic Times",
+                "url": "https://economictimes.indiatimes.com",
                 "country": "in"
             }
         },
         {
-            "id": "7ceb5885d32dacb8a77b51affc89e663",
-            "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
-            "description": "NSA identifies vulnerable cryptographic algorithms, urging swift migration to stronger encryption amid AI-assisted real-time codebreaking advances.",
-            "content": "The U.S. National Security Agency on Wednesday (December 30, 2026) publicly identified the cryptographic algorithms it ​saw as vulnerable to new AI-assisted discoveries, urging organisations to quickly ditch them in favor ⁠of newer and more robust fo... [3947 chars]",
-            "url": "https://www.thehindu.com/news/international/after-weeks-of-speculation-nsa-identifies-vulnerablecryptographic-algorithms/article71875218.ece",
-            "image": "https://th-i.thgim.com/public/incoming/df000/article71875233.ece/alternates/LANDSCAPE_1200/iStock-2160144459.jpg",
-            "publishedAt": "2026-12-31T03:44:07Z",
-            "lang": "en",
-            "source": {
-                "id": "b33a42ef1c098421f66aad47a76d6a3c",
-                "name": "The Hindu",
-                "url": "https://www.thehindu.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "dbce3523e34b85b1736a2bef7d879bf7",
-            "title": "From Google to Samsung: Tracking cyberattacks, web outages",
-            "description": "Tracking global cyberattacks, outages, and breaches across industries, plus AI-powered threats and high-profile data incidents.",
-            "content": "In the last quarter of the year, digital outages, cyberattacks and breaches have alarmed officials worldwide and amplified concerns about artificial intelligence creating a crisis unlike any that industry and governments have faced before.\nIn some wa... [904 chars]",
-            "url": "https://www.thehindubusinessline.com/info-tech/from-google-to-samsung-tracking-cyberattacks-web-outages/article71875091.ece",
-            "image": "https://bl-i.thgim.com/public/incoming/nxq0cg/article71875230.ece/alternates/LANDSCAPE_1200/Is-India-preparGJTG810HB.3.jpg.jpg",
-            "publishedAt": "2026-12-31T03:42:13Z",
-            "lang": "en",
-            "source": {
-                "id": "680f00482cbf9f314921fefd917871d9",
-                "name": "The Hindu Business Line",
-                "url": "https://www.thehindubusinessline.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "20793126c1c648f3b14c003410934432",
-            "title": "Employers are rethinking AI job cuts, report claims 1% plan to replace entry-level roles with AI in 2027, with engineering among top hiring bets",
-            "description": "After a difficult 2026 for college graduates, fresh survey data points to a brighter hiring picture for Gen Z heading into 2027.",
-            "content": "After a difficult 2026 for college graduates, fresh survey data points to a brighter hiring picture for Gen Z heading into 2027. Last year saw the graduate unemployment rate climb to 5.2%, while artificial intelligence (AI) fuelled worries about fast... [3865 chars]",
-            "url": "https://timesofindia.indiatimes.com/technology/tech-news/employers-are-rethinking-ai-job-cuts-report-claims-1-plan-to-replace-entry-level-roles-with-ai-in-2027-with-engineering-among-top-hiring-bets/articleshow/137187253.cms",
-            "image": "https://static.toiimg.com/thumb/msid-137187283,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-            "publishedAt": "2026-12-31T03:39:00Z",
-            "lang": "en",
-            "source": {
-                "id": "9a9a0fb79c70bbf499d39baca94921ae",
-                "name": "Times of India",
-                "url": "https://timesofindia.indiatimes.com",
-                "country": "in"
-            }
-        },
-        {
-            "id": "f539984c3c05dd28ce9ce685bb036d28",
-            "title": "UP TGT-PGT Exam Protest Intensifies Over AI Paper Allegations, UPESSC Sets Up Expert Panel",
-            "description": "UP TGT-PGT Protest: Aspirants have been demanding cancellation of the examinations and a fresh test, alleging irregularities in question-paper preparation.",
-            "content": "Last Updated:December 31, 2026, 09:15 IST\nUP TGT-PGT Protest: Aspirants have been demanding cancellation of the examinations and a fresh test, alleging irregularities in question-paper preparation.\nThe controversy surrounding the Uttar Pradesh Traine... [2454 chars]",
-            "url": "https://www.news18.com/education-career/up-tgt-pgt-exam-protest-intensifies-over-ai-paper-allegations-upessc-sets-up-expert-panel-10489333.html",
-            "image": "https://images.news18.com/ibnlive/uploads/2026/08/protest-bandh-protestors-2026-08-6b8c3a090dd09a5927e1b814f0abaf16-1200x675.png",
-            "publishedAt": "2026-12-31T03:38:41Z",
+            "id": "a0e272bea2d20d6518594c7f7e52eff9",
+            "title": "AI In 2027: 7 Things That Could Change How We Use Our Gadgets",
+            "description": "AI in 2027 could take gadgets beyond chatbots, with smartphones completing tasks, smart glasses offering AI assistance and laptops running AI locally.",
+            "content": "AI in 2027 could take gadgets beyond chatbots, with smartphones completing tasks, smart glasses offering AI assistance and laptops running AI locally.\nArtificial intelligence has spent the past few years answering questions, writing messages and crea... [9124 chars]",
+            "url": "https://www.news18.com/tech/ai-in-2027-7-things-that-could-change-how-we-use-our-gadgets-10491112.html",
+            "image": "https://images.news18.com/ibnlive/uploads/2026/12/AI-in-2027-2026-12-bb4791666de503ad34d0a313d9c54d6f-1200x675.jpg",
+            "publishedAt": "2027-01-01T04:00:10Z",
             "lang": "en",
             "source": {
                 "id": "ca84296ef941bfa461f4239a2290cb99",
@@ -119,51 +151,19 @@
             }
         },
         {
-            "id": "70fe06f1203664d9162e80768bf13a9a",
-            "title": "US Agencies Identify Cryptographic Algorithms at Risk From AI",
-            "description": "Blockchain developers face renewed pressure to update cryptographic protections after five US agencies identified algorithms they say organizations should",
-            "content": "Blockchain developers face renewed pressure to update cryptographic protections after five US agencies identified algorithms they say organizations should urgently move away from. The guidance names technologies used across the industry, including pa... [4077 chars]",
-            "url": "https://www.cryptobreaking.com/us-agencies-identify-cryptographic-algorithms/",
-            "image": "https://www.cryptobreaking.com/wp-content/uploads/2026/12/US-Agencies-Identify-Cryptographic-Algorithms-at-Risk-From-AI.jpg",
-            "publishedAt": "2026-12-31T03:36:46Z",
+            "id": "1e14b0d02affec578945afcd854e8d55",
+            "title": "Another Wild Week in AI",
+            "description": "‘Humans are so stupid,’ says a Meta executive. Let’s stop this runaway train and prove him wrong. | World News",
+            "content": "Spirits up and souls steady.\nArtificial intelligence is finally accepted as a primary subject in Washington as the new Congress is sworn in this weekend. It may or may not prove adequate, but the spotlight is progress. Since 2023 this space has calle... [6573 chars]",
+            "url": "https://www.hindustantimes.com/world-news/another-wild-week-in-ai-101798775922637.html",
+            "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/logo/im-88522651_1798775927394_5nyY_1798775944565_mnTF_78d92fe4-c33a-43d1-b922-041627bde0ea_oBZg.jpg",
+            "publishedAt": "2027-01-01T03:59:10Z",
             "lang": "en",
             "source": {
-                "id": "03f4f74aaa0a44ccbb846a1630123293",
-                "name": "Crypto Breaking News",
-                "url": "https://www.cryptobreaking.com",
-                "country": "ae"
-            }
-        },
-        {
-            "id": "a8f43b04d053e31bdfa98ccadc45716e",
-            "title": "Tim Sweeney gives game studios months, not years, to adapt to AI",
-            "description": "Epic Games CEO Tim Sweeney argued that game developers have only a few months left to adapt to artificial intelligence (AI).",
-            "content": "Epic Games CEO Tim Sweeney argued that game developers have only a few months left to adapt to artificial intelligence (AI). After integrating AI into Unreal Engine and reassigning developers within Epic this year, Sweeney has turned his attention to... [2272 chars]",
-            "url": "https://www.invenglobal.com/articles/30679/tim-sweeney-gives-game-studios-months-not-years-to-adapt-to-ai",
-            "image": "https://static.invenglobal.com/upload/image/2026/12/31/r1798688286414679.jpeg",
-            "publishedAt": "2026-12-31T03:36:45Z",
-            "lang": "en",
-            "source": {
-                "id": "e8d7ea30b7c7cf50d2b88be83a09a0fa",
-                "name": "InvenGlobal",
-                "url": "https://www.invenglobal.com",
-                "country": "us"
-            }
-        },
-        {
-            "id": "b6771cb10ae1e6305408710257baeca9",
-            "title": "Is Verizon's 5G Home Potential Finally About To Start Printing Money?",
-            "description": "The bull case for Verizon: shares trade at barely 10 times earnings; mmWave fixed wireless and AI cost savings could lift profits despite spectrum risks.",
-            "content": "Analyst’s Disclosure: I/we have a beneficial long position in the shares of VZ, TMUS either through stock ownership, options, or other derivatives. I wrote this article myself, and it expresses my own opinions. I am not receiving compensation for it ... [683 chars]",
-            "url": "https://seekingalpha.com/article/4981203-is-verizons-5g-home-potential-finally-about-to-start-printing-money",
-            "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2235804890/image_2235804890.jpg?io=getty-c-og",
-            "publishedAt": "2026-12-31T03:35:12Z",
-            "lang": "en",
-            "source": {
-                "id": "a6d401909ca644c4ffb332486c9cfaea",
-                "name": "Seeking Alpha",
-                "url": "https://seekingalpha.com",
-                "country": "us"
+                "id": "21468bec836de1ebb209ff6f78fbfe3e",
+                "name": "Hindustan Times",
+                "url": "https://www.hindustantimes.com",
+                "country": "in"
             }
         }
     ]
